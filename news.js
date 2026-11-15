@@ -20,6 +20,275 @@
 window.DF_NEWS = {
 NEWS: [
 {
+  id: 'n41',
+  date: '2026-11-14',
+  kind: 'Pipeline',
+  title: 'Bangladesh targets $1.86 billion in budget support from development partners in FY2026-27',
+  summary: 'According to an updated Finance Division report cited by The Business Standard, the government aims to raise $1.86 billion in budget support from development partners in FY2026-27, down from $2.71 billion received in FY2025-26. The largest planned amount is $1 billion from AIIB, followed by ADB ($380 million), the World Bank ($300 million), the OPEC Fund ($100 million) and AFD ($77 million). No FY27 targets are set for JICA or the EU, and talks on a new IMF facility are still under way. The government is also seeking a $500 million IDA- and MIGA-backed credit guarantee for fertiliser imports by BADC and BCIC, the report says.',
+  why: 'Budget support comes with policy-reform conditions, so expect TA and advisory work on revenue, banking and energy-subsidy reforms; the fertiliser guarantee would involve trade-finance and procurement advisory.',
+  country: 'Bangladesh',
+  region: 'South Asia',
+  lender: '',
+  deal: null,
+  sources: [
+    [
+      'Govt targets $1.86b in budget support from dev partners in FY27 (The Business Standard)',
+      'https://www.tbsnews.net/bangladesh/govt-targets-186b-budget-support-dev-partners-fy27-1601796'
+    ]
+  ],
+  trust: 'media'
+},
+{
+  id: 'n42',
+  date: '2026-11-14',
+  kind: 'Approval',
+  title: 'IDB approves $450 million for Colombia\'s power-sector reforms, in an $842 million package with AFD and KfW',
+  summary: 'The IDB Board approved a $450 million policy-based loan to back reforms in Colombia\'s electricity sector, reported on 14 November, with the French Development Agency adding $221 million and KfW $171 million. The reforms include long-term auctions for generation and storage, rules for grid batteries, freeing blocked connection capacity, new transmission in the Caribbean region and better rural electrification spending through Fonenergía, which targets about 1.3 million unserved households. The IDB estimates the reforms could enable 24 GW of capacity; the loan has a 20-year term with 5.5 years\' grace, according to La República.',
+  why: 'Auction design, storage regulation and rural electrification work should open openings for energy-regulation consultants and off-grid/electrification NGOs in Colombia\'s Caribbean region.',
+  country: 'Colombia',
+  region: 'Latin America and the Caribbean',
+  lender: 'IDB',
+  deal: {
+  amount: 450,
+  currency: 'USD',
+  instrument: 'Policy-based loan',
+  stage: 'Approved',
+  project: 'Power-sector energy security and financial sustainability reforms (co-financed by AFD $221m and KfW $171m)',
+  agency: '',
+  countedIn: ''
+},
+  sources: [
+    [
+      'La República: BID aprueba US$450 millones para impulsar reformas e inversiones en el sector eléctrico (14 Nov 2026)',
+      'https://www.larepublica.co/economia/bid-aprueba-us-450-millones-para-impulsar-reformas-e-inversiones-en-el-sector-electrico-4525375'
+    ],
+    [
+      'El Heraldo: BID aprueba crédito por US$849 millones para fortalecer el sector energético colombiano (14 Nov 2026)',
+      'https://www.elheraldo.co/economia/2026/11/14/bid-aprueba-credito-por-us849-millones-para-fortalecer-el-sector-energetico-colombiano/'
+    ]
+  ],
+  trust: 'media'
+},
+{
+  id: 'n43',
+  date: '2026-11-13',
+  kind: 'Policy',
+  title: 'Pacific leaders seek $500 million for the Pacific Resilience Facility; $200 million committed so far',
+  summary: 'Palau\'s President Surangel Whipps Jr, chair of the Pacific Islands Forum, used COP31 on 13 November to appeal for $500 million to make the Pacific Resilience Facility fully operational. The Pacific-owned fund is designed to give grants directly to communities for locally identified resilience projects, so island states do not have to borrow to recover from disasters. Commitments have reached $200 million, including $100 million from Pacific countries, Australia and New Zealand, with Denmark, the Netherlands, Ireland and the UK also contributing, according to Australian ministers.',
+  why: 'A grant facility that funds community-identified projects directly is a likely future funding window for Pacific NGOs and community organisations.',
+  country: '',
+  region: 'Pacific',
+  lender: 'Pacific Resilience Facility',
+  deal: null,
+  sources: [
+    [
+      'PINA: Pacific leaders seek US$500m resilience fund as climate impacts worsen (13 Nov 2026)',
+      'https://pina.com.fj/2026/11/13/pacific-leaders-seek-us500m-resilience-fund-as-climate-impacts-worsen/'
+    ]
+  ],
+  trust: 'media'
+},
+{
+  id: 'n44',
+  date: '2026-11-13',
+  kind: 'Policy',
+  title: 'Germany\'s 2027 budget cuts development ministry funding for a fifth year, to €9.58 billion',
+  summary: 'The Bundestag budget committee approved Germany\'s 2027 federal budget early on 13 November, keeping the development ministry (BMZ) at €9.579 billion, down from about €10.1 billion in 2026, according to the epd news agency. Humanitarian aid through the Foreign Office stays at €1.05 billion, about half its 2024 level, and funding for the UN and international NGOs falls to €443 million from about €516 million. The BMZ budget has fallen by about 30% since 2022; the committee did add €200 million in winter aid for Ukraine, and the full Bundestag is due to vote in about two weeks.',
+  why: 'Less German money for UN agencies and international NGOs in 2027 means tighter GIZ/KfW-funded and NGO grant pipelines; organisations reliant on German funding should plan for it.',
+  country: 'Germany',
+  region: 'Global',
+  lender: 'Germany (BMZ)',
+  deal: null,
+  sources: [
+    [
+      'evangelisch.de (epd): Bund hält an Kürzungen im Entwicklungsetat fest (13 Nov 2026)',
+      'https://www.evangelisch.de/inhalte/260988/13-11-2026/bund-haelt-kuerzungen-im-entwicklungsetat-fest'
+    ],
+    [
+      'Deutscher Bundestag: Bereinigungssitzung – Ausschuss beschließt Bundeshaushalt 2027',
+      'https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-haushalt-1231890'
+    ]
+  ],
+  trust: 'media'
+},
+{
+  id: 'n45',
+  date: '2026-11-13',
+  kind: 'Data',
+  title: 'Private climate finance in Africa triples to $26.5 billion a year, but adaptation\'s share falls, CPI finds',
+  summary: 'Climate Policy Initiative\'s Climate Finance in Africa 2026 report, released at COP31 on 13 November, puts total climate finance in Africa at $74 billion a year in 2023/24, more than double earlier levels but far below the $300–572 billion a year needed for mitigation alone. Private climate finance roughly tripled to $26.5 billion a year, 76% of it raised domestically, with household solar spending up nearly fivefold to $3.3 billion. Adaptation\'s share fell to 21% from 28% in 2021/22, and international public climate finance to low-income countries fell 11% while flows to middle-income countries rose 33%.',
+  why: 'Falling adaptation shares and less money for low-income countries strengthen the case NGOs make in adaptation and climate-justice advocacy; household solar growth points to opportunities in off-grid energy programmes.',
+  country: '',
+  region: 'Africa',
+  lender: '',
+  deal: null,
+  sources: [
+    [
+      'Climate Policy Initiative: Climate Finance in Africa 2026 press release (13 Nov 2026)',
+      'https://www.climatepolicyinitiative.org/press-release/climate-finance-in-africa-2026-press-release/'
+    ]
+  ],
+  trust: 'official'
+},
+{
+  id: 'n46',
+  date: '2026-11-13',
+  kind: 'Policy',
+  title: 'COP31: climate finance could fall $840 billion short of the $1.3 trillion goal, as UK, Norway and Canada DFIs pledge $10 billion',
+  summary: 'An assessment presented at COP31 suggests annual climate finance could fall $840 billion short of the $1.3 trillion-a-year goal on current trends, UN News reported on 13 November. UN Secretary-General António Guterres said even tripling adaptation finance would meet less than 30% of needs and urged larger capital for development banks. Development finance institutions from Britain, Norway and Canada said they plan to mobilise $10 billion for climate projects in emerging markets by 2030. Negotiations on adaptation finance and loss and damage continue until COP31 closes on 20 November.',
+  why: '',
+  country: '',
+  region: 'Global',
+  lender: '',
+  deal: null,
+  sources: [
+    [
+      'UN News: COP31 – Climate finance falls short as calls grow for polluters to pay (13 Nov 2026)',
+      'https://news.un.org/en/story/2026/11/1168802'
+    ],
+    [
+      'Euronews: COP31 is once again shying away from a fossil fuel exit (14 Nov 2026)',
+      'https://www.euronews.com/2026/11/14/cop31-is-once-again-shying-away-from-a-fossil-fuel-exit-but-one-european-country-is-taking'
+    ]
+  ],
+  trust: 'official'
+},
+{
+  id: 'n47',
+  date: '2026-11-12',
+  kind: 'Signing',
+  title: 'Türkiye signs $5.1 billion in climate loans with four development banks at COP31, led by AIIB\'s record $1.6 billion',
+  summary: 'Türkiye signed 10 financing agreements worth $5.1 billion with the AIIB, the World Bank Group, ADB and the Islamic Development Bank at COP31 in Antalya on 12 November, according to Finance Minister Mehmet Şimşek. The AIIB share includes a $1.6 billion climate policy-based package (an $800 million loan for the Türkiye Climate Action Acceleration Program plus $800 million from its Energy, Food Security and Economic Resilience Facility), which the bank calls its largest climate policy financing to date, and $300 million through Türk Eximbank. The World Bank Group\'s $1.5 billion covers three agreements for cities, agriculture and industry, while ADB is providing €620 million for disaster-resilient hospitals and $500 million through VakıfBank for small businesses, with a focus on women entrepreneurs and earthquake-hit provinces, according to reports. The AIIB package backs Türkiye\'s Climate Law, its emissions trading system and subnational adaptation planning.',
+  why: 'Policy reforms tied to an emissions trading system and provincial adaptation plans, plus SME and resilient-hospital lending, should create advisory work for climate-policy, carbon-market and health-infrastructure consultants in Türkiye.',
+  country: 'Türkiye',
+  region: 'Europe and Central Asia',
+  lender: 'AIIB, World Bank Group, ADB and IsDB',
+  deal: {
+  amount: 5100,
+  currency: 'USD',
+  instrument: 'Loans (policy-based and investment)',
+  stage: 'Signed',
+  project: 'Türkiye Climate Action Acceleration Program (AIIB) and nine other agreements',
+  agency: 'Ministry of Treasury and Finance',
+  countedIn: ''
+},
+  sources: [
+    [
+      'Hürriyet Daily News: Türkiye signs energy and finance deals at COP31 (12 Nov 2026)',
+      'https://www.hurriyetdailynews.com/turkiye-signs-5-1-billion-in-deals-with-4-development-banks-at-cop31-229303'
+    ],
+    [
+      'Eco-Business: AIIB signs record US$1.6 billion climate policy financing package with COP31 host Türkiye (12 Nov 2026)',
+      'https://www.eco-business.com/news/aiib-signs-record-us16-billion-climate-policy-financing-package-with-cop31-host-turkiye/'
+    ],
+    [
+      'Al-Monitor: Turkey inks $5.1B in climate loans at COP31 (12 Nov 2026)',
+      'https://www.al-monitor.com/originals/2026/11/turkey-inks-51b-climate-loans-cop31-what-know'
+    ]
+  ],
+  trust: 'media'
+},
+{
+  id: 'n48',
+  date: '2026-11-12',
+  kind: 'Pipeline',
+  title: 'ADB and GCF launch $1 billion Pacific climate programme at COP31',
+  summary: 'ADB, the Green Climate Fund and Pacific governments launched the Regional Programmatic Approach for Climate Action (RPACA) at COP31 on 12 November, aiming to mobilise more than $1 billion across 14 Pacific economies. It is anchored by a $250 million GCF grant approved in October, with ADB grants and low-interest loans; earlier reporting put ADB co-financing at about $809 million over the next decade. Up to 26 sub-projects are planned for coastal and flood protection, water, transport, energy and health facilities, reaching about 3.7 million people, according to GCF. No individual projects were named at the launch.',
+  why: 'Up to 26 sub-projects across 14 Pacific countries will need feasibility, safeguards and design consultants; SPC and SPREP are preparing companion programmes.',
+  country: '',
+  region: 'Pacific',
+  lender: 'ADB',
+  deal: null,
+  sources: [
+    [
+      'PINA: ADB, GCF, and partners launch $1 billion programme to protect Pacific communities (12 Nov 2026)',
+      'https://pina.com.fj/2026/11/12/adb-gcf-and-partners-launch-1-billion-programme-to-orotect-pacific-communities/'
+    ],
+    [
+      'PINA: GCF approves US$250m grant for climate resilience in 14 Pacific countries (29 Oct 2026)',
+      'https://pina.com.fj/?p=77823'
+    ]
+  ],
+  trust: 'media'
+},
+{
+  id: 'n49',
+  date: '2026-11-11',
+  kind: 'Approval',
+  title: 'ADB approves $500 million in contingent disaster financing for Pakistan',
+  summary: 'The Asian Development Bank approved up to $500 million in contingent disaster financing on 11 November under the second subprogramme of Pakistan\'s Climate and Disaster Resilience Enhancement Program. ADB says the money will provide quick budget support after eligible disasters. The subprogramme backs reforms in disaster preparedness and risk management, building resilience into development planning, and strengthening Pakistan\'s disaster risk financing framework. ADB puts Pakistan\'s average annual disaster losses at about $2 billion, according to Dawn.',
+  why: 'Opens policy and TA work on disaster risk financing, preparedness and resilience planning with federal and provincial disaster management bodies; humanitarian NGOs should follow how post-disaster releases are triggered.',
+  country: 'Pakistan',
+  region: 'South Asia',
+  lender: 'ADB',
+  deal: {
+  amount: 500,
+  currency: 'USD',
+  instrument: 'Contingent disaster financing (policy-based)',
+  stage: 'Approved',
+  project: 'Climate and Disaster Resilience Enhancement Program, Subprogram 2 (58054)',
+  agency: 'Government of Pakistan',
+  countedIn: ''
+},
+  sources: [
+    [
+      'ADB Approves $500 Million Loan to Strengthen Disaster Resilience in Pakistan (ADB)',
+      'https://www.adb.org/news/adb-approves-500-million-loan-strengthen-disaster-resilience-pakistan-0'
+    ],
+    [
+      'Asian Development Bank approves $500m loan to help Pakistan strengthen disaster preparedness (Dawn)',
+      'https://www.dawn.com/news/2043774/asian-development-bank-approves-500m-loan-to-help-pakistan-strengthen-disaster-preparedness'
+    ]
+  ],
+  trust: 'official'
+},
+{
+  id: 'n50',
+  date: '2026-11-11',
+  kind: 'Approval',
+  title: 'AfDB approves $503.75 million for South Africa\'s infrastructure governance reforms',
+  summary: 'The African Development Bank Group\'s Board approved a $503.75 million loan for South Africa\'s Infrastructure Governance Reform Program, according to a report published on 11 November. The programme supports reforms to open the electricity, freight transport and water sectors to competition and private investment, and builds on earlier AfDB budget support. The report does not give the loan\'s terms.',
+  why: 'Sector unbundling in power, rail/ports and water usually brings demand for regulatory, PPP-transaction and procurement advisers in South Africa.',
+  country: 'South Africa',
+  region: 'Africa',
+  lender: 'AfDB',
+  deal: {
+  amount: 503.75,
+  currency: 'USD',
+  instrument: 'Loan (budget support)',
+  stage: 'Approved',
+  project: 'Infrastructure Governance Reform Program',
+  agency: '',
+  countedIn: ''
+},
+  sources: [
+    [
+      'allAfrica: African Development Bank Approves USD 503.75 Million to Back South Africa\'s Infrastructure Reforms (11 Nov 2026)',
+      'https://allafrica.com/stories/202611120387.html'
+    ]
+  ],
+  trust: 'media'
+},
+{
+  id: 'n51',
+  date: '2026-11-10',
+  kind: 'Pipeline',
+  title: 'Pakistan seeks full $1.7 billion World Bank fiscal reform package despite breaches of conditions',
+  summary: 'According to The Express Tribune, Pakistan plans to draw the full multi-phase World Bank package of about $1.7 billion for Public Resource for Inclusive Development, which aims to widen the tax base and improve public spending. The first $700 million phase ($600 million federal, $100 million Sindh) became effective in May 2026, with a $164.5 million advance disbursed in June. Later phases are planned for Khyber-Pakhtunkhwa ($200 million), then Balochistan and Punjab. The report says the government breached tariff-policy and fiscal-pact commitments linked to the package, and the World Bank rates implementation \'moderately satisfactory\'.',
+  why: 'Future provincial phases would bring advisory work on agricultural income tax, land-record digitisation, IFMIS and e-procurement for provincial finance departments.',
+  country: 'Pakistan',
+  region: 'South Asia',
+  lender: 'World Bank',
+  deal: null,
+  sources: [
+    [
+      'Govt seeks $1.7b despite breaches (The Express Tribune)',
+      'https://tribune.com.pk/story/2639486/govt-seeks-17b-despite-breaches'
+    ]
+  ],
+  trust: 'media'
+},
+{
   id: 'n27',
   date: '2026-11-06',
   kind: 'Approval',
@@ -634,6 +903,100 @@ NEWS: [
 ],
 
 ANALYSES: [
+{
+  id: 'a4',
+  date: '2026-11-15',
+  title: 'Budget support takes centre stage: Bangladesh\'s $1.86 billion ask, Pakistan\'s policy loans and what they mean for NGOs and consultants',
+  standfirst: 'Bangladesh has set a lower target for budget support in FY2026-27, Pakistan secured contingent disaster financing and is pressing for a full World Bank reform package, and the week\'s largest approvals elsewhere were also policy-based loans. Money paid into government budgets against reform conditions creates a different kind of work from project lending.',
+  keynums: [
+    [
+      '$1.86bn',
+      'Bangladesh\'s FY2026-27 budget-support target, down from $2.71bn received in FY2025-26 [1]'
+    ],
+    [
+      '$500m',
+      'ADB contingent disaster financing approved for Pakistan on 11 November [2]'
+    ],
+    [
+      '$1.6bn',
+      'AIIB climate policy package for Türkiye, the bank\'s largest climate policy financing [5][6]'
+    ],
+    [
+      '$450m',
+      'IDB policy-based loan for Colombia\'s power sector, within an $842m package with AFD and KfW [8]'
+    ]
+  ],
+  body: [
+    [
+      'The short version',
+      'Much of this week\'s largest development-finance news was policy-based lending: money paid into a government\'s budget once agreed reforms are done, rather than money tied to a single project. In South Asia, Bangladesh\'s Finance Division plans to raise $1.86 billion in budget support from development partners in FY2026-27, with $1 billion from AIIB the largest single amount [1]. ADB approved $500 million in contingent disaster financing for Pakistan [2], and Pakistan is seeking the full World Bank fiscal reform package of about $1.7 billion [4]. Outside the region, policy loans for Türkiye [5][6], South Africa [7] and Colombia [8] were the week\'s biggest approvals and signings.'
+    ],
+    [
+      'What happened in South Asia',
+      'According to a Finance Division report cited by The Business Standard, Bangladesh\'s FY2026-27 target of $1.86 billion is made up of AIIB ($1 billion), ADB ($380 million), the World Bank ($300 million), the OPEC Fund ($100 million) and AFD ($77 million); it compares with $2.71 billion received in FY2025-26, no FY27 targets are set for JICA or the EU, and talks on a new IMF facility continue [1]. The government is also seeking a $500 million IDA- and MIGA-backed guarantee for fertiliser imports [1]. In Pakistan, ADB\'s $500 million is designed to reach the budget quickly after an eligible disaster and backs reforms in disaster preparedness, risk management and disaster risk financing [2]; ADB puts Pakistan\'s average annual disaster losses at about $2 billion, according to Dawn [3]. The Express Tribune reports that Pakistan wants to draw all of the World Bank\'s roughly $1.7 billion multi-phase package, whose first $700 million phase became effective in May 2026, even though the government breached tariff-policy and fiscal-pact commitments linked to it [4].'
+    ],
+    [
+      'Beyond South Asia',
+      'At COP31 in Antalya, Türkiye signed 10 agreements worth $5.1 billion with AIIB, the World Bank Group, ADB and the Islamic Development Bank [5]; AIIB\'s $1.6 billion climate policy package supports Türkiye\'s Climate Law and its emissions trading system [6]. The AfDB Board approved $503.75 million for South Africa\'s Infrastructure Governance Reform Program, which supports opening electricity, freight transport and water to competition and private investment [7]. The IDB approved a $450 million policy-based loan for Colombia\'s power sector, with AFD adding $221 million and KfW $171 million; the loan has a 20-year term with 5.5 years\' grace, according to La República [8]. This comes as grant budgets tighten: Germany\'s 2027 budget keeps its development ministry at €9.579 billion, down from about €10.1 billion in 2026 [9], and an assessment presented at COP31 suggests climate finance could fall $840 billion short of the $1.3 trillion-a-year goal [10].'
+    ],
+    [
+      'What it means for NGOs, firms and consultants',
+      'Budget support produces far fewer procurement notices than investment projects, because the money flows through the treasury. The work sits around the reforms: designing and costing them, technical assistance to finance ministries and regulators, and checking that conditions have been met. In Bangladesh, the reforms linked to the planned $1.86 billion are likely to involve revenue, banking and energy policy, so consultants in public financial management, tax and energy regulation should watch the lenders\' programme documents [1]. Contingent disaster financing such as Pakistan\'s raises demand for disaster risk financing, preparedness planning and early-warning advice, and humanitarian NGOs should learn how and when the money is released after a disaster [2][3]. In Türkiye, South Africa and Colombia the reforms point to work on carbon markets, adaptation planning, utility regulation, PPP transactions and rural electrification [6][7][8].'
+    ],
+    [
+      'DevFund\'s assessment',
+      'This is DevFund\'s view. Policy-based lending suits governments that need fast, flexible money and lenders that want to show large climate and reform numbers, but it moves little money directly to NGOs or project contractors. Bangladesh\'s smaller budget-support target than last year, and the absence of JICA, EU and IMF figures so far [1], suggest that the FY27 total could still change once the IMF talks conclude. For civil society, the most useful role is to follow the reform conditions themselves, such as energy-price changes, tax measures and social protection targeting, because these affect poor households more directly than most projects. With German and other bilateral grant budgets falling [9], organisations that relied on grant windows should look harder at technical-assistance contracts attached to these loans.'
+    ]
+  ],
+  watch: [
+    'Whether Bangladesh and the IMF agree a new facility, and whether that changes the FY27 budget-support target',
+    'The policy conditions attached to AIIB\'s planned $1 billion and ADB\'s $380 million for Bangladesh',
+    'Pakistan\'s next World Bank tranche decision and how its disaster financing is triggered',
+    'COP31\'s final decisions on adaptation and loss-and-damage finance before it closes on 20 November'
+  ],
+  sources: [
+    [
+      'The Business Standard: Govt targets $1.86b in budget support from dev partners in FY27 (14 Nov 2026)',
+      'https://www.tbsnews.net/bangladesh/govt-targets-186b-budget-support-dev-partners-fy27-1601796'
+    ],
+    [
+      'ADB: ADB approves $500 million loan to strengthen disaster resilience in Pakistan (11 Nov 2026)',
+      'https://www.adb.org/news/adb-approves-500-million-loan-strengthen-disaster-resilience-pakistan-0'
+    ],
+    [
+      'Dawn: Asian Development Bank approves $500m loan to help Pakistan strengthen disaster preparedness',
+      'https://www.dawn.com/news/2043774/asian-development-bank-approves-500m-loan-to-help-pakistan-strengthen-disaster-preparedness'
+    ],
+    [
+      'The Express Tribune: Govt seeks $1.7b despite breaches (10 Nov 2026)',
+      'https://tribune.com.pk/story/2639486/govt-seeks-17b-despite-breaches'
+    ],
+    [
+      'Hürriyet Daily News: Türkiye signs $5.1 billion in deals with four development banks at COP31 (12 Nov 2026)',
+      'https://www.hurriyetdailynews.com/turkiye-signs-5-1-billion-in-deals-with-4-development-banks-at-cop31-229303'
+    ],
+    [
+      'Eco-Business: AIIB signs record US$1.6 billion climate policy financing package with COP31 host Türkiye (12 Nov 2026)',
+      'https://www.eco-business.com/news/aiib-signs-record-us16-billion-climate-policy-financing-package-with-cop31-host-turkiye/'
+    ],
+    [
+      'allAfrica: African Development Bank approves USD 503.75 million to back South Africa\'s infrastructure reforms (11 Nov 2026)',
+      'https://allafrica.com/stories/202611120387.html'
+    ],
+    [
+      'La República: BID aprueba US$450 millones para impulsar reformas e inversiones en el sector eléctrico (14 Nov 2026)',
+      'https://www.larepublica.co/economia/bid-aprueba-us-450-millones-para-impulsar-reformas-e-inversiones-en-el-sector-electrico-4525375'
+    ],
+    [
+      'evangelisch.de (epd): Bund hält an Kürzungen im Entwicklungsetat fest (13 Nov 2026)',
+      'https://www.evangelisch.de/inhalte/260988/13-11-2026/bund-haelt-kuerzungen-im-entwicklungsetat-fest'
+    ],
+    [
+      'UN News: COP31 – Climate finance falls short as calls grow for polluters to pay (13 Nov 2026)',
+      'https://news.un.org/en/story/2026/11/1168802'
+    ]
+  ]
+},
 {
   id: 'a3',
   date: '2026-11-08',
