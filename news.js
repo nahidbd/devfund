@@ -20,6 +20,422 @@
 window.DF_NEWS = {
 NEWS: [
 {
+  "id": "n52",
+  "date": "2026-11-21",
+  "dateText": "",
+  "kind": "Policy",
+  "title": "COP31 runs into overtime as revised draft keeps a call to triple adaptation finance by 2035 but drops the $120 billion figure",
+  "summary": "Talks at COP31 in Antalya ran past their 20 November close, with Reuters reporting on 21 November that the presidency said a final deal was close. The revised cover-decision draft released on 19 November asks countries to \"at least triple adaptation finance by 2035\" and proposes an \"Antalya-to-Addis Ababa Roadmap\" on adaptation finance reporting to COP32, but drops the at-least-$120 billion-a-year adaptation figure that appeared in the 16 November draft and leaves the baseline unresolved, according to Eco-Business and Premium Times. Earlier in the session, parties adopted a standalone climate finance work programme but dropped a separate agenda item on tripling adaptation finance, Down To Earth reported. As of the latest reports, no final text had been adopted.",
+  "why": "Without a dollar figure or baseline, adaptation grant flows to NGOs and local implementers stay unpredictable into 2027; watch the final text and the Antalya-to-Addis roadmap for what donors actually commit.",
+  "country": "",
+  "region": "Global",
+  "lender": "",
+  "deal": null,
+  "sources": [
+    [
+      "COP31 climate talks close to final deal, says summit president (Reuters via The Spokesman-Review)",
+      "https://www.spokesman.com/stories/2026/nov/21/cop31-climate-talks-close-to-final-deal-says-summi/"
+    ],
+    [
+      "COP31 draft retains adaptation finance pledge but leaves vulnerable countries without a clear funding figure (Eco-Business)",
+      "https://www.eco-business.com/news/cop31-draft-retains-adaptation-finance-pledge-but-leaves-vulnerable-countries-without-a-clear-funding-figure/"
+    ],
+    [
+      "COP31: New draft text calls for tripling adaptation finance by 2035 (Premium Times)",
+      "https://www.premiumtimesng.com/business/business-news/926431-cop31-new-draft-text-calls-for-tripling-adaptation-finance-by-2035.html"
+    ],
+    [
+      "COP31 adopts climate finance work programme; proposals for adaptation funding, trade measures dropped (Down To Earth)",
+      "https://www.downtoearth.org.in/climate-change/cop31-adopts-climate-finance-work-programme-proposals-for-adaptation-funding-trade-measures-dropped"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n53",
+  "date": "2026-11-17",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $500 million results-based loan for Pakistan's federal pension reforms",
+  "summary": "ADB approved a $500 million results-based loan for the Transforming Public Sector Pension Program, which supports the first phase of Pakistan's Pension Reform Implementation Plan. ADB says federal pension spending has risen nearly fivefold since FY2016 to more than PKR 1 trillion a year under an unfunded, non-contributory scheme paid from the annual budget. The programme backs the move to a defined-contribution scheme for federal civil employees appointed from July 2024, plus better pension management, digital systems for transparency and improved service delivery and financial literacy for beneficiaries.",
+  "why": "Expect advisory work on pension administration, actuarial analysis, digital systems and beneficiary financial literacy.",
+  "country": "Pakistan",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 500,
+    "currency": "USD",
+    "instrument": "Results-based loan",
+    "stage": "Approved",
+    "project": "Transforming Public Sector Pension Program (58372-001)",
+    "agency": "Government of Pakistan (federal pension reform)",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB approves $500 million loan to support Pakistan's federal pension reforms (ADB)",
+      "https://www.adb.org/news/adb-approves-500-million-loan-support-pakistan-federal-pension-reforms"
+    ],
+    [
+      "ADB approves $500m loan for Pakistan's pension reforms (Radio Pakistan)",
+      "https://radio.gov.pk/17-11-2026/adb-approves-500m-loan-for-pakistans-pension-reforms"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n54",
+  "date": "2026-11-20",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $200 million to strengthen financing for Sri Lanka's small businesses",
+  "summary": "ADB approved $200 million for the first subprogramme of the Building a Strong and Inclusive Financial Ecosystem for MSMEs Sector Development Program, split into a $100 million policy-based loan and a $100 million financial intermediation loan, of which $40 million is for green lending, according to reports. Participating financial institutions will on-lend to MSMEs, credit guarantees will be expanded, and at least 20% of MSMEs receiving climate-resilience support must be women-owned or women-led. EconomyNext reported that the policy tranche has a 12-year term with 3 years' grace and the intermediation tranche 15 years with 5 years' grace, and that the cabinet has cleared negotiations on up to $620 million across five subprogrammes.",
+  "why": "The Microfinance and Credit Regulatory Authority, credit-information and financial-literacy work creates openings for financial-sector consultants and microfinance NGOs.",
+  "country": "Sri Lanka",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 200,
+    "currency": "USD",
+    "instrument": "Policy-based loan and financial intermediation loan",
+    "stage": "Approved",
+    "project": "Building a Strong and Inclusive Financial Ecosystem for MSMEs Sector Development Program (Subprogram 1)",
+    "agency": "Government of Sri Lanka / participating financial institutions",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "$200 Million ADB Program to Improve Credit Access for Sri Lanka's Small Businesses (Devdiscourse)",
+      "https://www.devdiscourse.com/article/business/4010213-200-million-adb-program-to-improve-credit-access-for-sri-lankas-small-businesses"
+    ],
+    [
+      "Sri Lanka Cabinet approves $200mn ADB loan for MSMEs (EconomyNext)",
+      "https://economynext.com/sri-lanka-cabinet-approves-200mn-adb-loan-for-msmes-289592/"
+    ],
+    [
+      "ADB news releases (listing, 20 Nov 2026 entry)",
+      "https://www.adb.org/news"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n55",
+  "date": "2026-11-15",
+  "dateText": "",
+  "kind": "Signing",
+  "title": "Bangladesh signs $95 million in additional World Bank financing for urban and municipal services",
+  "summary": "The Economic Relations Division and the World Bank signed $95 million in additional financing for the Resilient Urban and Territorial Development Project, implemented by LGED, The Business Standard reported. The money restores the $95 million that had earlier been moved from the project's original $400 million to its contingency emergency response component. According to TBS, $92 million comes from IDA's Scale-up Window as a shorter-maturity loan (12 years with 6 years' grace) and $3 million from the performance-based allocation at 1.5% over 25 years; the project runs to June 2030.",
+  "why": "Pourashava and city-corporation capacity building in planning, procurement and revenue collection is steady work for municipal-governance consultants and urban NGOs.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 95,
+    "currency": "USD",
+    "instrument": "IDA credit (additional financing)",
+    "stage": "Signed",
+    "project": "Resilient Urban and Territorial Development Project (RUTDP)",
+    "agency": "LGED",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "World Bank provides additional $95m loan for urban development (The Business Standard)",
+      "https://www.tbsnews.net/bangladesh/world-bank-provides-additional-95m-loan-urban-development-1604146"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n56",
+  "date": "2026-11-18",
+  "dateText": "",
+  "kind": "Pipeline",
+  "title": "ADB expands advisory support for over 1,000 MW of solar and battery storage in Bangladesh",
+  "summary": "ADB, Invest Bangladesh and the Bangladesh Power Development Board signed an MoU for ADB to provide transaction advisory services on five more solar and battery-storage projects, making a three-phase programme of six projects with more than 1,000 MW of combined capacity, ADB said. The first phase is the 130 MW Sonagazi solar project in Feni with 26 MWh of battery storage, whose tender is expected to launch this year; ADB aims to mobilise more than $1 billion of private investment. The signing came during a 16–18 November ADB mission that also launched a PPP Monitor for Bangladesh with the finance ministry, according to UNB.",
+  "why": "The tender pipeline matters for solar developers, EPC firms and technical, legal and environmental consultants; land-suitability assessments may involve social-safeguard work.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": null,
+  "sources": [
+    [
+      "ADB, Bangladesh Expand Partnership to Develop 1,000 MW of Solar and Battery Storage (ADB)",
+      "https://www.adb.org/news/adb-bangladesh-expand-partnership-develop-1000-mw-solar-and-battery-storage"
+    ],
+    [
+      "ADB reaffirms support for boosting private investment in Bangladesh (UNB)",
+      "https://unb.com.bd/category/Bangladesh/adb-reaffirms-support-for-boosting-private-investment-in-bangladesh/200653"
+    ],
+    [
+      "ADB to help develop 1,000MW solar, battery projects in Bangladesh (bdnews24)",
+      "https://bdnews24.com/business/vixdsu4p5s"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n57",
+  "date": "2026-11-19",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank approves $45.4 million for Liberia's forest economy",
+  "summary": "The World Bank Board approved the Liberia Forest Economy Project, combining a $40 million IDA credit with a $5.4 million PROGREEN grant, as the first operation in a planned 8–10-year series. It covers six counties, aims to bring about 892,600 hectares under better conservation or management, support 20 community forest management areas and reach about 110,000 people (at least 45% women). The Bank expects about 50,000 jobs and engagement with around 1,000 enterprises through forestry enterprise and skills programmes.",
+  "why": "Community forestry, traceability and enterprise-grant schemes are classic NGO and forestry-consultant work in Liberia.",
+  "country": "Liberia",
+  "region": "Africa",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 45.4,
+    "currency": "USD",
+    "instrument": "IDA credit and PROGREEN grant",
+    "stage": "Approved",
+    "project": "Liberia Forest Economy Project (P508345)",
+    "agency": "Forestry Development Authority",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "World Bank Group Approves $45.4 Million to Support Liberia's Forest Economy (World Bank)",
+      "https://www.worldbank.org/en/news/press-release/2026/11/19/world-bank-group-approves-45-4-million-to-support-liberia-forest-economy"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n58",
+  "date": "2026-11-17",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "AfDB doubles its final budget-support loan to Eswatini to $68.44 million",
+  "summary": "The AfDB Board approved a $68.44 million loan for the second phase of Eswatini's Enhancing Economic Resilience and Competitiveness Programme, twice the $34.2 million originally planned, under its Global Energy and Fertiliser Crisis Response Framework. With the $47.5 million first phase approved in June 2025, AfDB support for the programme totals $115.94 million. The reforms cover public financial management and debt transparency, protection of social spending, cheaper business registration and energy security; the Bank expects about $150 million from other partners in 2026/27.",
+  "why": "A linked grant funds a financial-inclusion baseline survey and MSME legislation work, small but relevant for local consultants.",
+  "country": "Eswatini",
+  "region": "Africa",
+  "lender": "AfDB",
+  "deal": {
+    "amount": 68.44,
+    "currency": "USD",
+    "instrument": "Budget support loan",
+    "stage": "Approved",
+    "project": "Enhancing Economic Resilience and Competitiveness Programme, Phase II",
+    "agency": "Government of Eswatini",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "African Development Bank Group approves US$68.44 million to complete Eswatini reform programme (AfDB)",
+      "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-approves-us6844-98665"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n59",
+  "date": "2026-11-17",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "AfDB approves $102 million package through Nigeria's Sterling Bank for SMEs and smallholder farmers",
+  "summary": "The AfDB approved a $102 million package for Sterling Bank Nigeria: a $50 million line of credit, a $20 million sustainable loan, a $2 million concessional loan and a $30 million trade-finance guarantee, DevelopmentAid reported. At least 30% of the credit line goes to women- and youth-owned firms, and the bank expects to support at least 200 businesses and up to 6,000 jobs. Part of the concessional money flows through a microlending programme run with UNHCR to reach more than 5,000 smallholders and agri-SMEs hit by displacement and climate shocks.",
+  "why": "The UNHCR-linked microlending scheme is relevant to NGOs working with displaced farming communities in Nigeria.",
+  "country": "Nigeria",
+  "region": "Africa",
+  "lender": "AfDB",
+  "deal": {
+    "amount": 102,
+    "currency": "USD",
+    "instrument": "Line of credit, loans and trade-finance guarantee",
+    "stage": "Approved",
+    "project": "Sterling Bank Nigeria SME and agri-finance package",
+    "agency": "Sterling Bank Nigeria",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "AfDB approves US$102 million package through Sterling Bank for SMEs and smallholder farmers (DevelopmentAid)",
+      "https://www.developmentaid.org/news-stream/post/215000/afdb-approves-us102-million-package-through-sterling-bank-for-smes-and-smallholder-farmers"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n60",
+  "date": "2026-11-17",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "EBRD lends $100 million to National Bank of Egypt for microenterprise finance",
+  "summary": "The EBRD is lending up to $100 million (€87 million) to the National Bank of Egypt, which will on-lend to microfinance institutions serving microenterprises. The bank says the focus is on women-led businesses and firms outside the main cities. Technical assistance will come through the EBRD's Advice for Small Business programme.",
+  "why": "Advice for Small Business typically hires local consultants for training and advisory work with microenterprises.",
+  "country": "Egypt",
+  "region": "Middle East and North Africa",
+  "lender": "EBRD",
+  "deal": {
+    "amount": 100,
+    "currency": "USD",
+    "instrument": "Loan (credit line)",
+    "stage": "Approved",
+    "project": "NBE microfinance credit line",
+    "agency": "National Bank of Egypt",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "EBRD lends US$ 100 million to National Bank of Egypt (EBRD)",
+      "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-lends-us--100-million-to-national-bank-of-egypt.html"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n61",
+  "date": "2026-11-17",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $250 million policy-based loan for Armenia's fiscal and capital-market reforms",
+  "summary": "ADB approved a $250 million policy-based loan for the first of three subprogrammes (2026–2028) under the Resilient Economic and Fiscal Outcomes through Robust Markets (REFORM) programme. It supports tax and customs administration, state-enterprise governance, updated capital-market and investor-protection rules, green and social financing instruments, and bringing environmental considerations into fiscal decisions. AFD is providing parallel cofinancing, ADB said.",
+  "why": "Capital-market regulation and green-finance instrument design are niche advisory openings for financial-sector consultants.",
+  "country": "Armenia",
+  "region": "Europe and Central Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 250,
+    "currency": "USD",
+    "instrument": "Policy-based loan",
+    "stage": "Approved",
+    "project": "Resilient Economic and Fiscal Outcomes through Robust Markets (REFORM), Subprogram 1",
+    "agency": "Government of Armenia",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB Approves $250 Million Loan to Strengthen Armenia's Fiscal Resilience and Financial Markets (ADB)",
+      "https://www.adb.org/news/adb-approves-250-million-loan-strengthen-armenia-fiscal-resilience-and-financial-markets"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n62",
+  "date": "2026-11-17",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB raises budget grant to Nauru to $8.56 million as Middle East conflict pushes up costs",
+  "summary": "ADB approved an $8.56 million Asian Development Fund grant for the second and final subprogramme of Nauru's Improving Fiscal Sustainability Program, including $3.56 million in extra support reallocated from ADF resources to offset higher fuel, shipping and import costs. ADB puts Nauru's projected FY2027 deficit without grants at $43.7 million, or 20.7% of GDP. Reforms include a new Public Debt Act, a revised fiscal framework, revenue measures and a targeted 21.8% cut in transfers to state-owned enterprises.",
+  "why": "",
+  "country": "Nauru",
+  "region": "Pacific",
+  "lender": "ADB",
+  "deal": {
+    "amount": 8.56,
+    "currency": "USD",
+    "instrument": "ADF grant (policy-based)",
+    "stage": "Approved",
+    "project": "Improving Fiscal Sustainability Program, Subprogram 2",
+    "agency": "Government of Nauru",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB Increases Naoero Support as Middle East Conflict Drives Up Costs (ADB)",
+      "https://www.adb.org/news/adb-increases-naoero-support-middle-east-conflict-drives-costs"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n63",
+  "date": "2026-11-19",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "EIB Group approves €14 billion in new financing, about a third for energy",
+  "summary": "The EIB and EIF boards approved €14 billion of new financing at meetings in Luxembourg, including €4.2 billion for clean-energy infrastructure in the EU and €3.8 billion for business competitiveness, the bank said. Outside the EU, EIB Global projects approved include waste management in Gabon, water infrastructure in Jordan and climate adaptation and rural development in Uzbekistan; the release does not give amounts for these.",
+  "why": "Watch the EIB Global projects in Gabon, Jordan and Uzbekistan for implementation-support and environmental and social consultancy tenders.",
+  "country": "",
+  "region": "Europe and Central Asia",
+  "lender": "EIB",
+  "deal": null,
+  "sources": [
+    [
+      "EIB Group approves €14 billion in new financing with focus on EU energy autonomy (EIB)",
+      "https://www.eib.org/en/press/all/2026-424-eib-group-approves-eur14-billion-in-new-financing-with-focus-on-eu-energy-autonomy"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n64",
+  "date": "2026-11-16",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank commits $30 million in results-based climate finance to Ecuador through TCAF",
+  "summary": "The World Bank Group approved a $30 million firm commitment from the Transformative Carbon Asset Facility (TCAF) for Ecuador, paying for verified emission reductions rather than promises. The Bank says Ecuador is the first country in Latin America and the Caribbean, and the third worldwide, to run such a programme, and the first to apply policy crediting to transport. It includes technical assistance on carbon markets, MRV systems and climate governance, led by the Ministry of Environment and Energy.",
+  "why": "MRV, carbon-market readiness and transport-emissions verification are specialist consulting areas likely to see demand.",
+  "country": "Ecuador",
+  "region": "Latin America and the Caribbean",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 30,
+    "currency": "USD",
+    "instrument": "Results-based climate finance (TCAF trust fund)",
+    "stage": "Approved",
+    "project": "TCAF Ecuador",
+    "agency": "Ministry of Environment and Energy",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "Ecuador Opens New Climate Finance Opportunities with World Bank Group Support (World Bank)",
+      "https://www.worldbank.org/en/news/press-release/2026/11/16/ecuador-opens-new-climate-finance-opportunities-with-world-bank-group-support"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n65",
+  "date": "2026-11-17",
+  "dateText": "",
+  "kind": "Policy",
+  "title": "Four governments pledge $200 million to GEF funds at COP31; GEF-9 pledges pass $4.5 billion",
+  "summary": "Denmark, Korea, Belgium and Germany announced about $200 million for the GEF family of funds at COP31, the GEF said, taking pledges to GEF-9 (2026–2030) above $4.5 billion. Denmark plans DKK 800 million for the GEF Trust Fund, Korea KRW 10 billion, and Belgium €50 million for the Least Developed Countries Fund; Germany proposed €10 million for the LDCF and €8 million for the SCCF, subject to Bundestag approval. As of August 2026 the LDCF had provided $2.47 billion for 446 projects.",
+  "why": "LDCF and SCCF money flows through accredited agencies into adaptation projects that NGOs and consultants often implement.",
+  "country": "",
+  "region": "Global",
+  "lender": "GEF",
+  "deal": null,
+  "sources": [
+    [
+      "Governments announce additional $200 million to GEF family of funds at COP31 (GEF)",
+      "https://www.thegef.org/newsroom/press-releases/governments-announce-additional-200-million-gef-family-funds-cop31"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n66",
+  "date": "2026-11-17",
+  "dateText": "",
+  "kind": "Policy",
+  "title": "Adaptation Fund raises only about $50 million in new pledges at COP31, against a $300 million annual target",
+  "summary": "The Adaptation Fund received about $50.2 million in new pledges at COP31: Spain €25 million, Germany €10 million, Ireland €6 million, the Brussels region of Belgium €2.9 million, Portugal €1 million and first-time contributor Estonia €300,000, the fund said. Hürriyet Daily News noted this is about one-sixth of the fund's annual target of at least $300 million, and that the US, UK, Canada, France, Italy and Australia made no new commitments. The fund's 2026–2029 goal is at least $1.2 billion, and its active pipeline is a record of nearly $2.4 billion.",
+  "why": "The Adaptation Fund offers grants and direct access for national entities, so the shortfall limits a key source of grant funding for local adaptation projects.",
+  "country": "",
+  "region": "Global",
+  "lender": "Adaptation Fund",
+  "deal": null,
+  "sources": [
+    [
+      "Adaptation Fund Mobilizes $50 Million (Adaptation Fund)",
+      "https://www.adaptation-fund.org/adaptation-fund-mobilizes-50-million/"
+    ],
+    [
+      "COP31's Adaptation Fund receives lackluster support from wealthy nations (Hürriyet Daily News)",
+      "https://www.hurriyetdailynews.com/cop31s-adaptation-fund-receives-lackluster-support-from-wealthy-nations-229596"
+    ]
+  ],
+  "trust": "official"
+},
+{
   id: 'n41',
   date: '2026-11-14',
   kind: 'Pipeline',
@@ -903,6 +1319,109 @@ NEWS: [
 ],
 
 ANALYSES: [
+{
+  "id": "a5",
+  "date": "2026-11-22",
+  "title": "Triple, but from what? COP31's adaptation finance promise loses its number as the grant funds come up short",
+  "standfirst": "COP31 in Antalya ran past its scheduled close with a draft that still asks countries to at least triple adaptation finance by 2035 but no longer says how much that is. The money actually pledged to the grant-based climate funds during the fortnight was modest. For NGOs, local implementers and consultants who rely on adaptation grants, the signal is that grant money will stay scarce and hard to predict into 2027.",
+  "keynums": [
+    [
+      "$120bn",
+      "Annual adaptation-finance figure in the 16 November COP31 draft, dropped from the 19 November text [2][4]"
+    ],
+    [
+      "$50m",
+      "New pledges to the Adaptation Fund at COP31, against a $300 million annual target [6][7]"
+    ],
+    [
+      "$200m",
+      "New pledges to the GEF family of funds at COP31; GEF-9 pledges now exceed $4.5 billion [8]"
+    ],
+    [
+      "$152bn",
+      "UNCTAD's projection for total ODA in 2026, the lowest since 2014 [13]"
+    ]
+  ],
+  "body": [
+    [
+      "The short version",
+      "The draft COP31 cover decision keeps the call to \"at least triple adaptation finance by 2035\" but drops the figure of at least $120 billion a year that appeared in an earlier draft, and leaves open the baseline against which tripling is measured [2][3][4]. The details are pushed into an \"Antalya-to-Addis Ababa\" roadmap that reports to COP32 in 2027 [3]. Meanwhile, new money pledged to the grant-based funds was small: about $50 million for the Adaptation Fund [6] and about $200 million for the GEF family of funds [8]. As of 22 November, reports said talks had run into overtime and a final text had not yet been confirmed as adopted [1][10][12]."
+    ],
+    [
+      "What happened",
+      "The 16 November draft spoke of at least $120 billion a year in adaptation finance; the 19 November revision removed the number [2][4]. The Least Developed Countries Group, which represents 44 countries, had pressed for 2025 as the baseline year, and the revised text instead asks the Standing Committee on Finance to report on baseline options [2]. The draft calls for adaptation finance that is \"adequate, predictable, grant-based and highly concessional\" [3], and puts adaptation needs at about $305 billion a year [3][4]. Earlier in the session, parties adopted a standalone climate finance work programme but dropped a separate agenda item on tripling adaptation finance [5]. UNEP's Adaptation Gap Report 2026 puts international public adaptation finance at $28.2–31.7 billion in 2024 [5].\n\nOn the funds: the Adaptation Fund said it mobilised about $50.2 million, led by Spain (€25 million), Germany (€10 million) and Ireland (€6 million), with Estonia contributing for the first time [6]. That is about one-sixth of its $300 million annual target, against a record pipeline of about $2.4 billion in requests [6][7]. Hürriyet Daily News reported that the US, UK, Canada, France, Italy and Australia made no new Adaptation Fund pledges [7]. The GEF reported about $200 million in new pledges to its family of funds, including Denmark's planned DKK 800 million for GEF-9 and Belgium's €50 million for the Least Developed Countries Fund [8]. The loss and damage fund has received $486 million against $2.8 billion in requests, with the EU pledging €25 million at COP31 [4]. The Green Climate Fund's third replenishment received its first pledge, $400,000 from Solomon Islands [9]."
+    ],
+    [
+      "What it means for NGOs, firms and consultants",
+      "Grant windows that fund local adaptation directly — the Adaptation Fund's direct-access and locally led windows, the GEF's Least Developed Countries Fund and the loss and damage fund — will keep competing for limited money. A record pipeline at the Adaptation Fund against a fraction of its target means more proposals chasing each dollar, so national implementing entities and NGO partners should expect longer waits and tougher selection [6][7]. The gap between needs of about $305 billion a year [3] and $28–32 billion of international public adaptation finance [5] is likely to be filled, where it is filled at all, by development-bank loans and policy-based lending rather than grants. That shifts consulting demand towards project preparation, climate-risk assessment and safeguards work inside loan-financed programmes. With total ODA projected to fall to $152 billion in 2026 and 16 of 33 DAC donors announcing cuts [13], few bilateral donors are likely to fill the grant gap in the near term."
+    ],
+    [
+      "DevFund's assessment",
+      "This is DevFund's view, not a finding of the sources. Dropping the number from the tripling pledge matters less for headline politics than for planning: without a baseline, no one can track whether a donor is on course, and adaptation budgets become easier to cut quietly. The useful signals for organisations that depend on adaptation grants are not the summit text but the pledge tables: the Adaptation Fund's $50 million [6], the GEF's $200 million [8] and the slow start to GCF-3 [9]. Until those numbers rise, NGOs should diversify towards loan-financed adaptation programmes, where implementation partners and consultants are still needed, and position early for the GCF-3 and GEF-9 programming cycles, while treating the Antalya-to-Addis roadmap as a process to watch rather than a source of money."
+    ]
+  ],
+  "watch": [
+    "Whether the final COP31 text, once adopted, restores a dollar figure or baseline for tripling adaptation finance",
+    "The terms of reference for the Antalya-to-Addis Ababa roadmap and the Standing Committee on Finance's baseline report before COP32 in 2027",
+    "GCF-3 replenishment pledges in 2027 and the final size of GEF-9",
+    "Adaptation Fund board decisions on how to ration its $2.4 billion pipeline",
+    "Donor 2027 budgets, especially countries that made no new adaptation pledges at COP31"
+  ],
+  "sources": [
+    [
+      "Reuters via The Spokesman-Review: COP31 climate talks close to final deal, says summit president (21 Nov 2026)",
+      "https://www.spokesman.com/stories/2026/nov/21/cop31-climate-talks-close-to-final-deal-says-summi/"
+    ],
+    [
+      "Eco-Business: COP31 draft retains adaptation finance pledge but leaves vulnerable countries without a clear funding figure (20 Nov 2026)",
+      "https://www.eco-business.com/news/cop31-draft-retains-adaptation-finance-pledge-but-leaves-vulnerable-countries-without-a-clear-funding-figure/"
+    ],
+    [
+      "Premium Times: COP31 new draft text calls for tripling adaptation finance by 2035 (19 Nov 2026)",
+      "https://www.premiumtimesng.com/business/business-news/926431-cop31-new-draft-text-calls-for-tripling-adaptation-finance-by-2035.html"
+    ],
+    [
+      "Health Policy Watch: COP31 draft deal drops fossil fuel references as final session goes into overtime (Nov 2026)",
+      "https://healthpolicy-watch.news/cop31-draft-deal-drops-fossil-fuels-references-as-final-session-goes-into-overtime/"
+    ],
+    [
+      "Down To Earth: COP31 adopts climate finance work programme; proposals for adaptation funding, trade measures dropped",
+      "https://www.downtoearth.org.in/climate-change/cop31-adopts-climate-finance-work-programme-proposals-for-adaptation-funding-trade-measures-dropped"
+    ],
+    [
+      "Adaptation Fund: Adaptation Fund mobilizes $50 million (17 Nov 2026)",
+      "https://www.adaptation-fund.org/adaptation-fund-mobilizes-50-million/"
+    ],
+    [
+      "Hürriyet Daily News: COP31's adaptation fund receives lackluster support from wealthy nations (19 Nov 2026)",
+      "https://www.hurriyetdailynews.com/cop31s-adaptation-fund-receives-lackluster-support-from-wealthy-nations-229596"
+    ],
+    [
+      "GEF: Governments announce additional $200 million for GEF family of funds at COP31 (17 Nov 2026)",
+      "https://www.thegef.org/newsroom/press-releases/governments-announce-additional-200-million-gef-family-funds-cop31"
+    ],
+    [
+      "Green Climate Fund: COP31 – GCF showcases climate impact amid calls for ambitious replenishment (12 Nov 2026)",
+      "https://www.greenclimate.fund/about/news-and-updates/cop31-green-climate-fund-showcases-climate-impact-amidst-calls-ambitious-replenishment-fund"
+    ],
+    [
+      "Hürriyet Daily News: COP31 talks in Antalya extended (21 Nov 2026)",
+      "https://www.hurriyetdailynews.com/cop31-concludes-in-antalya-after-two-weeks-of-climate-talks-229651"
+    ],
+    [
+      "Climate Home News: COP31 ministers and the second draft (19 Nov 2026)",
+      "https://climatechangenews.com/2026/11/19/cop31-antalya-turkiye-australia-ministers-agremeent-fossil-fuels-electrification"
+    ],
+    [
+      "Business Recorder / Reuters: Countries race to secure COP31 deal after fossil fuel row (22 Nov 2026)",
+      "https://www.brecorder.com/news/40450186/countries-race-to-secure-cop31-deal-after-fossil-fuel-row"
+    ],
+    [
+      "Down To Earth: Official development assistance to fall for third year in 2026, hitting $152 billion – UNCTAD (9 Oct 2026)",
+      "https://www.downtoearth.org.in/economy/official-development-assistance-to-fall-for-third-year-in-2026-hitting-152-billion-unctad"
+    ]
+  ]
+},
 {
   id: 'a4',
   date: '2026-11-15',
