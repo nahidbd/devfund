@@ -559,10 +559,11 @@ V.coi = () => page('Conflict of interest', 'Our conflict-of-interest statement',
   <li>We use only information already public on the issuer's own site.</li>
   <li>Using the Proposal and Bid Desk has no effect on what is listed or how it is shown.</li>
   <li>Sponsored or featured placement, if introduced, will always be labelled and will never change verification.</li></ul>
-  <p>Questions about this statement: <a href="#report">contact us</a>.</p>`);
+  <p>Questions about this statement: email <a href="mailto:hello@synapseconsulting.services">hello@synapseconsulting.services</a>.</p>`);
 V.about = () => page('About', 'About DevFund', `
   <p>DevFund is a free portal for development-sector funding, tenders and jobs. It serves NGOs and civil society organisations, international NGOs, consulting firms, individual consultants and job seekers worldwide, including remote and home-based work, with an in-depth desk for Bangladesh.</p>
-  <p>It is a venture of Synapse Consulting ("Think. Connect. Transform.") and the sister site of <a href="https://digivern.pages.dev">Digivern</a>, which covers news and analysis on digital governance.</p>
+  <p>It is a venture of Synapse Consulting ("Think. Connect. Transform.") and the sister site of <a href="https://govtec.org">GovTec</a>, the Governance &amp; Technology Centre, which covers news and analysis on digital governance.</p>
+  <h2>Contact</h2><p>Email <a href="mailto:hello@synapseconsulting.services">hello@synapseconsulting.services</a>. To send an opportunity, report a problem or ask the Proposal and Bid Desk for help, you can also use the forms: <a href="#submit">Post an opportunity</a>, <a href="#report">Report a problem</a>, <a href="#bid-desk">Proposal and Bid Desk</a>.</p>
   <h2>During the beta</h2><p>Everything on DevFund is free. Email alerts, organisation profiles that rank open calls by fit, and a Bangla interface are planned next.</p>
   <h2>Read more</h2><ul><li><a href="#methodology">How DevFund works</a></li><li><a href="#sources">Our sources</a></li><li><a href="#coi">Conflict of interest</a></li><li><a href="#corrections">Corrections log</a></li></ul>`);
 function notFound(){ return `<div class="empty stack"><h1>Page not found</h1><p>This page or listing does not exist, or it has been removed.</p><a href="#opportunities">Browse open opportunities</a></div>`; }

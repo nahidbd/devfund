@@ -1,6 +1,6 @@
 # DevFund
 
-Funding, tenders, jobs and remote consultancies for the development sector worldwide, with an in-depth Bangladesh desk. A venture of Synapse Consulting and sister site of [Digivern](https://digivern.pages.dev).
+Funding, tenders, jobs and remote consultancies for the development sector worldwide, with an in-depth Bangladesh desk. A venture of Synapse Consulting and sister site of [GovTec](https://govtec.org).
 
 ## Files
 
@@ -13,7 +13,7 @@ Funding, tenders, jobs and remote consultancies for the development sector world
 | `_headers` | Security headers |
 | `wrangler.toml` | Cloudflare Pages settings and the `devfund-data` database binding |
 | `functions/api/form.js` | Stores form submissions (post an opportunity, report a problem, Proposal Desk, digest sign-up) in the `submissions` table |
-| `functions/api/hit.js`, `stats.js` | Page-view counting and totals (no cookies, no IP addresses), as on Digivern |
+| `functions/api/hit.js`, `stats.js` | Page-view counting and totals (no cookies, no IP addresses), as on GovTec |
 
 ## Publishing
 
@@ -24,3 +24,7 @@ Form submissions are stored in the D1 database `devfund-data` (table `submission
 ## Weekly update
 
 A scheduled task runs every Sunday at 07:12 Dhaka time. It re-checks open listings, adds new verified listings and Fund News items from the past week, writes one analysis, refreshes `DIGEST`, updates `UPDATED` and `TODAY`, and publishes. Closed listings drop off the board automatically at their deadline and stay reachable by link.
+
+## Contact
+
+DevFund's contact email is hello@synapseconsulting.services (footer, About page and conflict-of-interest statement).
