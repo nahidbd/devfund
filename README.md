@@ -28,3 +28,5 @@ A scheduled task runs every Sunday at 07:12 Dhaka time. It re-checks open listin
 ## Contact
 
 DevFund's contact email is hello@synapseconsulting.services (footer, About page and conflict-of-interest statement).
+
+Form submissions are saved in the D1 database (read by the weekly update) and a copy is sent to Netlify Forms on devfund-forms.netlify.app (Netlify project `devfund-forms`, built from the `netlify-forms` branch), which emails each one to hello@synapseconsulting.services.

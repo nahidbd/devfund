@@ -500,6 +500,7 @@ V.subscribe = () => formPage('subscribe', 'Weekly Digest by email', 'Get the Wee
   `${fld('email','Email','email',true)}
    ${fld('interests','Topics, countries or types you want (for example: climate grants in East Africa, remote evaluation consultancies)','text',false)}`, 'Keep me posted',
   'One email when the service starts, then only what you ask for. Unsubscribe any time.');
+const FORM_SUBJECT = {'submit-opportunity':'DevFund: opportunity sent for listing (%{submissionId})','report-problem':'DevFund: problem reported (%{submissionId})','bid-desk':'DevFund Proposal and Bid Desk request (%{submissionId})','subscribe':'DevFund: new digest sign-up (%{submissionId})'};
 function bindForm(){
   const f = main.querySelector('form[data-form]'); if(!f) return;
   f.onsubmit = e => {
@@ -507,6 +508,8 @@ function bindForm(){
     if(!f.checkValidity()){ f.reportValidity(); return; }
     const data = Object.fromEntries(new FormData(f)); data['form-name'] = f.dataset.form;
     const b = f.querySelector('button[type=submit]'); b.disabled = true;
+    /* A copy goes to Netlify Forms (devfund-forms.netlify.app), which emails each submission to hello@synapseconsulting.services. */
+    try { fetch('https://devfund-forms.netlify.app/', {method:'POST', mode:'no-cors', body:new URLSearchParams({...data, subject: FORM_SUBJECT[data['form-name']] || 'DevFund form'})}).catch(() => {}); } catch(_) {}
     fetch('/api/form', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(data)})
       .then(r => r.json().then(j => { if(!r.ok || !j.ok) throw 0; }).then(() => { f.outerHTML = `<div class="box stack" style="max-width:720px"><h2>Thank you</h2><p>Your message has been received. ${f.dataset.form === 'submit-opportunity' ? 'We will check it against the official notice before publishing.' : f.dataset.form === 'subscribe' ? 'We will write when email delivery starts.' : 'We will get back to you soon.'}</p><a href="#">Back to the home page</a></div>`; }))
       .catch(() => { b.disabled = false; toast('Could not send right now. Please try again in a minute.'); });
