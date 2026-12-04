@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevFund</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://devfund.pages.dev/">
+<meta http-equiv="refresh" content="0; url=https://devfund.pages.dev/">
+<style>body{margin:0;background:#FFFFFF;color:#16202E;font-family:Georgia,"Times New Roman",serif;text-align:center;padding:72px 16px}a{color:#13867C;font-weight:700}</style>
+</head>
+<body>
+<p>DevFund is at <a href="https://devfund.pages.dev/">devfund.pages.dev</a>.</p>
+<!-- This branch only holds the Netlify Forms definitions for devfund-forms.netlify.app. The forms on devfund.pages.dev send a copy here so each submission is emailed to the editor. Field names must match functions/api/form.js and app.js. -->
+<form name="submit-opportunity" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="submit-opportunity"><input type="hidden" name="subject" value="DevFund: opportunity sent for listing (%{submissionId})">
+  <input name="bot-field"><input name="org"><input name="name"><input name="email" type="email"><select name="type"><option>x</option></select>
+  <input name="title"><input name="url"><input name="deadline"><textarea name="notes"></textarea>
+</form>
+<form name="report-problem" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="report-problem"><input type="hidden" name="subject" value="DevFund: problem reported (%{submissionId})">
+  <input name="bot-field"><input name="listing"><select name="problem"><option>x</option></select><textarea name="details"></textarea><input name="email" type="email">
+</form>
+<form name="bid-desk" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="bid-desk"><input type="hidden" name="subject" value="DevFund Proposal and Bid Desk request (%{submissionId})">
+  <input name="bot-field"><input name="name"><input name="org"><input name="email" type="email"><select name="service"><option>x</option></select>
+  <input name="listing"><input name="deadline"><textarea name="details"></textarea>
+</form>
+<form name="subscribe" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="subscribe"><input type="hidden" name="subject" value="DevFund: new digest sign-up (%{submissionId})">
+  <input name="bot-field"><input name="email" type="email"><input name="interests">
+</form>
+</body>
+</html>
