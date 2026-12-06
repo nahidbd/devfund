@@ -20,6 +20,430 @@
 window.DF_NEWS = {
 NEWS: [
 {
+  "id": "n67",
+  "date": "2026-12-04",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $245.19 million for 200 new passenger carriages for Bangladesh Railway",
+  "summary": "ADB approved a $245.19 million loan for the Railway Rolling Stock Project Phase 2. It will pay for 200 new metre-gauge passenger carriages, four relief cranes and four underfloor wheel lathes, plus upgrades to maintenance, safety and asset-management systems. ADB says at least 85% of the new carriages will run on the Dhaka–Cumilla–Chattogram–Cox's Bazar section of the SASEC rail corridor. The government is adding $94.62 million, for a total cost of $339.81 million, and implementation runs from December 2026 to June 2031. ADB's targets for 2032 include raising metre-gauge on-time performance from 65% to 85% and annual passengers from 52 million to 65 million.",
+  "why": "The money is mostly for rolling stock and equipment, so most of the opportunities will be large supply contracts. Expect smaller consulting roles in maintenance systems, asset management, accessibility standards and project supervision.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 245.19,
+    "currency": "USD",
+    "instrument": "Loan",
+    "stage": "Approved",
+    "project": "Railway Rolling Stock Project Phase 2",
+    "agency": "Bangladesh Railway",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB approves $245 million loan to improve passenger rail services in Bangladesh (ADB, 4 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-245-million-loan-improve-passenger-rail-services-bangladesh"
+    ],
+    [
+      "ADB approves $245m loan to modernise passenger rail services in Bangladesh (The Business Standard, 4 Dec 2026)",
+      "https://www.tbsnews.net/economy/adb-approves-245m-loan-modernise-passenger-rail-services-bangladesh-1622831"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n68",
+  "date": "2026-12-03",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $100 million for high-value crops and agribusiness in Bangladesh",
+  "summary": "ADB approved a $100 million concessional loan and a $700,000 technical assistance grant for the High-Value Crop Commercialization and Productivity Improvement Project (55095-002). The project includes a $60 million credit line for at least 800 small and medium-sized agricultural enterprises to invest in cold storage, processing, grading, packaging and other post-harvest facilities. At least 20% of the enterprises supported must be owned or managed by women, and at least 14,000 women are to be trained in home-based processing. The government adds $5.72 million, for a total cost of $105.72 million. ADB's targets for 2031 include a 10% yield increase for the listed crops.",
+  "why": "Agribusiness SMEs could get credit through the $60 million credit line. NGOs working on women's enterprise and post-harvest training are possible partners for the training of 14,000 women. Consultants can expect work on credit-line administration, value-chain development and monitoring.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 100,
+    "currency": "USD",
+    "instrument": "Concessional loan",
+    "stage": "Approved",
+    "project": "High-Value Crop Commercialization and Productivity Improvement Project (55095-002)",
+    "agency": "Government of Bangladesh (executing agency not named in ADB release)",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB approves $100 million to transform high-value crops and agribusiness in Bangladesh (ADB, 3 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-100-million-transform-high-value-crops-agribusiness-bangladesh"
+    ],
+    [
+      "ADB approves $100m financing to modernise Bangladesh's agribusiness sector (Daily Waadaa, 3 Dec 2026)",
+      "https://www.dailywaadaa.com/economy/2026/12/03/adb-approves-100m-financing-to-modernise-bangladeshs-agribusiness-sector"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n69",
+  "date": "2026-12-03",
+  "dateText": "",
+  "kind": "Signing",
+  "title": "Viet Nam signs $500 million ADB policy-based loan for private-sector competitiveness",
+  "summary": "ADB and the Government of Viet Nam signed a $500 million policy-based loan in Hanoi on 3 December. It is the first subprogramme of the Accelerating Competitiveness and Trade Program. ADB says the reforms cover three areas. The first is simpler business registration, more support for small and medium-sized enterprises and better access to digital finance. The second is stronger tax and investment frameworks and public-private partnerships. The third is modernised customs, e-commerce governance and digital trade. The programme supports Resolution 68 on private economic development, which aims for the private sector to contribute more than 60% of GDP by 2045. The release does not give the approval date.",
+  "why": "Later subprogrammes and linked technical assistance on customs modernisation, SME support and PPP frameworks may bring consultancy assignments.",
+  "country": "Viet Nam",
+  "region": "East Asia and Pacific",
+  "lender": "ADB",
+  "deal": {
+    "amount": 500,
+    "currency": "USD",
+    "instrument": "Policy-based loan",
+    "stage": "Signed",
+    "project": "Accelerating Competitiveness and Trade Program, Subprogram 1",
+    "agency": "Government of Viet Nam",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB, Viet Nam Sign $500 Million Loan to Boost Private Sector Growth and Competitiveness (ADB)",
+      "https://www.adb.org/news/adb-viet-nam-sign-500-million-loan-boost-private-sector-growth-and-competitiveness"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n70",
+  "date": "2026-12-02",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $150 million for rural water and sanitation in Sindh, co-financing the World Bank-led STAR WASH programme",
+  "summary": "ADB approved a $150 million concessional loan for the Sindh Transformational Accelerated Rural Water Supply, Sanitation, and Hygiene Services Phase 1 Project (STAR WASH-1, 60066-001). ADB says the project will reach about 1.5 million people in 10 of Sindh's poorest rural districts, combining water and sanitation works with hygiene behaviour-change programmes, community engagement and training for local authorities. The World Bank is lead lender under the two banks' Full Mutual Reliance Framework. The Nation reported that the World Bank board had approved $300 million for the same project in mid-November, and that the total cost is $540 million, including $90 million from the Sindh government. Sindh People Housing for Flood Affectees (SPHF) will implement the project.",
+  "why": "WASH NGOs in rural Sindh are likely partners for hygiene behaviour change and community engagement. Firms can expect supervision, design and capacity-building contracts, procured under World Bank rules because the World Bank is lead lender.",
+  "country": "Pakistan",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 150,
+    "currency": "USD",
+    "instrument": "Concessional loan",
+    "stage": "Approved",
+    "project": "Sindh STAR WASH-1 (60066-001)",
+    "agency": "Sindh People Housing for Flood Affectees (SPHF)",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB approves $150 million loan for rural water and hygiene services in Sindh, Pakistan (ADB, 2 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-150-million-loan-rural-water-and-hygiene-services-sindh-pakistan"
+    ],
+    [
+      "ADB approves $150 million loan for Pakistan (Pakistan Observer, 2 Dec 2026)",
+      "https://pakobserver.net/?p=790817"
+    ],
+    [
+      "World Bank approves $300 million loan for Pakistan (The Nation, 15 Nov 2026)",
+      "https://www.nation.com.pk/15-Nov-2026/world-bank-approves-dollar-300-million-loan-pakistan"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n71",
+  "date": "2026-12-02",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $92.1 million for urban infrastructure in eight towns in Nagaland, India",
+  "summary": "ADB approved a $92.1 million loan for the Nagaland Urban Infrastructure Development Project, covering eight district headquarter towns. ADB says the project will lay or upgrade 200 km of water supply networks and build 10 service reservoirs serving over 16,000 households. It will also upgrade 73 km of roads, rehabilitate over 48 km of stormwater drains, stabilise landslide-prone areas, and support municipal revenue reforms and digital urban-management systems.",
+  "why": "Expect design-and-supervision, municipal finance and digital-systems consulting, and possible community engagement roles in the eight towns.",
+  "country": "India",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 92.1,
+    "currency": "USD",
+    "instrument": "Loan",
+    "stage": "Approved",
+    "project": "Nagaland Urban Infrastructure Development Project (54166-002)",
+    "agency": "Government of Nagaland",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB approves $92.1 million loan to improve urban infrastructure and services in Nagaland, India (ADB, 2 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-92-1-million-loan-improve-urban-infrastructure-and-services-nagaland-india"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n72",
+  "date": "2026-12-02",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "IMF board completes Sri Lanka's seventh EFF review, releasing about $340 million",
+  "summary": "The IMF Executive Board completed the seventh review of Sri Lanka's 48-month Extended Fund Facility, together with the 2026 Article IV consultation, releasing SDR 254 million (about $340 million), according to Sri Lankan media. That brings disbursements to about SDR 2.03 billion ($2.7 billion) under the roughly $3 billion arrangement, leaving one final review before the programme ends in March 2027. The Sunday Times reports that presenting a 2027 budget consistent with the programme was a prior action, and that the Board waived minor, temporary non-observances on end-June reserves, external payment arrears and import restrictions. Staff-level agreement on the review was reached on 4 October.",
+  "why": "The programme ends in March 2027, so attention turns to whether Sri Lanka can borrow from markets without the IMF. Multilateral budget support and the 2027 budget will decide how much is left for social protection and public investment.",
+  "country": "Sri Lanka",
+  "region": "South Asia",
+  "lender": "IMF",
+  "deal": {
+    "amount": 340,
+    "currency": "USD",
+    "instrument": "IMF Extended Fund Facility tranche (SDR 254 million)",
+    "stage": "Approved",
+    "project": "EFF seventh review",
+    "agency": "Government of Sri Lanka / Central Bank of Sri Lanka",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "IMF unlocks $340 mn; Sri Lanka faces post-EFF test (Sunday Times Sri Lanka, 3 Dec 2026)",
+      "https://sundaytimes.lk/online/news-online/IMF-unlocks-340-mn-Sri-Lanka-faces-post-EFF-Test/2-1152617"
+    ],
+    [
+      "Sri Lanka passes seventh IMF review, unlocking US$340 million (Newswire, 3 Dec 2026)",
+      "https://www.newswire.lk/zjnh"
+    ],
+    [
+      "IMF reaches staff-level agreement; $345 m tranche hinges on 2027 Budget (Daily FT, 6 Oct 2026)",
+      "https://www.ft.lk/top-story/IMF-reaches-staff-level-agreement-345-m-tranche-hinges-on-2027-Budget/26-798238"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n73",
+  "date": "2026-12-02",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "AfDB approves $135.6 million for Ethiopia's economic reforms and youth jobs",
+  "summary": "The African Development Bank approved $135.6 million for the first phase of Ethiopia's Economic Transformation and Inclusive Growth Support Program, covering fiscal years 2026-27 and 2027-28, according to a report published on 2 December. The package is an $83.2 million African Development Fund concessional loan, a $31.6 million ADF grant and a $20.8 million Transition Support Facility grant. It backs the Homegrown Economic Reform Agenda 2.0, with reforms in tax collection, public spending, debt transparency, trade and customs, financial inclusion and vocational training. Targets include raising tax revenue from 7.8% to 9.8% of GDP by 2027-28 and cutting urban youth unemployment from 26.5% to 24% by 2027.",
+  "why": "The programme aims to protect spending on health, education, food security and social protection. NGOs working on skills and entrepreneurship may find openings in the vocational-training and AfCFTA trade components.",
+  "country": "Ethiopia",
+  "region": "Africa",
+  "lender": "AfDB",
+  "deal": {
+    "amount": 135.6,
+    "currency": "USD",
+    "instrument": "Budget support (ADF loan and grants)",
+    "stage": "Approved",
+    "project": "Economic Transformation and Inclusive Growth Support Program, phase 1",
+    "agency": "Government of Ethiopia",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "AfDB Approves $135.6 Million Concessional Loan, Grants to Support Ethiopia's Economic Reforms, Job Creation (allAfrica)",
+      "https://allafrica.com/stories/202612020399.html"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n74",
+  "date": "2026-12-01",
+  "dateText": "",
+  "kind": "Disbursement data",
+  "title": "Bangladesh's aid commitments more than double in July–October, but disbursements fall 47% and debt service is nearly twice inflows",
+  "summary": "Provisional Economic Relations Division (ERD) data show development partners committed $2.67 billion to Bangladesh in July–October of FY2026-27, up from $1.21 billion a year earlier. Disbursements fell to $894 million from $1.70 billion. Over the same four months the government paid $1.66 billion in debt service ($1.08 billion principal and $580 million interest), up from $1.59 billion. IDA committed $750 million, China $336 million and ADB $275 million; AIIB, India and Russia made no new commitments. ADB ($217 million) and IDA ($204 million) disbursed the most. Reports give different figures for Japan's commitment ($3.51 million in UNB and Dhaka Tribune, $35.1 million in bdnews24 and the Financial Express).",
+  "why": "Agreements are being signed faster than the money is spent. NGOs and consultants working on donor-funded projects should expect slow cash flow and delayed contract starts in the short term, while the new commitments should turn into tenders over the next year or two.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "",
+  "deal": null,
+  "sources": [
+    [
+      "Foreign assistance pledged more than doubles year-on-year but disbursement slips (UNB, 1 Dec 2026)",
+      "https://unb.com.bd/category/Bangladesh/foreign-assistance-pledged-more-than-doubles-year-on-year-but-disbursement-slips/201708"
+    ],
+    [
+      "Foreign aid commitments double, disbursements fall 47% (The Daily Star, 2 Dec 2026)",
+      "https://www.thedailystar.net/business/economy/news/foreign-aid-commitments-double-disbursements-fall-47-4337971"
+    ],
+    [
+      "Foreign loan disbursements fall by half in four months (The Financial Express, 1 Dec 2026)",
+      "https://thefinancialexpress.com.bd/bangladesh/foreign-loan-disbursements-fall-by-half-in-four-months"
+    ],
+    [
+      "Foreign assistance commitments double in Jul-Oct FY27 (Dhaka Tribune, 1 Dec 2026)",
+      "https://www.dhakatribune.com/business/426294/foreign-assistance-commitments-double-in"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n75",
+  "date": "2026-12-01",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "AfDB approves up to $250 million for a green mobility facility in six African countries",
+  "summary": "The African Development Bank Group approved up to $250 million of its own resources for the Green Mobility Financing Facility for Africa. The bank expects the blended-finance facility to mobilise nearly $600 million for low-carbon transport. Its investment window will finance electric buses, electric two- and three-wheelers, charging and battery-swapping infrastructure, local assembly and, as a transitional option, CNG buses, with $12.46 million in concessional GEF money alongside. An $8.45 million technical-assistance window funded by GEF, SEFA, FAPA, KOAFEC and the ADF Climate Action Window will pay for project preparation, policy reform and capacity building. The pilot countries are Kenya, Morocco, Nigeria, Rwanda, Senegal and South Africa. Partners include UNEP, UNIDO, DBSA and the Global Center on Adaptation.",
+  "why": "The technical-assistance window is a likely source of consultancy work on e-mobility policy, project preparation and investment readiness in the six pilot countries.",
+  "country": "",
+  "region": "Africa",
+  "lender": "AfDB",
+  "deal": {
+    "amount": 250,
+    "currency": "USD",
+    "instrument": "Blended-finance facility",
+    "stage": "Approved",
+    "project": "Green Mobility Financing Facility for Africa (GMFA)",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "African Development Bank Group Approves Up to U.S.$250 Million to Accelerate Green Mobility and Catalyse Private Investment (AfDB via allAfrica)",
+      "https://allafrica.com/stories/202612020550.html"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n76",
+  "date": "2026-12-01",
+  "dateText": "",
+  "kind": "Signing",
+  "title": "EU and EIB back Vodafone with €433 million to extend mobile and fibre networks in five African countries",
+  "summary": "On 1 December the EIB announced a €350 million loan to Vodafone Group and an €83 million European Commission grant under the EU's Global Gateway strategy. The money will expand networks in Egypt, Ethiopia, Mozambique, South Africa and Tanzania, with the rollout run by Vodacom. The bank says the package will pay for about 5,500 new mobile sites and upgrades in Egypt, Ethiopia and South Africa, and fibre access for 463,000 homes in Mozambique and Tanzania. It also says more than 65 million customers will get better service and the grant will bring internet access to more than four million people. The EIB project listing shows the agreement signed on 9 October 2026 and gives a different count of about 4,700 new sites. Ericsson and Nokia will supply the equipment.",
+  "why": "The grant-funded rural coverage may create openings for digital-inclusion NGOs and for consultants working on rural connectivity and digital skills in the five countries.",
+  "country": "",
+  "region": "Africa",
+  "lender": "EIB",
+  "deal": null,
+  "sources": [
+    [
+      "EU and EIB back Vodafone with €433 million to expand digital connectivity across Africa (EIB)",
+      "https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa"
+    ],
+    [
+      "EU and EIB back Vodafone with €433 million to expand digital connectivity across five African countries (fundsforNGOs News)",
+      "https://news.fundsforngos.org/2026/12/03/eu-eib-vodafone-433m-digital-connectivity-five-african-countries/"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n77",
+  "date": "2026-11-25",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank approves $800 million to back Uzbekistan's jobs and private-sector reforms",
+  "summary": "On 25 November the World Bank's board approved an $800 million development policy operation for Uzbekistan (P511921), financed from IDA and IBRD. The release does not give the split between the two. The operation supports reforms to social insurance and social work, state-owned enterprises and competition rules, electricity and gas markets, cross-border data flows, agricultural insurance, trade digitalisation tied to WTO accession, and building energy efficiency. Targets for 2028 include 500,000 more broadband users, half of them women; 15% of electricity customers served by privately run distribution networks; agricultural insurance for 35% of farmers and livestock producers; and 3,000 MW of distributed renewable capacity. Kun.uz reports the Bank expects about 275,000 more and better jobs in 2029–2031.",
+  "why": "Budget support pays for no contracts directly, but the reforms in energy markets, agricultural insurance, trade single-window and social work tend to bring technical-assistance and advisory work from the World Bank and other donors.",
+  "country": "Uzbekistan",
+  "region": "Europe and Central Asia",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 800,
+    "currency": "USD",
+    "instrument": "Development policy financing (IDA/IBRD)",
+    "stage": "Approved",
+    "project": "Uzbekistan development policy operation (P511921)",
+    "agency": "Government of Uzbekistan",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "World Bank Group Supports Uzbekistan's Reforms for Jobs and Greener, Private Sector-led Growth (World Bank)",
+      "https://www.worldbank.org/en/news/press-release/2026/11/25/world-bank-group-supports-uzbekistan-s-reforms-for-jobs-and-greener-private-sector"
+    ],
+    [
+      "World Bank approves $800 million to back Uzbekistan's reforms and job creation (Kun.uz)",
+      "https://kun.uz/en/news/2026/11/26/world-bank-approves-800-million-to-back-uzbekistans-reforms-and-job-creation-62330"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n78",
+  "date": "2026-11-25",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "IDB approves $1 billion loan to BNDES for small businesses in four Brazilian biomes",
+  "summary": "The IDB board approved a $1 billion investment loan to Brazil's development bank BNDES for the Pró-Biomas programme, which builds on Pró-Amazônia and is part of the IDB Group's Amazonia Forever initiative. BNDES will lend through accredited financial institutions to micro, small and medium-sized enterprises and small rural producers in the Amazon, Cerrado, Caatinga and Pantanal biomes. The programme covers 2,009 municipalities, and at least 80% of the money is to go to municipalities with a below-average Human Development Index. The IDB says the loan addresses a shortage of long-term credit. The programme must complete Brazilian legal and administrative steps before it starts. LatinFinance reported the approval was announced on Wednesday 25 November.",
+  "why": "On-lending through Brazilian banks may create advisory work on environmental and social risk management and impact monitoring for participating banks. Small producers' groups in these biomes could also gain access to long-term credit.",
+  "country": "Brazil",
+  "region": "Latin America and the Caribbean",
+  "lender": "IDB",
+  "deal": {
+    "amount": 1000,
+    "currency": "USD",
+    "instrument": "Investment loan (on-lending through BNDES)",
+    "stage": "Approved",
+    "project": "Pró-Biomas",
+    "agency": "BNDES",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "IDB Approves $1 Billion Loan to Expand Long-Term Credit for Small Businesses in Four Brazilian Biomes (IDB)",
+      "https://www.iadb.org/en/news/idb-approves-1-billion-loan-expand-long-term-credit-small-businesses-four-brazilian-biomes"
+    ],
+    [
+      "IDB readies El Niño disaster funding (LatinFinance)",
+      "https://latinfinance.com/daily-brief/2026/11/26/idb-readies-el-nino-disaster-funding/"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n79",
+  "date": "2026-11-24",
+  "dateText": "",
+  "kind": "Pipeline",
+  "title": "IDB prepares $2.2 billion in El Niño loans for five Latin American countries",
+  "summary": "The IDB Group says it is preparing $2.2 billion in new operations for Bolivia, Colombia, Costa Rica, El Salvador and Peru to respond to El Niño-related extreme weather, with approvals expected between December 2026 and early 2027. It did not give amounts by country. LatinFinance reports that the loans fall under an existing programme of flexible financing for restoring essential services after disasters. The bank says $4 billion in contingent financing is already available to 14 countries and can start flowing within days of an emergency. It also says its disaster risk instruments could make more than $20 billion available if every eligible country takes them up.",
+  "why": "Disaster-response loans of this kind usually fund repair of roads, water and health services after floods or drought. Engineering firms and humanitarian NGOs in the five countries should watch for procurement once the operations are approved.",
+  "country": "",
+  "region": "Latin America and the Caribbean",
+  "lender": "IDB",
+  "deal": {
+    "amount": 2200,
+    "currency": "USD",
+    "instrument": "Disaster-response loans",
+    "stage": "Pipeline",
+    "project": "El Niño operations for Bolivia, Colombia, Costa Rica, El Salvador and Peru",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "IDB Group Gets Ahead of El Niño, With Over $20 Billion in Disaster Financing Tools (IDB)",
+      "https://www.iadb.org/en/news/idb-group-gets-ahead-el-nino-over-20-billion-disaster-financing-tools"
+    ],
+    [
+      "IDB readies El Niño disaster funding (LatinFinance)",
+      "https://latinfinance.com/daily-brief/2026/11/26/idb-readies-el-nino-disaster-funding/"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n80",
+  "date": "2026-11-22",
+  "dateText": "",
+  "kind": "Policy",
+  "title": "COP31 closes in Antalya without a dollar target for tripling adaptation finance",
+  "summary": "COP31 ended on 22 November, nearly 50 hours behind schedule, according to Carbon Brief. The final texts kept no baseline, target year or amount for tripling adaptation finance. The \"$120 billion by 2035\" figure from earlier drafts was dropped, and the presidency's cover decision was not adopted, UN Climate Change said. Parties agreed to renew efforts to scale up adaptation finance under the climate finance work programme, which now covers Article 9 as a whole and runs to 2028. The Adaptation Fund will move to serve only the Paris Agreement and will receive 5% of Article 6.4 carbon-market proceeds. On loss and damage, no new targets were set. Carbon Brief reports $342 million pledged to the loss and damage fund against about $2.8 billion in requests, with Spain's €15 million the only new money at the summit. Pledges announced in the Action Agenda included the EIB's target of more than €30 billion for adaptation in 2026–2030 and $8.3 billion in initial sponsor pledges to the Tropical Forest Forever Facility.",
+  "why": "Without a numbers-based adaptation goal, NGOs and consultancies that depend on adaptation grants should expect funds such as the Adaptation Fund and the loss and damage fund to stay oversubscribed. The fund's first awards are expected at its December board meeting.",
+  "country": "",
+  "region": "Global",
+  "lender": "",
+  "deal": null,
+  "sources": [
+    [
+      "COP31 delivers progress that advances implementation of the Paris Agreement, but stalls on range of key issues (UNFCCC)",
+      "https://unfccc.int/node/665908"
+    ],
+    [
+      "COP31: Key outcomes agreed at the UN climate talks in Antalya (Carbon Brief)",
+      "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-"
+    ]
+  ],
+  "trust": "official"
+},
+{
   "id": "n52",
   "date": "2026-11-21",
   "dateText": "",
@@ -1319,6 +1743,109 @@ NEWS: [
 ],
 
 ANALYSES: [
+{
+  "id": "a6",
+  "date": "2026-12-06",
+  "title": "More signed, less spent: Bangladesh is paying out more to lenders than it receives in aid",
+  "standfirst": "New ERD data for July–October show development partners have more than doubled their commitments to Bangladesh, but actual disbursements have nearly halved and debt service is almost twice what came in. ADB's approvals this week add to the pipeline, but the gap between money promised and money spent is widening while the new IMF programme remains unsigned. For NGOs, firms and consultants, the money exists on paper; when it arrives depends on how fast projects are implemented and how budget support is timed.",
+  "keynums": [
+    [
+      "$2.67bn",
+      "Foreign aid committed to Bangladesh in July–October FY2026-27, up from $1.21bn a year earlier [1][3]"
+    ],
+    [
+      "$894m",
+      "Aid actually disbursed in the same four months, down from $1.70bn [1][3]"
+    ],
+    [
+      "$1.66bn",
+      "Debt service paid in July–October: $1.08bn principal and $580m interest [1][2]"
+    ],
+    [
+      "$39.26bn",
+      "Committed but undisbursed foreign loans at the end of FY2025-26 [5]"
+    ]
+  ],
+  "body": [
+    [
+      "The short version",
+      "Bangladesh signed far more new foreign financing in the first four months of FY2026-27 than a year earlier, with $2.67 billion committed against $1.21 billion [1][3]. Disbursements nearly halved to $894 million [1][3], while debt service rose to $1.66 billion [1][2]. Net of repayments, roughly $770 million more went out in debt service than arrived as aid [1]. ADB approved another $345 million this week for railways and agribusiness [9][10], which adds to the pipeline but will be disbursed over several years. The government still needs budget support and a new IMF programme to bring in money quickly [2][7][8]."
+    ],
+    [
+      "What happened",
+      "Provisional ERD data released on 1 December show loan commitments of $2.51 billion and grant commitments of $164 million in July–October [1]. Disbursements were $772 million in loans and $122 million in grants, and almost all of it was project aid. Food aid fell to $10 million from $40 million [1]. IDA committed $750 million, China $336 million and ADB $275 million, while AIIB, India and Russia made no new commitments [1]. China's figure matches the $335.78 million Exim Bank loan for Mongla port signed on 10 October [11]. On disbursements, ADB ($217 million) and IDA ($204 million) led, followed by Russia ($124 million) and India ($116 million) [1][13].\n\nThe four-month figures follow a weak first quarter. In July–September, disbursements fell 42.34% to $662 million, and six major partners, including the World Bank and ADB, made no fresh commitments [4]. With July–September commitments reported at $1.27 billion [3], October alone accounted for more than half of the four-month total [1][3]. Repayments are rising because grace periods on large loans signed around 2015–16 are ending [5]. In FY2025-26, debt service grew 10% to $4.49 billion, and the net inflow of foreign funds fell to about $3.58 billion [5]. The FY2026-27 budget assumes foreign assistance of $13.27 billion, including $3.59 billion in budget support [6]. By the end of October, less than 7% of that had been disbursed [1][6].\n\nNew approvals continued. On 3 December ADB approved a $100 million concessional loan for high-value crops, including a $60 million credit line for agricultural SMEs [10]. On 4 December it approved $245.19 million for 200 passenger carriages and maintenance equipment for Bangladesh Railway, to be implemented to June 2031 [9]. Germany concluded bilateral negotiations in November with new commitments of up to €246 million, and both sides called for administrative hurdles to project implementation to be removed [12]."
+    ],
+    [
+      "What it means for NGOs, firms and consultants",
+      "Signing a financing agreement does not mean money has reached a project. With $39.26 billion committed but undisbursed at the end of FY2025-26 [5], the main constraint is implementation, not the supply of finance. For contractors and consultants this cuts both ways. The new commitments, including ADB's railway and agribusiness loans [9][10] and Germany's planned renewable-energy, urban, vocational-training and Cox's Bazar programmes [12], will eventually produce tenders. Meanwhile, existing projects are disbursing slowly, which usually means delayed payments, extended contracts and staggered recruitment. Agencies that want to speed up disbursement may also create demand for project-management, procurement-support and fiduciary consultants. NGOs that depend on grant-funded humanitarian or food programmes should note that food aid has almost disappeared in the period [1] and that grants make up only a small share of new commitments [1]."
+    ],
+    [
+      "DevFund's assessment",
+      "This is DevFund's view, not a finding of the sources. The two figures to watch are not commitments but net transfers and budget support. When debt service is nearly twice disbursements [1], Bangladesh is paying more to its lenders than it receives in aid, and project lending that disburses over five or six years [9] will not change that quickly. Only fast-disbursing budget support can, which is why the timing of the new IMF programme matters. Officials have spoken of a deal of about $4.5 billion in December or January [7][8], and other lenders' budget support usually waits for it. We expect a large disbursement spike in the second half of the fiscal year if the IMF deal lands, as happened in June 2026 when about $3.5 billion arrived, mostly budget support [5]. If it slips, the shortfall against the $13.27 billion budget assumption [6] will grow. For implementers, the practical advice is to follow the projects that have been signed, not just announced, and to plan for slow cash flow until spring."
+    ]
+  ],
+  "watch": [
+    "Whether Bangladesh and the IMF reach a staff-level agreement on the new programme in December or January, and what banking and revenue conditions it contains",
+    "ERD's July–November data, especially whether net transfers turn positive",
+    "Budget-support approvals from the World Bank, ADB, AIIB and Japan that typically follow an IMF deal",
+    "Signing dates and procurement plans for ADB's railway (Phase 2) and high-value crops loans",
+    "Revisions to the FY2026-27 ADP and its foreign-aid allocation during the mid-year budget review"
+  ],
+  "sources": [
+    [
+      "UNB: Foreign assistance pledged more than doubles year-on-year but disbursement slips (1 Dec 2026)",
+      "https://unb.com.bd/category/Bangladesh/foreign-assistance-pledged-more-than-doubles-year-on-year-but-disbursement-slips/201708"
+    ],
+    [
+      "The Financial Express: Foreign loan disbursements fall by half in four months (1 Dec 2026)",
+      "https://thefinancialexpress.com.bd/bangladesh/foreign-loan-disbursements-fall-by-half-in-four-months"
+    ],
+    [
+      "The Daily Star: Foreign aid commitments double, disbursements fall 47% (2 Dec 2026)",
+      "https://www.thedailystar.net/business/economy/news/foreign-aid-commitments-double-disbursements-fall-47-4337971"
+    ],
+    [
+      "bdnews24: Foreign loans drop 42.34% as six development partners make no fresh commitments (26 Oct 2026)",
+      "https://bdnews24.com/economy/bkt0jjy52i"
+    ],
+    [
+      "The Daily Star: Foreign aid falls, debt repayments cut net inflows (3 Aug 2026)",
+      "https://www.thedailystar.net/business/news/foreign-aid-falls-debt-repayments-cut-net-inflows-4238651"
+    ],
+    [
+      "The Daily Star: Budget deficit financing: Govt to borrow more abroad, less at home (10 Jun 2026)",
+      "https://www.thedailystar.net/business/bangladesh-budget-2026-27/news/budget-deficit-financing-govt-borrow-more-abroad-less-home-4195721"
+    ],
+    [
+      "The Daily Star: For new loan, IMF may seek deadline for fixing weak banks (11 Oct 2026)",
+      "https://www.thedailystar.net/business/economy/news/new-loan-imf-may-seek-deadline-fixing-weak-banks-4295336"
+    ],
+    [
+      "Prothom Alo English: IMF's new $4.5b loan, deal may be signed in December (9 Oct 2026)",
+      "https://en.prothomalo.com/business/local/m91fod7o23"
+    ],
+    [
+      "ADB: ADB approves $245 million loan to improve passenger rail services in Bangladesh (4 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-245-million-loan-improve-passenger-rail-services-bangladesh"
+    ],
+    [
+      "ADB: ADB approves $100 million to transform high-value crops and agribusiness in Bangladesh (3 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-100-million-transform-high-value-crops-agribusiness-bangladesh"
+    ],
+    [
+      "The Business Standard: Bangladesh signs $336m China loan for Mongla Port expansion (12 Oct 2026)",
+      "https://www.tbsnews.net/foreign-policy/bangladesh-signs-33578m-china-loan-mongla-port-1570336"
+    ],
+    [
+      "The Daily Star: Germany pledges €246m in fresh funds (20 Nov 2026)",
+      "https://www.thedailystar.net/business/global-economy/news/germany-pledges-eur246m-fresh-funds-4328496"
+    ],
+    [
+      "Dhaka Tribune: Foreign assistance commitments double in Jul-Oct FY27 (1 Dec 2026)",
+      "https://www.dhakatribune.com/business/426294/foreign-assistance-commitments-double-in"
+    ]
+  ]
+},
 {
   "id": "a5",
   "date": "2026-11-22",
