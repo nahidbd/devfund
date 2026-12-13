@@ -20,6 +20,362 @@
 window.DF_NEWS = {
 NEWS: [
 {
+  "id": "n81",
+  "date": "2026-12-11",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "IMF board completes Pakistan's EFF and RSF reviews, releasing about $1.2 billion",
+  "summary": "The IMF Executive Board completed the fourth review of Pakistan's $7 billion Extended Fund Facility and the third review of its $1.4 billion Resilience and Sustainability Facility. This releases about $1.2 billion: about $1 billion under the EFF and about $205 million under the RSF. Total disbursements under the two arrangements now come to about $6 billion. The board waived a missed end-June 2026 performance criterion on new tax returns and changed some other criteria. It also called for a primary surplus of 2% of GDP in FY27 and for any energy price support to be limited, temporary, well targeted and budget neutral.",
+  "why": "Staying on track with the IMF keeps World Bank and ADB budget support to Pakistan flowing. The focus on tax administration and energy subsidies points to continued demand for consultants in revenue reform, social protection targeting and power-sector governance.",
+  "country": "Pakistan",
+  "region": "South Asia",
+  "lender": "IMF",
+  "deal": {
+    "amount": 1200,
+    "currency": "USD",
+    "instrument": "IMF EFF and RSF disbursement",
+    "stage": "Approved",
+    "project": "Fourth EFF review and third RSF review",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks (Dawn, 12 Dec 2026)",
+      "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n82",
+  "date": "2026-12-11",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "AfDB approves $273.78 million for the second phase of Angola's economic governance and resilience programme",
+  "summary": "The African Development Bank Group approved a $273.78 million loan for the second phase of Angola's Economic Governance and Resilience Support Programme. The first phase was approved in November 2024. Of the total, $164.27 million is budget support and $109.51 million is to help Angola cope with higher energy and fertiliser prices. The reforms cover domestic revenue collection, spending controls, procurement transparency and oversight of state-owned enterprises, along with fertiliser supply and distribution to raise food production.",
+  "why": "Policy-based lending pays into the budget, so there is little procurement. Expect technical-assistance work in revenue administration, SOE oversight, public procurement and fertiliser market systems.",
+  "country": "Angola",
+  "region": "Africa",
+  "lender": "AfDB",
+  "deal": {
+    "amount": 273.78,
+    "currency": "USD",
+    "instrument": "Policy-based loan",
+    "stage": "Approved",
+    "project": "Economic Governance and Resilience Support Programme, Phase 2",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "AfDB approves $273.78 million loan to support Angola's economy, agriculture (Channel Africa, 11 Dec 2026)",
+      "https://www.channelafrica.co.za/channelafrica/news/afdb-approves-273-78-million-loan-to-support-angolas-economy-agriculture/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n83",
+  "date": "2026-12-10",
+  "dateText": "",
+  "kind": "Policy",
+  "title": "Gavi board reverses vaccine programme cuts, adds $500 million to country budgets and commits $100 million to DR Congo's Ebola response",
+  "summary": "Gavi's board met for two days, ending on 10 December, and reversed earlier cuts to meningitis, cholera, measles and measles-rubella, Japanese encephalitis and malaria programmes. It added $350 million to guaranteed country vaccine budgets, $100 million to discretionary budgets and $50 million to its Resilience Mechanism for fragile settings. Up to $214 million from GiveWell, funded by Coefficient Giving, brings malaria vaccine support back to 85% of high- and medium-transmission zones. The board also approved a further $50 million for the Ebola outbreak in DR Congo, taking the First Response Fund commitment to $100 million, the largest ever. Payments under the African Vaccine Manufacturing Accelerator were raised by a combined $110 million over five years, and dengue vaccine was added to Gavi's portfolio.",
+  "why": "Reversing the cuts brings back planned vaccine introductions and campaigns. That means renewed work for NGOs and consultants in immunisation delivery, cold chain, demand generation and Ebola response in DR Congo, and for firms working with African vaccine manufacturers.",
+  "country": "",
+  "region": "Global",
+  "lender": "Gavi",
+  "deal": null,
+  "sources": [
+    [
+      "Gavi Board restores support for critical vaccine programmes, deepens investment in health security and regional manufacturing (Gavi, 11 Dec 2026)",
+      "https://www.gavi.org/news/media-room/gavi-board-restores-support-critical-vaccine-programmes-deepens-investment-health"
+    ],
+    [
+      "Gavi restores malaria vaccine support and puts US$100m into Congo's Ebola fight (3News, 12 Dec 2026)",
+      "https://3news.com/news/world/gavi-malaria-vaccine-ebola-funding"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n84",
+  "date": "2026-12-10",
+  "dateText": "",
+  "kind": "Policy",
+  "title": "UN Water Conference closes in Abu Dhabi with a $43.2 billion UAE package and 18 new World Bank water compacts",
+  "summary": "The UN Water Conference, co-hosted by the UAE and Senegal, ran in Abu Dhabi from 8 to 10 December. The UAE announced $43.2 billion in water financing. The National reports this came from UAE institutions, but no breakdown has been published. Eighteen more countries signed World Bank 'Water Forward' compacts, taking the total to 37. Other announcements included $152 million from CIFF for water and sanitation in four African countries, two IFC equity deals ($125 million for Metito Utilities and a $100 million platform for Indian municipal water), and Water.org's Blue Access coalition, which aims to mobilise $10 billion over five years. Senegal, Mauritania, The Gambia and Guinea-Bissau also signed West Africa's first joint groundwater agreement. The global water spending gap is put at about $130 billion a year. The next conference is in Dushanbe in 2028.",
+  "why": "The compacts and investor pipelines will turn into World Bank and IFC water projects across Africa, Central Asia and South Asia. Expect demand for utility reform, regulation, PPP transaction advice and transboundary groundwater governance.",
+  "country": "",
+  "region": "Global",
+  "lender": "",
+  "deal": null,
+  "sources": [
+    [
+      "UN water conference draws billions in financing plans, but focus turns to delivery (Reuters via The Star, 11 Dec 2026)",
+      "https://www.thestar.com.my/news/world/2026/12/11/un-water-conference-draws-billions-in-financing-plans-but-focus-turns-to-delivery"
+    ],
+    [
+      "World Bank Group and Partners Mobilize New Investments to Expand Water Security and Support Jobs (World Bank, 9 Dec 2026)",
+      "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    ],
+    [
+      "UAE says UN water event a success but work to tackle crisis must go on (The National, 10 Dec 2026)",
+      "https://www.thenationalnews.com/news/uae/2026/12/10/uae-says-un-water-event-a-success-but-work-to-tackle-crisis-must-go-on/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n85",
+  "date": "2026-12-09",
+  "dateText": "",
+  "kind": "Pipeline",
+  "title": "Ukraine expects over $3.7 billion more in donor budget support through World Bank projects by year-end",
+  "summary": "After meeting World Bank operations chief Anna Bjerde on 9 December, Ukraine's finance ministry said it expects more than $3.7 billion in additional donor budget support through World Bank projects by the end of 2026. It also expects about $1.3 billion from Japan in early 2027 under the ERA loans mechanism, channelled through the PEACE in Ukraine project. Partner contributions and announced commitments to the Bank's SPUR 2.0 recovery programme exceed $1 billion. The two sides are preparing new projects in railways, energy equipment, affordable housing, energy efficiency, digitalisation and agriculture.",
+  "why": "The new projects in railways, housing, energy and agriculture will need feasibility, safeguards and supervision consultants. SPUR 2.0 and IFC deals point to more reconstruction contracts for firms that can work in Ukraine.",
+  "country": "Ukraine",
+  "region": "Europe and Central Asia",
+  "lender": "World Bank",
+  "deal": null,
+  "sources": [
+    [
+      "Ukraine to receive over USD 3.7 billion in budget support from donors through World Bank projects by year-end (Government of Ukraine, 9 Dec 2026)",
+      "https://www.kmu.gov.ua/en/news/do-kintsia-roku-ukrainy-otrymaie-shche-ponad-37-mlrd-dolariv-ssha-biudzhetnoi-pidtrymky-vid-donoriv-cherez-proiekty-svitovoho-banku"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n86",
+  "date": "2026-12-08",
+  "dateText": "",
+  "kind": "Signing",
+  "title": "Bangladesh signs $200 million ADB loan to upgrade rural power distribution around Dhaka",
+  "summary": "ERD Secretary Md Shahriar Kader Siddiky and ADB Country Director Qingfeng Zhang signed a $200 million loan for the Power Distribution Network Enhancement Project, which ADB approved in September. The project will help the Bangladesh Rural Electrification Board upgrade networks in 13 rural electricity cooperatives (Palli Bidyut Samities) around Dhaka. It includes 1,150 MVA of new transformer capacity at 52 substations, 115 MVA more at 12 existing substations, and over 2,600 km of new or upgraded lines. The government is adding $107.95 million and BREB $141.39 million, and Korea's e-Asia and Knowledge Partnership Fund is providing a $1 million technical assistance grant.",
+  "why": "Expect BREB tenders for substations, transformers, conductors, gas-insulated switchgear and fault locators. There will also be consulting roles in design supervision and in training on digital systems, cybersecurity and hazard resilience.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 200,
+    "currency": "USD",
+    "instrument": "Loan",
+    "stage": "Signed",
+    "project": "Power Distribution Network Enhancement Project",
+    "agency": "Bangladesh Rural Electrification Board (BREB)",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB, Bangladesh sign $200m loan deal to upgrade power distribution network around Dhaka (UNB, 8 Dec 2026)",
+      "https://unb.com.bd/category/Business/adb-bangladesh-sign-200m-loan-deal-to-upgrade-power-distribution-network-around-dhaka/202305"
+    ],
+    [
+      "ADB lends $200m to upgrade power distribution network around Dhaka (The Business Standard, 8 Dec 2026)",
+      "https://www.tbsnews.net/bangladesh/adb-lends-200m-upgrade-power-distribution-network-around-dhaka-1627006"
+    ],
+    [
+      "ADB approves $200 million loan to modernize power distribution network in Bangladesh (ADB, 23 Sep 2026)",
+      "https://www.adb.org/news/adb-approves-200-million-loan-modernize-power-distribution-network-bangladesh"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n87",
+  "date": "2026-12-08",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank Group backs $1 billion of NaBFID lending for solar and battery storage in India",
+  "summary": "MIGA is guaranteeing up to $1 billion in commercial term loans to India's National Bank for Financing Infrastructure and Development (NaBFID), covering lenders for up to 15 years against non-payment by a state-owned enterprise. The lenders are Citi, HSBC, J.P. Morgan and MUFG Bank. Separately, IBRD is providing a $470 million guarantee and a $30 million loan to NaBFID for a credit enhancement facility under Project UPLIFT. NaBFID will lend on to about 2.4 GW of solar and 2 GWh of battery storage. ADB is considering a matching $470 million guarantee and $30 million loan. The source does not give a board approval date.",
+  "why": "The money goes through NaBFID rather than to developers directly, so opportunities will be in project appraisal, environmental and social due diligence, and credit-enhancement structuring for Indian renewable projects.",
+  "country": "India",
+  "region": "South Asia",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 1000,
+    "currency": "USD",
+    "instrument": "Guarantee (MIGA cover on commercial loans; plus $470m IBRD guarantee and $30m IBRD loan)",
+    "stage": "Approved",
+    "project": "NaBFID solar and battery storage financing / Project UPLIFT",
+    "agency": "National Bank for Financing Infrastructure and Development (NaBFID)",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "World Bank Backs NaBFID's $1 Billion Lending for Solar, Storage Projects in India (Mercom India, 8 Dec 2026)",
+      "https://mercomindia.com/world-bank-backs-nabfids-1-billion-lending-for-solar-storage-projects-in-india"
+    ],
+    [
+      "World Bank Group Backs $1 Billion Financing For India's Solar And Battery Storage Expansion (SolarQuarter, 10 Dec 2026)",
+      "https://solarquarter.com/2026/12/10/world-bank-group-backs-1-billion-financing-for-indias-solar-and-battery-storage-expansion/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n88",
+  "date": "2026-12-08",
+  "dateText": "",
+  "kind": "Policy",
+  "title": "World Bank launches $670 million Africa RISE irrigation programme for Eastern and Southern Africa",
+  "summary": "The World Bank Group launched Africa RISE with an initial $670 million IDA envelope to expand resilient irrigation in Eastern and Southern Africa. The aims are to double access to resilient irrigation, triple agricultural output and benefit at least 40 million people. Ethiopia and Zambia have started implementing, and Kenya, Burundi and Malawi are expected to join over the next year. The African Union Development Agency (AUDA-NEPAD) will lead the regional phases, backed by a $10 million grant-funded Regional Acceleration Project. The release does not give per-country amounts or board approval dates.",
+  "why": "Country irrigation projects in Ethiopia, Zambia, Kenya, Burundi and Malawi will need engineering design, water-user association and agricultural extension work. AUDA-NEPAD's regional project will hire technical advisers.",
+  "country": "",
+  "region": "Africa",
+  "lender": "World Bank",
+  "deal": null,
+  "sources": [
+    [
+      "Africa RISE: World Bank Group Expands Irrigation in Eastern and Southern Africa to Boost Food Security, Jobs and Growth (World Bank, 8 Dec 2026)",
+      "https://www.worldbank.org/en/news/press-release/2026/12/08/africa-rise-world-bank-group-expands-irrigation-in-eastern-and-southern-africa"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n89",
+  "date": "2026-12-07",
+  "dateText": "",
+  "kind": "Signing",
+  "title": "AIIB signs $1.25 billion with seven Indian lenders for climate mitigation on-lending",
+  "summary": "AIIB signed financing agreements worth $1.25 billion with seven Indian financial institutions under its India Climate Mitigation On-Lending Program. They are NaBFID ($300 million), India Infrastructure Finance Company, NABARD and Union Bank of India ($200 million each), RBL Bank ($150 million), and AU Small Finance Bank and IDFC FIRST Bank ($100 million each). The money will be lent on for renewable energy, battery storage, sustainable transport and other mitigation projects.",
+  "why": "Because the money goes through Indian banks, the opportunities are mainly for developers and for consultants who do climate-eligibility screening, environmental and social systems for financial intermediaries, and impact reporting.",
+  "country": "India",
+  "region": "South Asia",
+  "lender": "AIIB",
+  "deal": {
+    "amount": 1250,
+    "currency": "USD",
+    "instrument": "Loan (on-lending through financial intermediaries)",
+    "stage": "Signed",
+    "project": "India Climate Mitigation On-Lending Program",
+    "agency": "Seven Indian financial institutions",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "AIIB Commits USD1.25 Billion to Advance Climate Mitigation in India (AIIB, 7 Dec 2026)",
+      "https://www.aiib.org/en/news-events/news/2026/aiib-commits-usd1-25-billion--advance-climate-mitigation--india.html"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n90",
+  "date": "2026-12-07",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $290.47 million for district roads in Bihar and Sikkim, India",
+  "summary": "ADB approved $200 million in additional financing for the Enhancing Connectivity and Sustainability in Bihar Roads Project, adding 225 km of major district roads to be widened and upgraded to state highways, on top of the original 265 km. It also approved $90.47 million for the Sikkim Major District Roads Upgradation Project, covering 76 km of roads and three climate-resilient two-lane bridges. Both projects include digital road-condition monitoring, road-safety awareness aimed especially at women, and roadside sanitation and bus shelters. ADB's original Bihar loan of $295 million was approved in June 2023.",
+  "why": "Expect civil-works tenders and supervision consultancies in both states, plus smaller assignments in road safety, gender and asset-management systems.",
+  "country": "India",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 290.47,
+    "currency": "USD",
+    "instrument": "Loan",
+    "stage": "Approved",
+    "project": "Bihar Roads Project additional financing ($200m) and Sikkim Major District Roads Upgradation Project ($90.47m)",
+    "agency": "Governments of Bihar and Sikkim",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB Approves $290 Million in Loans to Improve Road Connectivity in Bihar and Sikkim, India (ADB, 7 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-290-million-loans-improve-road-connectivity-bihar-and-sikkim-india"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n91",
+  "date": "2026-12-07",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $175.5 million results-based loan for rooftop solar and storage in Tripura, India",
+  "summary": "ADB approved a $175.5 million results-based loan for the Transforming Renewable Energy Acceleration in Tripura Program. It will support about 80 MW of rooftop solar, community-owned solar in at least 25 villages, and solar on public buildings through public-private arrangements. It also covers distributed battery storage with viability gap funding, smart metering and rural network upgrades. The programme includes green-skills training, support for women-led businesses and feasibility studies for pumped storage.",
+  "why": "Results-based financing means the state will procure rooftop solar installers, battery and smart-meter suppliers. There is also scope for consultants in verification, community energy models and skills training.",
+  "country": "India",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 175.5,
+    "currency": "USD",
+    "instrument": "Results-based loan",
+    "stage": "Approved",
+    "project": "Transforming Renewable Energy Acceleration in Tripura Program",
+    "agency": "Government of Tripura",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB Approves $175.5 Million Loan to Advance Renewable Energy Adoption in Tripura, India (ADB, 7 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-175-5-million-loan-advance-renewable-energy-adoption-tripura-india"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n92",
+  "date": "2026-12-04",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $300 million policy-based loan for Uzbekistan's financial sector reforms",
+  "summary": "ADB approved a $300 million policy-based loan as the first of three subprogrammes under Uzbekistan's Financial Sector Reform Program. It backs banking reforms, including stronger governance and competition, supervision in line with Basel III, and tighter oversight of non-performing loans. It also supports capital-market measures such as residential mortgage-backed securities, an international custodian bank and trading of foreign securities, along with steps to widen credit access and increase women's participation in finance. It follows the World Bank's $800 million reform package for Uzbekistan approved in late November.",
+  "why": "A three-subprogramme series means several years of related technical assistance. Expect demand for banking supervision, capital-markets law and financial-inclusion specialists in Tashkent.",
+  "country": "Uzbekistan",
+  "region": "Europe and Central Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 300,
+    "currency": "USD",
+    "instrument": "Policy-based loan",
+    "stage": "Approved",
+    "project": "Financial Sector Reform Program, Subprogram 1",
+    "agency": "Government of Uzbekistan",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB Approves $300 Million Loan to Strengthen and Diversify Uzbekistan's Finance Sector (ADB, 4 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-300-million-loan-strengthen-and-diversify-uzbekistan-finance-sector"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n93",
+  "date": "2026-12-02",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "ADB approves $350 million, including a $50 million GPE grant, for Bangladesh's NextGen education programme",
+  "summary": "ADB approved $350 million for the Supporting NextGen Education Program, covering pre-primary, primary and secondary schooling. This is a $300 million results-based loan plus a $50 million grant from the Global Partnership for Education. The programme will build or refurbish classrooms in at least 1,540 secondary institutions, with STEM labs and vocational workshops, and supply digital learning equipment to at least 1,000 government primary schools. It will train at least 35,000 secondary and 60,000 primary teachers. The government is contributing $572.28 million, and the programme runs from 2027 to 2031 with a target of raising secondary completion by 10 percentage points (12 for girls).",
+  "why": "One of the largest education operations in Bangladesh this year. Expect contracts for school construction and ICT equipment, and consulting roles in teacher training, formative assessment and education management information systems.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 350,
+    "currency": "USD",
+    "instrument": "Results-based loan ($300m) and GPE grant ($50m)",
+    "stage": "Approved",
+    "project": "Supporting NextGen Education Program",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB Approves $350 Million Financial Package to Advance Modern Education in Bangladesh (ADB, 2 Dec 2026)",
+      "https://www.adb.org/news/adb-approves-350-million-financial-package-advance-modern-education-bangladesh"
+    ]
+  ],
+  "trust": "official"
+},
+{
   "id": "n67",
   "date": "2026-12-04",
   "dateText": "",
@@ -1743,6 +2099,102 @@ NEWS: [
 ],
 
 ANALYSES: [
+{
+  "id": "a7",
+  "date": "2026-12-13",
+  "title": "Abu Dhabi's water money: big headline numbers, a $130 billion annual gap and a turn to compacts and private capital",
+  "standfirst": "The UN Water Conference in Abu Dhabi ended on 10 December with a $43.2 billion financing figure from the host, 18 new World Bank country water compacts and a string of investor and foundation announcements. Behind the headlines, the annual water spending gap is still put at around $130 billion, aid budgets are shrinking and the emphasis has moved to country compacts, regulation and private capital. For NGOs, firms and consultants, the work is likely to follow the compacts and the investor pipelines rather than new grant windows.",
+  "keynums": [
+    [
+      "$43.2bn",
+      "Water financing the UAE says it secured at the conference; no breakdown by institution or timeframe has been published [2][3]"
+    ],
+    [
+      "~$130bn",
+      "Estimated annual gap in global water spending [3][4]"
+    ],
+    [
+      "37",
+      "Countries with World Bank Water Forward compacts after 18 joined in Abu Dhabi [5][9]"
+    ],
+    [
+      "$24.6bn",
+      "Water investments approved by multilateral development banks in 2025, up 26% on 2024 [5]"
+    ]
+  ],
+  "body": [
+    [
+      "The short version",
+      "Co-hosted by the UAE and Senegal, the conference ran from 8 to 10 December after almost three years of preparation [3]. The UAE announced $43.2 billion in water financing on the first day [2][4]. The World Bank added 18 countries to its Water Forward compact programme, bringing the total to 37 [5][9], and launched a $670 million IDA irrigation programme for Eastern and Southern Africa [6]. The money announced is large but loosely defined, and the estimated annual gap of about $130 billion [3][4] remains far larger than identified flows. Reuters summed up the mood as attention turning to delivery [1]."
+    ],
+    [
+      "What happened",
+      "The $43.2 billion UAE figure was presented by the conference leadership; The National reports it came from UAE institutions, but no list of institutions, instruments or years has been published [2][3]. The World Bank's 18 new compact countries are Armenia, Benin, Burundi, Egypt, Gabon, The Gambia, Guinea, Kazakhstan, Lao PDR, Lesotho, Liberia, Malawi, Morocco, Mozambique, Nigeria, Tanzania, Tunisia and Uganda [5]. The Bank says multilateral development banks approved $24.6 billion of water investments in 2025, 26% more than in 2024, expected to benefit about 190 million people [5]. IFC announced a $125 million capital raise for Metito Utilities and a $100 million platform for Indian municipal water, and presented 25 water PPP projects to investors [5]. A Water.org-led coalition, Blue Access, aims to mobilise $10 billion over five years to reach 100 million people [5][8], and the Children's Investment Fund Foundation committed $152 million for water and sanitation in four African countries [1].\n\nAfrica RISE starts with $670 million from IDA and aims to benefit at least 40 million people; Ethiopia and Zambia are implementing, with Kenya, Burundi and Malawi expected to join over the next year [6]. Senegal, Mauritania, The Gambia and Guinea-Bissau signed West Africa's first joint groundwater agreement, covering a reserve that supplies more than 20 million people [1][5]. Country pledges included Tanzania's aim to mobilise $4.6 billion by 2031 and Liberia's commitment to put 3% of its budget into water [4]. The next conference will be held in Dushanbe in 2028 [1][2]."
+    ],
+    [
+      "Why the numbers need care",
+      "Headline totals mix different things: loans, guarantees, equity, private targets and existing programmes. First Abu Dhabi Bank, for example, announced a target of about AED 100 billion for water and marine activities over 2026–2035 [8], and no source says whether that sits inside the UAE's $43.2 billion. Chatham House noted before the conference that the 830 voluntary commitments from the 2023 UN water conference had no review mechanism, and that aid for water cooperation has fallen by more than two-thirds in a decade [7]. Down To Earth points to weak budget execution in countries such as Zambia, which had released 38.7% of its WASH budget by mid-2026 [8]. The wider aid picture is also tighter: the OECD projects net ODA to fall a further 6.9% in 2026 after a 23.3% drop in 2025 [10]."
+    ],
+    [
+      "What it means for NGOs, firms and consultants",
+      "Most new work is likely to come through country compacts, development-bank lending and private deals rather than new grant windows. The 18 compact countries are the most likely places for new World Bank water operations to be prepared over the next one to two years; this is DevFund's reading, not an announced pipeline [5]. A World Bank official told Reuters that unpredictable regulation is investors' main complaint [1], which points to demand for tariff, regulation, utility-reform and PPP transaction advice. Africa RISE will need irrigation design, water-user association and extension work in Ethiopia and Zambia first, and later in Kenya, Burundi and Malawi, alongside a regional project led by AUDA-NEPAD [6]. WASH NGOs face a funding mix that leans more on blended finance and foundations [8][10]. Transboundary groundwater governance, a small but growing niche, gains attention from the West African and Central Asian aquifer agreements [1][5]."
+    ],
+    [
+      "DevFund's assessment",
+      "DevFund's view: Abu Dhabi produced more structure than new money. The compacts give the World Bank and partners a country-by-country framework, and the IFC and coalition announcements show a clear push towards private and blended capital. But the largest figure, the UAE's $43.2 billion, cannot yet be traced to specific projects, and the conference repeated 2023's weakness of having no binding review [2][7]. For implementers, the practical signal is the list of compact countries and the Africa RISE roll-out, not the headline total. Organisations working in water should track project preparation in those countries and position for regulation, utility performance and community-level delivery roles, while treating the announced totals with caution until they appear as approved projects."
+    ]
+  ],
+  "watch": [
+    "Whether the UAE publishes a breakdown of the $43.2 billion by institution, instrument and year",
+    "World Bank board approvals for water projects in the 18 new compact countries",
+    "Country amounts and procurement plans for Africa RISE in Ethiopia, Zambia, Kenya, Burundi and Malawi",
+    "Which of the 25 IFC water PPP projects reach financial close",
+    "Whether a review mechanism for commitments is agreed before the Dushanbe conference in 2028",
+    "OECD preliminary 2026 ODA data, due around April 2027"
+  ],
+  "sources": [
+    [
+      "UN water conference draws billions in financing plans, but focus turns to delivery (Reuters via The Star, 11 Dec 2026)",
+      "https://www.thestar.com.my/news/world/2026/12/11/un-water-conference-draws-billions-in-financing-plans-but-focus-turns-to-delivery"
+    ],
+    [
+      "UAE says $43.2 billion in financing secured as UN Water Conference opens (Khaleej Times, 8 Dec 2026)",
+      "https://www.khaleejtimes.com/environment/432-billion-financing-secured-un-water-conference"
+    ],
+    [
+      "UAE says UN water event a success but work to tackle crisis must go on (The National, 10 Dec 2026)",
+      "https://www.thenationalnews.com/news/uae/2026/12/10/uae-says-un-water-event-a-success-but-work-to-tackle-crisis-must-go-on/"
+    ],
+    [
+      "UAE sets ambitions for UN water week with $43 billion pledge (The National, 8 Dec 2026)",
+      "https://www.thenationalnews.com/news/uae/2026/12/08/uae-sets-ambitions-for-un-water-week-with-43-billion-pledge/"
+    ],
+    [
+      "World Bank Group and Partners Mobilize New Investments to Expand Water Security and Support Jobs (World Bank, 9 Dec 2026)",
+      "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs"
+    ],
+    [
+      "Africa RISE: World Bank Group Expands Irrigation in Eastern and Southern Africa (World Bank, 8 Dec 2026)",
+      "https://www.worldbank.org/en/news/press-release/2026/12/08/africa-rise-world-bank-group-expands-irrigation-in-eastern-and-southern-africa"
+    ],
+    [
+      "UN Water Conference: Three key priorities to deliver results, not just promises (Chatham House, 7 Dec 2026)",
+      "https://www.chathamhouse.org/2026/12/un-water-conference-three-key-priorities-deliver-results-not-just-promises"
+    ],
+    [
+      "UN Water Conference opens amid calls to turn funding pledges into action (Down To Earth, 8 Dec 2026)",
+      "https://www.downtoearth.org.in/amp/story/water/un-water-conference-opens-amid-calls-to-turn-funding-pledges-into-action"
+    ],
+    [
+      "Eighteen countries announce national water compacts under the World Bank's water security coalition, bringing the total to 37 (Smart Water Magazine, 10 Dec 2026)",
+      "https://smartwatermagazine.com/news/smart-water-magazine/eighteen-countries-announce-national-water-compacts-under-the-world-banks-water-security-coalition-bringing-the-total-to-37"
+    ],
+    [
+      "ODA projections for 2026 and the near term (OECD, June 2026)",
+      "https://www.oecd.org/en/publications/oda-projections-for-2026-and-the-near-term_d7c74fa2-en/full-report.html"
+    ]
+  ]
+},
 {
   "id": "a6",
   "date": "2026-12-06",
