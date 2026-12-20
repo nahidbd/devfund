@@ -32,8 +32,8 @@
    }
 */
 window.DF = {
-UPDATED: '13 Dec 2026',
-TODAY: '2026-12-13',
+UPDATED: '20 Dec 2026',
+TODAY: '2026-12-20',
 
 TYPES: {
   grant: {label: 'Grants & calls', one: 'Grant or call', code: 'G'},
@@ -3447,7 +3447,7 @@ LISTINGS: [
   "docs": "",
   "via": "",
   "check": "official",
-  "checked": "2026-11-22",
+  "checked": "2026-12-20",
   "added": "2026-11-22",
   "foreign": false
 },
@@ -4530,7 +4530,7 @@ LISTINGS: [
   "docs": "",
   "via": "",
   "check": "official",
-  "checked": "2026-12-06",
+  "checked": "2026-12-20",
   "added": "2026-12-06",
   "foreign": false
 },
@@ -4564,7 +4564,7 @@ LISTINGS: [
   "docs": "",
   "via": "",
   "check": "official",
-  "checked": "2026-12-06",
+  "checked": "2026-12-20",
   "added": "2026-12-06",
   "foreign": false
 },
@@ -4668,7 +4668,7 @@ LISTINGS: [
   "docs": "",
   "via": "",
   "check": "official",
-  "checked": "2026-12-06",
+  "checked": "2026-12-20",
   "added": "2026-12-06",
   "foreign": false
 },
@@ -4871,7 +4871,7 @@ LISTINGS: [
   "docs": "https://iki-small-grants.de/funding/",
   "via": "",
   "check": "official",
-  "checked": "2026-12-06",
+  "checked": "2026-12-20",
   "added": "2026-12-06",
   "foreign": true
 },
@@ -6004,7 +6004,7 @@ LISTINGS: [
   "docs": "",
   "via": "https://unvacancies.org/jobs/project-associate-DP-38490",
   "check": "platform",
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "added": "2026-12-13",
   "foreign": false
 },
@@ -6038,7 +6038,7 @@ LISTINGS: [
   "docs": "",
   "via": "https://unvacancies.org/jobs/project-assistant-documentation-reporting-DP-38492",
   "check": "platform",
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "added": "2026-12-13",
   "foreign": false
 },
@@ -6104,7 +6104,7 @@ LISTINGS: [
   "docs": "",
   "via": "https://unvacancies.org/jobs/administrative-assistant-systems-and-data-gs4-LO-14020",
   "check": "platform",
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "added": "2026-12-13",
   "foreign": false
 },
@@ -6137,7 +6137,7 @@ LISTINGS: [
   "docs": "",
   "via": "https://unvacancies.org/jobs/security-officer-sc8-cox-s-bazar-67646271",
   "check": "platform",
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "added": "2026-12-13",
   "foreign": false
 },
@@ -6617,7 +6617,7 @@ LISTINGS: [
   "docs": "",
   "via": "",
   "check": "official",
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "added": "2026-12-13",
   "foreign": false,
   "steps": [
@@ -6942,6 +6942,976 @@ LISTINGS: [
   "checked": "2026-12-13",
   "added": "2026-12-13",
   "foreign": false
+},
+{
+  "id": "j141",
+  "type": "job",
+  "title": "National Health Management Information and Digital Health System Strengthening Consultant, UNICEF Cox's Bazar (12 months)",
+  "issuer": "UNICEF Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "597694",
+  "summary": "Technical lead for digital health in the Rohingya response, covering OpenMRS, DHIS2 and OpenSRP/e-card interoperability, data quality and oversight of software development. Needs a master's degree and at least five years of health MIS or M&E work with the Government of Bangladesh and NGOs.",
+  "amount": "",
+  "duration": "12 months",
+  "location": "Cox's Bazar, Bangladesh (office-based with travel)",
+  "countries": "Advertised as a national consultancy; Bengali and English required. The summary page does not print a separate nationality rule.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "national",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "health",
+    "governance",
+    "humanitarian"
+  ],
+  "close": "2026-12-28T17:55:00Z",
+  "closeText": "28 Dec 2026, 17:55 UTC (11:55 pm Dhaka)",
+  "url": "https://jobs.unicef.org/jobs/national-health-management-information-and-digital-health-system-strengthening-consultant-office-based-with-travel-for-12-months-bangladesh",
+  "via": "https://unvacancies.org/jobs/national-health-management-information-and-digital-health-system-strengthening-consultant-office-bas-F-597694",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j142",
+  "type": "job",
+  "title": "Immunization Consultant, UNICEF Cox's Bazar (12 months)",
+  "issuer": "UNICEF Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "597641",
+  "summary": "Supports government and partners on routine and campaign immunisation, tracing of zero-dose children, EPI microplanning, digital immunisation systems and HPV vaccination in Cox's Bazar district. Needs a master's degree in medicine or public health and 7–10 years of relevant experience.",
+  "amount": "",
+  "duration": "12 months",
+  "location": "Cox's Bazar, Bangladesh (office-based with field travel)",
+  "countries": "Open to nationals of Bangladesh only.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "national",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "health",
+    "humanitarian"
+  ],
+  "close": "2026-12-27T17:55:00Z",
+  "closeText": "27 Dec 2026, 17:55 UTC (11:55 pm Dhaka)",
+  "url": "https://jobs.unicef.org/jobs/immunization-consultant-cox-s-bazar-bangladesh-12-months-office-based-open-for-nationals-of-bangladesh-only-req-597641-bangladesh",
+  "via": "https://unvacancies.org/jobs/immunization-consultant-coxs-bazar-bangladesh-12-months-office-based-open-for-nationals-of-banglades-F-597641",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j143",
+  "type": "job",
+  "title": "International consultant: child protection and GBV prevention toolkit, UNICEF Cox's Bazar (6 months)",
+  "issuer": "UNICEF Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "597620",
+  "summary": "Develops one field-ready prevention toolkit for child protection, gender-based violence and protection partners in the Rohingya response. The notice gives the experience requirement inconsistently (“seven (5)” years), so confirm it with UNICEF.",
+  "amount": "",
+  "duration": "6 months",
+  "location": "Cox's Bazar, Bangladesh (office-based with travel)",
+  "countries": "International candidates only; Bangladeshi nationals are not eligible.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "worldwide",
+  "bd": false,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "humanitarian",
+    "gender",
+    "social"
+  ],
+  "close": "2026-12-31T17:55:00Z",
+  "closeText": "31 Dec 2026, 17:55 UTC (11:55 pm Dhaka)",
+  "url": "https://jobs.unicef.org/jobs/international-only-child-protection-specialist-protection-prevention-toolkit-development-child-protection-cox-bazaar-bangladesh-6-months-office-based-with-trip-bangladesh",
+  "via": "https://unvacancies.org/jobs/international-only-child-protection-specialist-protection-prevention-toolkit-development-child-prote-F-597620",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j144",
+  "type": "job",
+  "title": "Education Officer (Gender), NO-2, temporary appointment (364 days), UNICEF Cox's Bazar",
+  "issuer": "UNICEF Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "597533 (post 139715)",
+  "summary": "Plans and monitors gender-responsive education work to narrow gaps in access, participation and learning in the Rohingya response. Needs a bachelor's degree, at least two years in education programming or research, and English and Bangla.",
+  "amount": "",
+  "duration": "364 days",
+  "location": "Cox's Bazar, Bangladesh",
+  "countries": "Open to nationals of Bangladesh only.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "national",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "education",
+    "gender",
+    "humanitarian"
+  ],
+  "close": "2026-12-29T17:55:00Z",
+  "closeText": "29 Dec 2026, 17:55 UTC (11:55 pm Dhaka)",
+  "url": "https://jobs.unicef.org/jobs/education-officer-gender-no-2-ta-364-days-139715-cox-s-bazaar-bangladesh-eapr-bangladesh",
+  "via": "https://unvacancies.org/jobs/education-officer-gender-no-2-ta-364-days-139715-cox-s-bazaar-bangladesh-eapr-F-597533",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j145",
+  "type": "job",
+  "title": "Education Officer (Early Childhood Education and Assessment), NO-1, temporary appointment (364 days), UNICEF Cox's Bazar",
+  "issuer": "UNICEF Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "597566 (post 00139620)",
+  "summary": "Helps develop sustainable early childhood education models and learning assessment with government and NGO partners. An entry-level officer post: a bachelor's degree and at least one year of programme or research experience.",
+  "amount": "",
+  "duration": "364 days",
+  "location": "Cox's Bazar, Bangladesh",
+  "countries": "Open to nationals of Bangladesh only.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "national",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "education",
+    "humanitarian"
+  ],
+  "close": "2026-12-29T17:55:00Z",
+  "closeText": "29 Dec 2026, 17:55 UTC (11:55 pm Dhaka)",
+  "url": "https://jobs.unicef.org/jobs/education-officer-early-childhood-education-assessment-no-1-temporary-appointment-364-days-cox-s-bazaar-bangladesh-asia-and-pacific-region-eapr-00139620-bangladesh",
+  "via": "https://unvacancies.org/jobs/education-officer-early-childhood-education-assessment-no-1-temporary-appointment-364-days-cox-s-baz-F-597566",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j146",
+  "type": "job",
+  "title": "Education Officer (Foundational Learning / Teacher Development), NO-2, temporary appointment (364 days), UNICEF Cox's Bazar",
+  "issuer": "UNICEF Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "597537 (post 00139714)",
+  "summary": "Supports foundational learning and teacher development in the Rohingya response, with quality assurance and technical guidance for implementing partners. Needs a bachelor's degree and at least two years' experience in areas such as assessment, in-service teacher training, EdTech or social and emotional learning.",
+  "amount": "",
+  "duration": "364 days",
+  "location": "Cox's Bazar, Bangladesh",
+  "countries": "Open to nationals of Bangladesh only.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "national",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "education",
+    "humanitarian"
+  ],
+  "close": "2026-12-28T17:55:00Z",
+  "closeText": "28 Dec 2026, 17:55 UTC (11:55 pm Dhaka)",
+  "url": "https://jobs.unicef.org/jobs/education-officer-foundational-learning-teacher-development-no-2-ta-364-days-00139714-cox-s-bazaar-bangladesh-east-asia-and-pacific-region-eapr-bangladesh",
+  "via": "https://unvacancies.org/jobs/education-officer-foundational-learning-teacher-development-no-2-ta-364-days-00139714-cox-s-bazaar-b-F-597537",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j147",
+  "type": "job",
+  "title": "Programme Analyst, Monitoring and Evaluation (NO-B, fixed term), UNFPA Cox's Bazar",
+  "issuer": "UNFPA Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "38571",
+  "summary": "Runs the monitoring and evaluation system for UNFPA's sexual and reproductive health, youth and gender-based violence programmes in Cox's Bazar, including dashboards, donor updates and proposal inputs. Needs a relevant master's degree and at least two years of field M&E.",
+  "amount": "",
+  "duration": "Fixed-term appointment",
+  "location": "Cox's Bazar, Bangladesh",
+  "countries": "Open to nationals of Bangladesh only.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "national",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "health",
+    "gender",
+    "research",
+    "humanitarian"
+  ],
+  "close": "2027-01-05T17:59:00Z",
+  "closeText": "5 Jan 2027 (no time stated)",
+  "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38571",
+  "via": "https://unvacancies.org/jobs/national-post-programme-analyst-monitoring-evaluation-m-e-fta-nob-unfpa-bangladesh-cox-s-bazar-PA-38571",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j148",
+  "type": "job",
+  "title": "Project Analyst (Research), NPSA-8, GOAL governance and rule of law project, UNDP Bangladesh",
+  "issuer": "UNDP Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "38567",
+  "summary": "Plans and coordinates research on social cohesion, information integrity and digital risks, quality-checks consultants' research and prepares monitoring and donor reports. Needs a master's degree, or a bachelor's plus two years of research experience.",
+  "amount": "",
+  "duration": "1 year",
+  "location": "Dhaka, Bangladesh",
+  "countries": "Open to nationals of Bangladesh only.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "national",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "governance",
+    "research"
+  ],
+  "close": "2026-12-28T17:59:00Z",
+  "closeText": "28 Dec 2026 (no time stated)",
+  "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38567",
+  "via": "https://unvacancies.org/jobs/project-analyst-research-open-to-internal-and-external-applicants-DP-38567",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j149",
+  "type": "job",
+  "title": "Project Manager, NPSA-9, climate-resilient public finance (IBFCR phase II), UNDP Bangladesh",
+  "issuer": "UNDP Bangladesh",
+  "issuerKind": "UN agency",
+  "ref": "38564",
+  "summary": "Manages UNDP's climate public finance project with the Finance Division, including planning, reporting, staff supervision and donor relations. Needs a master's plus two years, or a bachelor's plus four years, in public financial management or climate finance.",
+  "amount": "",
+  "duration": "1 year",
+  "location": "Dhaka, Bangladesh",
+  "countries": "Open to nationals of Bangladesh only.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "national",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "climate",
+    "governance",
+    "economic"
+  ],
+  "close": "2026-12-28T17:59:00Z",
+  "closeText": "28 Dec 2026 (no time stated)",
+  "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38564",
+  "via": "https://unvacancies.org/jobs/project-manager-open-to-internal-and-external-applicants-DP-38564",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j150",
+  "type": "job",
+  "title": "Individual specialist: Project Performance and Monitoring System (PPMS), Essential Biotech and Research Centre, Munshiganj",
+  "issuer": "Project Director, Establishment of Essential Biotech and Research Centre at Munshiganj",
+  "issuerKind": "Government",
+  "ref": "45.0000.000.015.07.0006.26.001",
+  "summary": "An individual specialist is wanted for the project performance and monitoring system of the Essential Biotech and Research Centre project. DevFund checked the entry on the Bangladesh Public Procurement Authority (BPPA) advertisement list; read the full notice for the terms of reference.",
+  "amount": "",
+  "duration": "",
+  "location": "Dhaka / Munshiganj, Bangladesh",
+  "countries": "No restriction is shown on the BPPA list, which gives no eligibility details; check the full notice.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "health",
+    "research"
+  ],
+  "close": "2026-12-28T15:59:00Z",
+  "closeText": "28/12/2026, 11:59 PM Manila Time (9:59 pm Dhaka)",
+  "url": "https://www.bppa.gov.bd/advertisement-services/details-10756.html",
+  "via": "https://www.bppa.gov.bd/advertisement-notices/advertisement-services.html",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j151",
+  "type": "job",
+  "title": "International Expert – Fisheries Value Chain Development, UNIDO (home-based with travel to Comoros)",
+  "issuer": "United Nations Industrial Development Organization (UNIDO)",
+  "issuerKind": "UN agency",
+  "ref": "Requisition 8446",
+  "summary": "Technical lead on the fisheries side of an EU-funded value-chain project in Comoros, covering fishing techniques, safety at sea, cold chain, processing, marketing and cooperatives. Needs fluent French, seven years in fisheries value chains and work experience in Africa.",
+  "amount": "",
+  "duration": "41 working days",
+  "location": "Home-based, with missions to Comoros",
+  "countries": "Open to all nationalities.",
+  "region": "africa",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "agriculture",
+    "economic"
+  ],
+  "close": "2027-01-17T22:59:00Z",
+  "closeText": "17 Jan 2027, 11:59 PM (Vienna, Austria time)",
+  "url": "https://careers.unido.org/job/Home-Based-International-Expert-Fisheries-Value-Chain-Development/1381534755/",
+  "via": "https://unvacancies.org/jobs/international-expert-fisheries-value-chain-development-81534755",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j152",
+  "type": "job",
+  "title": "Budget Data Validation and Capacity Building Consultant, UNICEF Public Finance for Children team (remote, 7 months)",
+  "issuer": "UNICEF Global Programme Division – Public Finance for Children (PF4C) team, Bangkok",
+  "issuerKind": "UN agency",
+  "ref": "597637",
+  "summary": "Checks and validates government budget data for the 2027 and 2028 updates of UNICEF's Social Sector Budget Tracker, working with country offices and delivering one methods webinar. Needs at least two years in public finance or budget analysis, and availability in mid-March to May of both years.",
+  "amount": "",
+  "duration": "7 months",
+  "location": "Remote, no travel; must work South and Southeast Asia business hours",
+  "countries": "No nationality restriction stated in the notice.",
+  "region": "global",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "research",
+    "social",
+    "governance"
+  ],
+  "close": "2027-01-17T16:55:00Z",
+  "closeText": "17 Jan 2027, 16:55 UTC",
+  "url": "https://jobs.unicef.org/jobs/budget-data-validation-and-capacity-building-consultant-gdp-pf4c-team-in-bangkok-thailand-7-months-remote-no-travel-597637-thailand",
+  "via": "https://unvacancies.org/jobs/budget-data-validation-and-capacity-building-consultant-gdp-pf4c-team-in-bangkok-thailand-7-months-r-F-597637",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j153",
+  "type": "job",
+  "title": "Consultant, corporate renewable energy in Pakistan's textile sector, UNFCCC (remote with travel to Pakistan)",
+  "issuer": "UNFCCC secretariat, Mitigation Division",
+  "issuerKind": "UN agency",
+  "ref": "26/CON13/M",
+  "summary": "Surveys textile firms' demand for renewable power, runs a hybrid industry dialogue and drafts a roadmap and public–private platform. Needs five years of work with private companies in textiles or industry, and working knowledge of Urdu or Punjabi.",
+  "amount": "",
+  "duration": "11 months, ending by 30 Nov 2027",
+  "location": "Remote from home location, with travel to Pakistan",
+  "countries": "No nationality restriction stated in the notice. Urdu and/or Punjabi required.",
+  "region": "asia",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "climate",
+    "economic"
+  ],
+  "close": "2027-01-03T22:59:00Z",
+  "closeText": "03 January 2027, 23:59 hrs CET",
+  "url": "https://unfccc.int/secretariat/employment/recruitment",
+  "via": "https://unvacancies.org/jobs/consultant-policy-engagement-on-corporate-renewable-energy-in-pakistans-textile-sector-mitigation-di-C-KATZ8S",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j154",
+  "type": "job",
+  "title": "Consultant: virtual training on nuclear disarmament for journalists in Latin America and the Caribbean, UNLIREC",
+  "issuer": "UN Regional Centre for Peace, Disarmament and Development in Latin America and the Caribbean (UNLIREC)",
+  "issuerKind": "UN agency",
+  "ref": "290443",
+  "summary": "Designs and co-delivers an online course of four webinars for up to 70 journalists and communicators, then writes the evaluation and final report. Needs a master's degree and five years in journalism, communications or training, with fluent English or Spanish.",
+  "amount": "",
+  "duration": "1 Feb – 30 Apr 2027",
+  "location": "Home-based, fully virtual",
+  "countries": "No nationality restriction stated in the notice.",
+  "region": "americas",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "media",
+    "governance"
+  ],
+  "close": "2027-01-03T04:59:00Z",
+  "closeText": "2 Jan 2027 (no time stated)",
+  "url": "https://careers.un.org/jobSearchDescription/290443?language=en",
+  "via": "https://unvacancies.org/jobs/individual-consultant-for-the-development-and-delivery-of-a-regional-training-programme-on-nuclear-d-N-290443",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j155",
+  "type": "job",
+  "title": "Senior Knowledge Management, AI and Digital Systems Coordinator, Green Growth Knowledge Partnership (UNEP)",
+  "issuer": "UN Environment Programme (UNEP), Green Growth Knowledge Partnership",
+  "issuerKind": "UN agency",
+  "ref": "290469",
+  "summary": "Oversees the partnership's knowledge-management and digital systems, including an AI platform, an API service and a taxonomy, and coordinates technology providers. Needs at least ten years in natural language processing, AI or digital applications.",
+  "amount": "",
+  "duration": "11.5 months",
+  "location": "Remote (linked to Geneva)",
+  "countries": "No nationality restriction stated in the notice.",
+  "region": "global",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "climate",
+    "governance",
+    "research"
+  ],
+  "close": "2026-12-31T22:59:00Z",
+  "closeText": "31 Dec 2026 (no time stated)",
+  "url": "https://careers.un.org/jobSearchDescription/290469?language=en",
+  "via": "https://unvacancies.org/jobs/senior-knowledge-management-ai-digital-systems-coordinator-P-290469",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j156",
+  "type": "job",
+  "title": "Value Chain Development Specialist, FAO Caribbean (home-based, 11 months)",
+  "issuer": "Food and Agriculture Organization of the United Nations (FAO), Sub-Regional Office for the Caribbean",
+  "issuerKind": "UN agency",
+  "ref": "2602555",
+  "summary": "Helps roll out FAO's value-chain development method across the Caribbean through market assessments, training, monitoring and donor concept notes. Needs five years in agricultural development or agribusiness; Caribbean experience is a strong advantage.",
+  "amount": "",
+  "duration": "11 months",
+  "location": "Home-based (Caribbean focus)",
+  "countries": "No nationality restriction stated in the notice.",
+  "region": "americas",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "agriculture",
+    "economic"
+  ],
+  "close": "2026-12-30T22:59:00Z",
+  "closeText": "30 Dec 2026 (FAO shows the closing time according to the applicant's device settings)",
+  "url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602555",
+  "via": "https://unvacancies.org/jobs/value-chain-development-specialist--2602555",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j157",
+  "type": "job",
+  "title": "Junior Consultant – Communication, UNESCO Institute for Statistics (remote, 11 months)",
+  "issuer": "UNESCO Institute for Statistics (UIS), Montreal",
+  "issuerKind": "UN agency",
+  "ref": "1380596057",
+  "summary": "Drafts, translates and edits English and French communication materials for the Institute's events and publications, including the UIS-CED 2027 conference. Needs a master's degree, two years of writing experience and excellent written English and French.",
+  "amount": "",
+  "duration": "11 months",
+  "location": "Remote, with one mission to Montreal (26–30 April 2027)",
+  "countries": "No nationality restriction stated in the notice.",
+  "region": "global",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "media",
+    "education",
+    "research"
+  ],
+  "close": "2027-01-01T04:59:00Z",
+  "closeText": "31/12/2026 (Midnight UTC−5 Time)",
+  "url": "https://careers.unesco.org/job/Montreal-Junior-Consultant-Communication-QC/1380596057/",
+  "via": "https://unvacancies.org/jobs/junior-consultant-communication-80596057",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j158",
+  "type": "job",
+  "title": "Consultancy: concept of operations and procedures for early warning services in Niger, WMO",
+  "issuer": "World Meteorological Organization (WMO)",
+  "issuerKind": "UN agency",
+  "ref": "38699",
+  "summary": "Helps Niger's meteorological service and partners draw up an operating concept and standard procedures for early warnings, and runs the national validation workshops, under a Denmark-supported project. Needs ten years with weather, water or disaster agencies, and both English and French.",
+  "amount": "WMO pay band D",
+  "duration": "80 working days over 5 months",
+  "location": "Remote, with two short missions to Niger",
+  "countries": "Open to all nationalities.",
+  "region": "africa",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "climate"
+  ],
+  "close": "2026-12-28T22:59:00Z",
+  "closeText": "28 Dec 2026 (no time stated)",
+  "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38699",
+  "via": "https://unvacancies.org/jobs/consultancy-conops-and-sops-for-early-warning-services-in-niger-ssa-2026-pdmu-dppd-22-MO-38699",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j159",
+  "type": "job",
+  "title": "Intern, Adaptation Vulnerability Subdivision, UNFCCC (remote, unpaid, 3 places)",
+  "issuer": "UNFCCC secretariat, Adaptation Division",
+  "issuerKind": "UN agency",
+  "ref": "26/Intern43/Adaptation/Vulnerability Sub-division",
+  "summary": "Supports the Local Communities and Indigenous Peoples Platform with desk research, event notes, social media and web content. The internship is unpaid and full-time; applicants must be graduate students, final-year undergraduates or recent graduates.",
+  "amount": "Unpaid",
+  "duration": "4–6 months",
+  "location": "Remote",
+  "countries": "Open to all nationalities.",
+  "region": "global",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "climate",
+    "media"
+  ],
+  "close": "2027-01-08T22:59:00Z",
+  "closeText": "8 January 2027 (no time stated)",
+  "url": "https://unfccc.int/secretariat/employment/recruitment",
+  "via": "https://unvacancies.org/jobs/intern-adaptation-vulnerability-subdivision-C-JAKIR8",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "j160",
+  "type": "job",
+  "title": "Green Energy Support Internship, UNDP (home-based)",
+  "issuer": "UNDP, Unit of Information Technology and Management, Copenhagen",
+  "issuerKind": "UN agency",
+  "ref": "38683",
+  "summary": "Helps run and maintain UNDP's own solar power systems, including monitoring, fault finding and contact with vendors. For postgraduate students, final-year undergraduates or people who graduated within the past year; no stipend is mentioned on the page DevFund read.",
+  "amount": "",
+  "duration": "",
+  "location": "Home-based",
+  "countries": "Open to all nationalities.",
+  "region": "global",
+  "country": "",
+  "remote": true,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual"
+  ],
+  "sectors": [
+    "climate"
+  ],
+  "close": "2027-01-04T22:59:00Z",
+  "closeText": "4 Jan 2027 (no time stated)",
+  "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38683",
+  "via": "https://unvacancies.org/jobs/green-energy-support-internship-DP-38683",
+  "check": "platform",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "g42",
+  "type": "grant",
+  "title": "EU call for proposals: civil society, human rights and democracy in Uzbekistan (2026–2027)",
+  "issuer": "Delegation of the European Union to Uzbekistan",
+  "issuerKind": "Bilateral donor",
+  "ref": "187607",
+  "summary": "EU grants in two lots: human rights and democracy, and support to civil society organisations. Themes include civic participation, inclusion and the role of civil society in governance and development.",
+  "amount": "",
+  "duration": "",
+  "location": "Uzbekistan",
+  "countries": "No restriction is shown on the Delegation's page, which gives no eligibility rules or grant sizes; read the guidelines on the EU Funding & Tenders Portal.",
+  "region": "europe",
+  "country": "Uzbekistan",
+  "remote": false,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "ngo",
+    "ingo"
+  ],
+  "sectors": [
+    "governance",
+    "media",
+    "social"
+  ],
+  "close": "2027-01-29T18:59:00Z",
+  "closeText": "29/01/2027 (no time stated; check the EU portal)",
+  "url": "https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en",
+  "docs": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN",
+  "via": "",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "g43",
+  "type": "grant",
+  "title": "Global Raptor Research and Conservation Grant 2026, HawkWatch International",
+  "issuer": "HawkWatch International",
+  "issuerKind": "INGO",
+  "ref": "",
+  "summary": "Small grants for local researchers and conservationists working on one of HawkWatch's priority birds of prey. Up to three applicants are funded a year, and outputs are due within 18 months.",
+  "amount": "Up to US$3,500",
+  "duration": "Up to 18 months",
+  "location": "Applicant's own country",
+  "countries": "Citizens or permanent residents of the project country who are tied to a registered NGO or university there. Projects in the USA, Canada and Europe are not considered.",
+  "region": "global",
+  "country": "",
+  "remote": false,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "individual",
+    "academic",
+    "ngo"
+  ],
+  "sectors": [
+    "climate",
+    "research"
+  ],
+  "close": "2027-01-01T06:59:00Z",
+  "closeText": "11:59 PM Mountain Standard Time on December 31st, 2026",
+  "url": "https://hawkwatch.org/investing-in-others/grrcg/",
+  "docs": "https://hawkwatch.org/wp-content/uploads/2026/09/GRRCG-Application-Form.docx",
+  "via": "",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "g44",
+  "type": "grant",
+  "title": "The Pandemic Fund: fourth call for proposals (15 named countries)",
+  "issuer": "The Pandemic Fund",
+  "issuerKind": "Other",
+  "ref": "4th Call for Proposals",
+  "summary": "Funding for pandemic prevention, preparedness and response in 15 countries with large capacity gaps that have not yet had a single-country grant. Applications are reviewed on a rolling basis and the portal is by invitation, so NGOs and firms should approach their health ministry about a role.",
+  "amount": "",
+  "duration": "",
+  "location": "15 named countries",
+  "countries": "Afghanistan, Benin, Central African Republic, Republic of Congo, Eritrea, Guinea, Haiti, Liberia, Madagascar, Mali, Mozambique, Niger, Nigeria, Sudan and Uganda.",
+  "region": "global",
+  "country": "",
+  "remote": false,
+  "open": "listed",
+  "bd": false,
+  "applicants": [
+    "government"
+  ],
+  "sectors": [
+    "health"
+  ],
+  "close": "2027-03-31T23:59:00Z",
+  "closeText": "Rolling review; submissions from 1 April 2026 to 31 March 2027 (no time stated)",
+  "url": "https://www.thepandemicfund.org/call-for-proposals",
+  "docs": "https://www.thepandemicfund.org/sites/default/files/2026-04/4th%20CfP_Guidance%20Note.pdf",
+  "via": "",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "t52",
+  "type": "tender",
+  "title": "Call for proposals: research partner for a study on home-based care for older persons in Malaysia (ILO)",
+  "issuer": "International Labour Organization (ILO), PROTECT project",
+  "issuerKind": "UN agency",
+  "ref": "RFP-PROTECT-MAL-2026-2",
+  "summary": "A study of Malaysia's paid home-care needs to 2040: how many national and migrant workers will be needed, in which occupations, and how it could be financed. Work runs from late January to 30 September 2027; questions to the ILO are due by 21 December.",
+  "amount": "",
+  "duration": "Late January – 30 September 2027",
+  "location": "Malaysia",
+  "countries": "Non-profit institutions registered in Malaysia: universities, think tanks, research institutes and NGOs with research capacity. Companies and consultancy firms are not eligible.",
+  "region": "asia",
+  "country": "Malaysia",
+  "remote": false,
+  "open": "national",
+  "bd": false,
+  "applicants": [
+    "academic",
+    "ngo"
+  ],
+  "sectors": [
+    "social",
+    "research",
+    "health"
+  ],
+  "close": "2026-12-28T09:00:00Z",
+  "closeText": "28-Dec-2026 17:00 (GMT 8.00), Malaysia time",
+  "url": "https://www.ungm.org/Public/Notice/325307",
+  "docs": "https://www.ungm.org/Public/Notice/DownloadDocument?noticeId=325307&documentId=2160351",
+  "via": "",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "t53",
+  "type": "tender",
+  "title": "RFP: national NGO for field activities of project TCP/MLI/4102, Baguinéda, Mali (FAO)",
+  "issuer": "Food and Agriculture Organization of the United Nations (FAO) Mali",
+  "issuerKind": "UN agency",
+  "ref": "2026/FRMLI/FRMLI/139423",
+  "summary": "FAO is looking for a national NGO to help carry out field activities of a technical cooperation project in the Baguinéda irrigation zone. The notice is in French and bidders need at least basic FAO registration on UNGM.",
+  "amount": "",
+  "duration": "",
+  "location": "Baguinéda (OPIB zone), Mali",
+  "countries": "National NGOs in Mali.",
+  "region": "africa",
+  "country": "Mali",
+  "remote": false,
+  "open": "national",
+  "bd": false,
+  "applicants": [
+    "ngo"
+  ],
+  "sectors": [
+    "agriculture"
+  ],
+  "close": "2026-12-31T10:00:00Z",
+  "closeText": "31-Dec-2026 10:00 (GMT 0.00)",
+  "url": "https://www.ungm.org/Public/Notice/326002",
+  "docs": "https://www.ungm.org/Public/Notice/DownloadDocument?noticeId=326002&documentId=2164133",
+  "via": "",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "t54",
+  "type": "tender",
+  "title": "EOI: suppliers of energy-sector equipment, UNDP Ukraine",
+  "issuer": "UNDP Ukraine",
+  "issuerKind": "UN agency",
+  "ref": "UNDP-UKR-01878",
+  "summary": "UNDP is identifying suppliers of energy equipment for a later tender; this is an expression of interest, not a bid. Responses go through UNDP's Quantum supplier portal.",
+  "amount": "",
+  "duration": "",
+  "location": "Ukraine",
+  "countries": "No country restriction stated in the notice; basic UNGM registration required.",
+  "region": "europe",
+  "country": "Ukraine",
+  "remote": false,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "firm"
+  ],
+  "sectors": [
+    "economic"
+  ],
+  "close": "2027-01-15T16:48:00Z",
+  "closeText": "15-Jan-2027 11:48 (GMT -5.00)",
+  "url": "https://www.ungm.org/Public/Notice/321090",
+  "via": "",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "t55",
+  "type": "tender",
+  "title": "Consulting services: feasibility, detailed design and financing options for a multimodal transport and logistics hub, National Special Economic Zone",
+  "issuer": "Project Director (ACE, CC), Roads and Highways Department, Bangladesh",
+  "issuerKind": "Government",
+  "ref": "35.01.2607.077.61.003.26-1496; package TAPP_SP-2",
+  "summary": "Feasibility study, detailed design and financing options for an integrated transport and trade logistics hub, with supporting facilities, at the National Special Economic Zone. DevFund checked the entry on the BPPA advertisement list; read the full notice for scope and shortlisting criteria.",
+  "amount": "",
+  "duration": "",
+  "location": "National Special Economic Zone, Bangladesh",
+  "countries": "No restriction is shown on the BPPA list, which gives no eligibility details; check the full notice.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "firm"
+  ],
+  "sectors": [
+    "economic"
+  ],
+  "close": "2027-01-12T07:00:00Z",
+  "closeText": "12/01/2027, 01:00 PM (Dhaka)",
+  "url": "https://www.bppa.gov.bd/advertisement-services/details-10754.html",
+  "via": "https://www.bppa.gov.bd/advertisement-notices/advertisement-services.html",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "t56",
+  "type": "tender",
+  "title": "Consultant for feasibility, environmental and social assessment, master plan and design of the University Teachers Training Academy (HEAT project)",
+  "issuer": "Project Director, Higher Education Acceleration and Transformation (HEAT) Project, Bangladesh",
+  "issuerKind": "Government",
+  "ref": "HEAT/PMU/S-56(a)/243/2026-196",
+  "summary": "One assignment covering the feasibility study, environmental and social impact assessment, surveys, master plan, architectural and structural design, and tender documents for a new university teachers' academy. DevFund checked the entry on the BPPA advertisement list; read the full notice for scope and shortlisting criteria.",
+  "amount": "",
+  "duration": "",
+  "location": "Bangladesh",
+  "countries": "No restriction is shown on the BPPA list, which gives no eligibility details; check the full notice.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "firm"
+  ],
+  "sectors": [
+    "education",
+    "climate"
+  ],
+  "close": "2026-12-28T09:00:00Z",
+  "closeText": "28/12/2026, 3.00 PM (Dhaka)",
+  "url": "https://www.bppa.gov.bd/advertisement-services/details-10751.html",
+  "via": "https://www.bppa.gov.bd/advertisement-notices/advertisement-services.html",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
+},
+{
+  "id": "t57",
+  "type": "tender",
+  "title": "EOI: international firm as Project Management Consultant for the modernisation and expansion of Eastern Refinery, Chattogram",
+  "issuer": "Project Director, Eastern Refinery Limited modernisation and expansion project, Bangladesh",
+  "issuerKind": "Government",
+  "ref": "ERPLC/M&E/PMC/EOI/02",
+  "summary": "An international consulting firm is wanted to manage the engineering, procurement and construction works for the refinery's modernisation and expansion at North Patenga. DevFund checked the entry on the BPPA advertisement list; read the full notice for joint-venture rules and shortlisting criteria.",
+  "amount": "",
+  "duration": "",
+  "location": "North Patenga, Chattogram, Bangladesh",
+  "countries": "International consulting firms; rules for local partners are not shown on the BPPA list, so check the full notice.",
+  "region": "asia",
+  "country": "Bangladesh",
+  "remote": false,
+  "open": "worldwide",
+  "bd": true,
+  "applicants": [
+    "firm"
+  ],
+  "sectors": [
+    "economic"
+  ],
+  "close": "2026-12-28T08:00:00Z",
+  "closeText": "28/12/2026, 02:00 PM BST (Bangladesh time)",
+  "url": "https://www.bppa.gov.bd/advertisement-services/details-10750.html",
+  "via": "https://www.bppa.gov.bd/advertisement-notices/advertisement-services.html",
+  "check": "official",
+  "checked": "2026-12-20",
+  "added": "2026-12-20",
+  "foreign": false
 }
 ],
 
@@ -7098,6 +8068,26 @@ DONORS: [
   recent: [],
   sources: [['GOV.UK: Global Innovation Fund listing', 'https://www.gov.uk/international-development-funding/global-innovation-fund']],
   checked: '2026-11-02'
+},
+{
+  "id": "pandemic-fund",
+  "match": "The Pandemic Fund",
+  "scope": "Global",
+  "name": "The Pandemic Fund",
+  "kind": "Other",
+  "what": "Grants to countries for pandemic prevention, preparedness and response. The secretariat is hosted by the World Bank.",
+  "where": "Calls, guidance notes and templates are on thepandemicfund.org.",
+  "how": "The fourth call takes applications from 1 April 2026 to 31 March 2027, reviewed on a rolling basis, for 15 named countries that have not had a single-country grant. The application portal is by invitation only.",
+  "recent": [
+    "Fourth call for proposals: open until 31 March 2027 (g44)"
+  ],
+  "sources": [
+    [
+      "The Pandemic Fund: Call for Proposals",
+      "https://www.thepandemicfund.org/call-for-proposals"
+    ]
+  ],
+  "checked": "2026-12-20"
 }
 ],
 
@@ -7177,10 +8167,10 @@ SOURCES: {
 
 /* Weekly Opportunity Digest: refreshed every Sunday. Items are listing ids. */
 DIGEST: {
-  week: '13 – 19 Dec 2026',
-  note: 'The main Fund News this week is the UN Water Conference in Abu Dhabi, where the UAE announced $43.2 billion in water financing and 18 more countries signed World Bank water compacts, alongside Gavi reversing its vaccine programme cuts and Bangladesh signing a $200 million ADB loan for rural power distribution. This week\'s analysis asks how much of the water money is new and where the work for implementers is likely to come from. New openings include Germany\'s IKI large grants, the UK\'s mine action programme, UNICEF global child protection rosters, WHO and Unitaid evaluation tenders, and UN jobs in Dhaka and Cox\'s Bazar.',
-  top: ['g40', 'j128', 'j121', 't48'],
-  also: ['j118', 'g38', 't49', 'j137', 'j122', 't37']
+  week: '20 – 26 Dec 2026',
+  note: 'The main Fund News this week is Bangladesh signing $795.19 million in ADB loans for schools, farms, town water and railway carriages, alongside the Loss and Damage fund\'s first country approvals and a $500 million AfDB loan to Egypt. This week\'s analysis looks at a $2.69 billion year of ADB commitments to Bangladesh and why spending has not kept pace. New openings include UN education and health posts in Cox\'s Bazar, remote UN consultancies, an EU civil society call in Uzbekistan and design work for a transport hub in Bangladesh.',
+  top: ['g31', 'j152', 'j147', 't55'],
+  also: ['g42', 'j151', 'j154', 'j149', 't48', 'g38']
 },
 
 /* Corrections log: newest first. {date, id, what} */

@@ -20,6 +20,238 @@
 window.DF_NEWS = {
 NEWS: [
 {
+  "id": "n94",
+  "date": "2026-12-17",
+  "dateText": "",
+  "kind": "Signing",
+  "title": "Bangladesh signs $795.19 million in ADB loans for schools, farms, town water and railway carriages",
+  "summary": "ERD Secretary Md Shahriar Kader Siddiky and ADB Country Director Qingfeng Zhang signed four loan agreements in Dhaka. They cover $300 million for the NextGen education programme, $100 million for high-value crops, $150 million for water and sanitation in Cumilla and seven other towns, and $245.19 million for 200 metre-gauge passenger carriages. The crop loan includes a $60 million credit line for at least 800 agribusinesses, and a $50 million Global Partnership for Education grant accompanies the education loan. The water project is expected to serve about 900,000 people. ADB's sovereign commitments to Bangladesh in 2026 now stand at $2.69 billion.",
+  "why": "Signing moves these projects towards recruitment and tendering. Watch for consulting, training and community work in the education, crop and town water projects; most of the railway money is for equipment supply.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 795.19,
+    "currency": "USD",
+    "instrument": "Four loans",
+    "stage": "Signed",
+    "project": "NextGen education ($300m); high-value crops ($100m); Cluster Towns Water Supply and Sanitation ($150m); Railway Rolling Stock Phase 2 ($245.19m)",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "ADB, Bangladesh sign $795m loans for agri, education (The Daily Star, 18 Dec 2026)",
+      "https://www.thedailystar.net/business/economy/news/adb-bangladesh-sign-795m-loans-agri-education-4363546"
+    ],
+    [
+      "ADB lends Bangladesh $795.19 million for education, agriculture, water and railways (Views Bangladesh, 17 Dec 2026)",
+      "https://viewsbangladesh.com/adb-lends-bangladesh-79519-million-for-education-agriculture-water-and-railways/"
+    ],
+    [
+      "Govt, ADB sign $800m loan agreement on four sectors (Daily Sun, 17 Dec 2026)",
+      "https://www.daily-sun.com/business/915274"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n95",
+  "date": "2026-12-18",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "AfDB approves $500 million loan to support Egypt's economic reforms",
+  "summary": "The African Development Bank said on 18 December that it had approved a $500 million concessional loan to Egypt. It backs economic and fiscal reform, a larger role for the private sector and resilience to external shocks. Much of the report is behind a paywall, and DevFund could not open the bank's own release, so loan terms are not given here.",
+  "why": "Reform lending goes to the budget, so few contracts follow directly. Advisory work is more likely in energy reform, public finance and private-sector development.",
+  "country": "Egypt",
+  "region": "Africa",
+  "lender": "AfDB",
+  "deal": {
+    "amount": 500,
+    "currency": "USD",
+    "instrument": "Concessional loan",
+    "stage": "Approved",
+    "project": "Support for economic reforms",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "African Development Bank approves $500mn loan to support Egypt's economic reforms (IntelliNews, 18 Dec 2026)",
+      "https://intellinews.com/african-development-bank-approves-500mn-loan-to-support-egypts-economic-reforms"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n96",
+  "date": "2026-12-17",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "Loss and Damage fund approves its first $83.6 million, for five countries",
+  "summary": "The board of the Fund for Responding to Loss and Damage, meeting in Manila, approved $83.6 million: $20 million each for Jamaica and Somalia, $19 million for Côte d'Ivoire, $18.2 million for Vanuatu and $6.4 million for Armenia. The money covers infrastructure repair, livelihoods, relocation, psychosocial support and cultural heritage. One request is the fund's first direct budget support to a national ministry. About 70% goes to small island states and least developed countries. The fund has received requests worth $2.9 billion from 119 countries.",
+  "why": "These are the first projects under the fund, so implementing partners, assessors and community organisations in the five countries should contact the ministries involved. Demand is far larger than the money available, so later requests will face strong competition.",
+  "country": "",
+  "region": "Global",
+  "lender": "FRLD",
+  "deal": {
+    "amount": 83.6,
+    "currency": "USD",
+    "instrument": "Fund allocations (terms not reported)",
+    "stage": "Approved",
+    "project": "First five country requests",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "Five Countries First to Receive Cash From UN Loss and Damage Climate Fund (ByteWire News, 17 Dec 2026)",
+      "https://bytewire.news/five-countries-first-to-receive-cash-from-un-loss-and-damage-climate-fund/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n97",
+  "date": "2026-12-18",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "Sri Lanka's cabinet clears a $98 million ADB loan for digital infrastructure and public services",
+  "summary": "Sri Lanka's cabinet approved the agreement for a $98 million ADB loan, which ADB approved in November. The Advancing Digital Transformation Project covers broadband in underserved areas, 4G and 5G upgrades, a new government cloud, cybersecurity monitoring and digital skills. Of the total, $15.24 million is to be on-lent to the telecoms regulator, and a $1 million technical assistance grant is included. The date is that of the report; no signing has been reported.",
+  "why": "Expect work in cloud, cybersecurity, data protection and digital-skills training once the loan is signed.",
+  "country": "Sri Lanka",
+  "region": "South Asia",
+  "lender": "ADB",
+  "deal": {
+    "amount": 98,
+    "currency": "USD",
+    "instrument": "Loan",
+    "stage": "Approved",
+    "project": "Advancing Digital Transformation Project",
+    "agency": "Ministry of Digital Economy; TRCSL; Data Protection Authority; SLCERT; GovTech Sri Lanka",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "Sri Lanka approves US$98m ADB loan for digital economy programme (Developing Telecoms, 18 Dec 2026)",
+      "https://developingtelecoms.com/telecom-business/telecom-investment-mergers/21303-sri-lanka-approves-us-98m-adb-loan-for-digital-economy-programme.html"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n98",
+  "date": "2026-12-16",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank guarantee of up to €1 billion backs long-term loans to Turkish manufacturers",
+  "summary": "Türkiye's Treasury and Finance Ministry says the World Bank board approved a guarantee of up to €1 billion for the Private Capital for Manufacturing and Jobs project. It is meant to help state-owned lender VakifBank raise about €2 billion ($2.15 billion) from commercial banks over 12 years, for loans to about 2,500 manufacturers. The ministry links the programme to about 180,000 jobs. The date is that of the report; the board date was not given.",
+  "why": "Most of the money will reach firms as bank loans. Consulting work is likely to be limited to safeguards, monitoring and support to borrowers.",
+  "country": "Türkiye",
+  "region": "Europe and Central Asia",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 1075,
+    "currency": "USD",
+    "instrument": "Guarantee (up to €1 billion; dollar figure converted at the rate implied in the report)",
+    "stage": "Approved",
+    "project": "Private Capital for Manufacturing and Jobs",
+    "agency": "VakifBank; Treasury and Finance Ministry",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "World Bank Guarantee Fuels Türkiye's Biggest Banking Deal Ever (MENAFN, 16 Dec 2026)",
+      "https://menafn.com/1112123211/World-Bank-Guarantee-Fuels-T%C3%BCrkiyes-Biggest-Banking-Deal-Ever"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n99",
+  "date": "2026-12-14",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank provides Samoa a $30 million package, two-thirds of it on standby for disasters",
+  "summary": "The World Bank announced $30 million in IDA financing for Samoa: a $10 million grant paid upfront and a $20 million standby line that can be drawn once a state of emergency is declared. Linked reforms include climate and disaster-risk checks before new developments are approved, drought management and early warning, a national digital ID and a credit information register. The release does not give a board approval date.",
+  "why": "The reforms point to technical-assistance needs in disaster-risk screening, early warning, digital ID and credit reporting in a small Pacific market.",
+  "country": "Samoa",
+  "region": "Pacific",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 30,
+    "currency": "USD",
+    "instrument": "IDA grant ($10m) and catastrophe standby line ($20m)",
+    "stage": "Approved",
+    "project": "Disaster resilience and private investment package",
+    "agency": "Government of Samoa",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "World Bank Group Supports Samoa's Efforts to Boost Disaster Resilience and Promote Private Investment (World Bank, 14 Dec 2026)",
+      "https://www.worldbank.org/en/news/press-release/2026/12/14/world-bank-group-supports-samoa-s-efforts-to-boost-disaster-resilience-and-promote"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n100",
+  "date": "2026-12-11",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank approves $500 million more for off-grid power in Nigeria",
+  "summary": "The World Bank approved a $500 million IDA credit on 11 December to expand Nigeria's DARES programme, according to a report on the bank's project record. DARES supports solar home systems, mini-grids and power for public institutions and businesses, and began with a $750 million credit in December 2023. The French Development Agency is listed for $116.2 million, against an estimated project cost of $750 million. No effectiveness date is listed yet.",
+  "why": "Mini-grid developers, solar suppliers and firms in verification, community engagement and productive use of power should follow the Rural Electrification Agency's notices.",
+  "country": "Nigeria",
+  "region": "Africa",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 500,
+    "currency": "USD",
+    "instrument": "IDA credit",
+    "stage": "Approved",
+    "project": "DARES expansion (Distributed Access through Renewable Energy Scale-up)",
+    "agency": "Rural Electrification Agency",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "World Bank Approves $500 Million for Nigeria's DARES Power Programme (Okay News, 18 Dec 2026)",
+      "https://www.okaynews.com/world-bank-500-million-nigeria-dares-renewable-electricity/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n101",
+  "date": "2026-12-10",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "OPEC Fund approves a record $1.85 billion in the fourth quarter",
+  "summary": "The OPEC Fund for International Development says it has approved more than $1.85 billion in new financing in the fourth quarter to date, its highest figure. It includes $100 million for Guyana, $60 million for electricity access in Angola and $50 million for drinking water in Kinshasa, DR Congo. Policy-based financing goes to Côte d'Ivoire, Fiji, Niger, the Philippines and South Africa, and a $3 million grant starts a joint project preparation facility with AIIB. Amounts for most other projects are not in the release.",
+  "why": "The joint facility with AIIB is expected to support up to six operations, a possible source of feasibility and design work. The approvals also cover agriculture, water and skills projects in several African countries.",
+  "country": "",
+  "region": "Global",
+  "lender": "OPEC Fund",
+  "deal": {
+    "amount": 1850,
+    "currency": "USD",
+    "instrument": "Loans, policy-based financing and grants",
+    "stage": "Approved",
+    "project": "Fourth-quarter 2026 approvals (several countries)",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "OPEC Fund approves record US$1.85 billion in fourth quarter financing (OPEC Fund via PR Newswire, 10 Dec 2026)",
+      "https://www.prnewswire.com/news-releases/opec-fund-approves-record-us1-85-billion-in-fourth-quarter-financing-302963493.html"
+    ]
+  ],
+  "trust": "official"
+},
+{
   "id": "n81",
   "date": "2026-12-11",
   "dateText": "",
@@ -365,7 +597,7 @@ NEWS: [
     "stage": "Approved",
     "project": "Supporting NextGen Education Program",
     "agency": "",
-    "countedIn": ""
+    "countedIn": "n94"
   },
   "sources": [
     [
@@ -393,7 +625,7 @@ NEWS: [
     "stage": "Approved",
     "project": "Railway Rolling Stock Project Phase 2",
     "agency": "Bangladesh Railway",
-    "countedIn": ""
+    "countedIn": "n94"
   },
   "sources": [
     [
@@ -425,7 +657,7 @@ NEWS: [
     "stage": "Approved",
     "project": "High-Value Crop Commercialization and Productivity Improvement Project (55095-002)",
     "agency": "Government of Bangladesh (executing agency not named in ADB release)",
-    "countedIn": ""
+    "countedIn": "n94"
   },
   "sources": [
     [
@@ -2099,6 +2331,97 @@ NEWS: [
 ],
 
 ANALYSES: [
+{
+  "id": "a8",
+  "date": "2026-12-20",
+  "title": "A $2.69 billion year: ADB is signing quickly in Bangladesh, but money is still arriving slowly",
+  "standfirst": "Four loans signed on 17 December took ADB's 2026 commitments to Bangladesh to $2.69 billion. They bring real work in schools, farming, town water and railways. But official data show aid spending down by almost half in the first four months of the fiscal year, and debt service well above inflows. For NGOs, firms and consultants, the question is when these projects start to hire.",
+  "keynums": [
+    [
+      "$795.19m",
+      "Four ADB loans signed on 17 December 2026 [2]"
+    ],
+    [
+      "$2.69bn",
+      "ADB sovereign commitments to Bangladesh in 2026 [1][2][3]"
+    ],
+    [
+      "$894.24m",
+      "Aid received from all partners, July–October 2026, down about 47% on a year earlier [4][5][6]"
+    ],
+    [
+      "1.86 times",
+      "Debt repayment relative to aid received in the same four months [4]"
+    ]
+  ],
+  "body": [
+    [
+      "The short version",
+      "Bangladesh and ADB signed four loan agreements worth $795.19 million on 17 December [2]. The largest is $300 million for education, followed by $245.19 million for railway carriages, $150 million for town water and $100 million for high-value crops [2]. ADB's total for 2026 is now $2.69 billion [1][3]. Spending is another matter: in July–October, partners disbursed $894.24 million, against $1.70 billion in the same months of 2025 [5][6]. New agreements are a good guide to future work, but not to cash arriving soon."
+    ],
+    [
+      "What happened",
+      "The education loan supports the NextGen programme, with a further $50 million grant from the Global Partnership for Education [1][2]. It covers general, madrasa and technical schooling and is expected to reach more than 21 million students and help build the skills of 852,000 teachers, leaders and managers [2]. The crop loan is aimed at more than 190,000 farmers and includes a $60 million credit line for at least 800 agribusinesses [1][2]. The water loan covers Cumilla City Corporation and seven other towns, with 1,790 km of pipeline and 65,000 metered household connections for about 900,000 people [2]. The railway loan buys 200 passenger carriages, four relief cranes and four wheel lathes [1].\n\nReports do not agree on everything. The Daily Sun rounds the total to $800 million [3], and The Daily Star lists the $60 million credit line separately [1]. The Daily Star reports a 25-year repayment period with five years of grace, a 2% rate on most of the lending and a market-linked (SOFR-based) rate on $200 million of railway money [1]."
+    ],
+    [
+      "The gap between signing and spending",
+      "Economic Relations Division data show commitments of $2.67 billion in July–October, up from $1.21 billion a year earlier, while disbursements fell by about 47% [5][6]. ADB was the largest source of money received, at $216.71 million, followed by IDA at $203.70 million [5][6]. Together they made up about 47% of the total [5]. Over the same period the government repaid $1.66 billion, about 1.86 times what it received [4]. Zahid Hussain, former lead economist at the World Bank's Dhaka office, told bdnews24 that budget support reaches funds faster than project aid and that the government should give priority to low-interest loans [7].\n\nThe four new ADB loans are tied to projects, so their money will follow contracts and results over several years. The World Bank's $450 million Financial Sector Support Project II, signed in October, is similar: it runs to June 2031 [8]."
+    ],
+    [
+      "What it means for NGOs, firms and consultants",
+      "Each loan points to a different kind of work. Education is the broadest, with teacher training, assessment and school management. Town water combines design and supervision with customer connections and community outreach. The crop project needs partners for farmer training and for preparing small firms to borrow, with an emphasis on women entrepreneurs [2]. The railway loan is mostly equipment supply, with fewer openings for local consultants.\n\nTwo technical assistance grants, $1 million for water and $700,000 for crops [2], are small but may be used early, since advisory support often comes before works. Some government projects are already advertising: the national procurement list this week carries consultancy notices for a university teachers' academy, closing on 28 December, and a transport and logistics hub, closing on 12 January [9]."
+    ],
+    [
+      "DevFund's assessment",
+      "This section is DevFund's view. ADB's year in Bangladesh looks strong on commitments, and the mix is useful for the development sector because three of the four new loans reach schools, farms and households. We do not expect them to raise disbursements much in the current fiscal year, because projects usually need staff, procurement plans and approvals before they spend. Firms and NGOs should treat the next few months as time to prepare: build partnerships, update registrations and collect evidence of past work. Those that depend on donor-funded contracts should also plan for slow payments while disbursement remains weak. The main risk is that rising repayments narrow the room for the government's own share of project costs; the sources we read do not show this happening yet."
+    ]
+  ],
+  "watch": [
+    "When each of the four loans becomes effective, and the first procurement plans",
+    "ERD's July–November aid data, which will show whether disbursement has recovered",
+    "First recruitment notices for the NextGen education programme",
+    "How the $60 million agribusiness credit line will be run and who can borrow",
+    "Whether new budget support is agreed before the fiscal year ends in June 2027"
+  ],
+  "sources": [
+    [
+      "ADB, Bangladesh sign $795m loans for agri, education (The Daily Star, 18 Dec 2026)",
+      "https://www.thedailystar.net/business/economy/news/adb-bangladesh-sign-795m-loans-agri-education-4363546"
+    ],
+    [
+      "ADB lends Bangladesh $795.19 million for education, agriculture, water and railways (Views Bangladesh, 17 Dec 2026)",
+      "https://viewsbangladesh.com/adb-lends-bangladesh-79519-million-for-education-agriculture-water-and-railways/"
+    ],
+    [
+      "Govt, ADB sign $800m loan agreement on four sectors (Daily Sun, 17 Dec 2026)",
+      "https://www.daily-sun.com/business/915274"
+    ],
+    [
+      "Bangladesh's debt servicing outstrips foreign fund receipts (The Financial Express, 2 Dec 2026)",
+      "https://today.thefinancialexpress.com.bd/metro-news/bangladeshs-debt-servicing-outstrips-foreign-fund-receipts-1796146509"
+    ],
+    [
+      "Debt servicing reaches nearly double foreign loan disbursements in first 4 months (The Business Standard, 1 Dec 2026)",
+      "https://www.tbsnews.net/bangladesh/debt-servicing-nearly-doubles-foreign-loan-disbursements-first-4-months-1619466"
+    ],
+    [
+      "Foreign assistance commitments double in Jul-Oct'FY27 (Dhaka Tribune, 1 Dec 2026)",
+      "https://www.dhakatribune.com/business/426294/foreign-assistance-commitments-double-in"
+    ],
+    [
+      "Bangladesh's foreign loan disbursements fall by half in four months (bdnews24.com, 1 Dec 2026)",
+      "https://bdnews24.com/economy/nk775hs8gh"
+    ],
+    [
+      "World Bank signs $450 million agreement with Bangladesh to strengthen financial sector (The Daily Star, 31 Oct 2026)",
+      "https://www.thedailystar.net/business/news/world-bank-signs-450-million-agreement-bangladesh-strengthen-financial-sector-4312086"
+    ],
+    [
+      "Advertisements: services (Bangladesh Public Procurement Authority, read 20 Dec 2026)",
+      "https://www.bppa.gov.bd/advertisement-notices/advertisement-services.html"
+    ]
+  ]
+},
 {
   "id": "a7",
   "date": "2026-12-13",
