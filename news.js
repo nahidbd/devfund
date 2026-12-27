@@ -20,6 +20,402 @@
 window.DF_NEWS = {
 NEWS: [
 {
+  "id": "n102",
+  "date": "2026-12-23",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank approves $378 million for Bangladesh's digital services and One Health disease preparedness",
+  "summary": "The World Bank's Board approved two IDA-financed projects for Bangladesh worth a combined $378 million, BSS reported on 23 December. The $160 million Digital Service Transformation for Access and Resilience (DSTAR) project aims to bring broadband to about 47 million people, extend digital public services to about 120 million, connect 35 agencies through a national data exchange and train 6,500 young graduates in digital skills, including an AI sandbox pilot. The $218 million One Health project is meant to link disease surveillance across the health, livestock and environment agencies, expand laboratory capacity and improve emergency response in targeted upazilas, as well as cross-border surveillance. According to BSS, IDA credits carry a 25-year term with a five-year grace period.",
+  "why": "Both projects will need consultants and suppliers for broadband, digital ID, data-exchange platforms, lab upgrades and surveillance systems. Firms with digital-government, public-health or One Health experience should watch World Bank and ministry procurement plans.",
+  "country": "Bangladesh",
+  "region": "South Asia",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 378,
+    "currency": "USD",
+    "instrument": "IDA credits (two investment projects)",
+    "stage": "Approved",
+    "project": "DSTAR ($160m) and Bangladesh One Health Project ($218m)",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "WB approves $378m to boost Bangladesh's health emergency response - BSS, 23 Dec 2026",
+      "https://www.bssnews.net/business/459699"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n103",
+  "date": "2026-12-13",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "IsDB board approves about $1.8 billion for nine countries, including $535 million for Bangladesh's railway workshops",
+  "summary": "At its 369th meeting in Jeddah on 13 December, the Islamic Development Bank's Board of Executive Directors approved financing it put at about $1.8 billion for nine member countries. The largest single item is $535 million for Bangladesh to modernise the Saidpur Railway Workshop and the Central Locomotive Workshop. Pakistan gets $92.7 million for the first phase of a grid stability transmission programme. Other approvals include €376 million for a road in Kazakhstan, €245.35 million for primary healthcare in Burkina Faso, €128.23 million for Cameroon's health system, $268.09 million for teaching hospitals in Indonesia, $100.55 million for housing in Nigeria, $90.56 million for livestock in Mauritania and $95.66 million for a fishery harbour in Oman. The release mixes dollars and euros, so DevFund could not check the combined total.",
+  "why": "The Bangladesh railway workshop modernisation and Pakistan grid project are large works and equipment packages. Rail engineering, rolling-stock and power-transmission firms should track the borrowers' tender portals.",
+  "country": "Bangladesh; Pakistan; Kazakhstan; Burkina Faso; Cameroon; Indonesia; Nigeria; Mauritania; Oman",
+  "region": "Global",
+  "lender": "IsDB",
+  "deal": {
+    "amount": 535,
+    "currency": "USD",
+    "instrument": "IsDB development financing",
+    "stage": "Approved",
+    "project": "Saidpur Railway Workshop and Central Locomotive Workshop Modernization (Bangladesh)",
+    "agency": "Bangladesh Railway (not named explicitly in release)",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "IsDB Board Approves US$1.8 Billion in Financing for Development Projects in Nine Member Countries - IsDB, 13 Dec 2026",
+      "https://www.isdb.org/news/isdb-board-approves-us-18-billion-in-financing-for-development-projects-in-nine-member-countries"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n104",
+  "date": "2026-12-22",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank approves about $1.85 billion for the Philippines: jobs reforms, disaster finance and technical training",
+  "summary": "The World Bank approved three operations for the Philippines worth about $1.85 billion, Manila Bulletin reported on 23 December, citing a 22 December Bank statement. They are the second and final Growth and Jobs Development Policy Loan (¥157.21 billion, about $1 billion), the sixth Disaster Risk Management DPL with a Catastrophe Deferred Drawdown Option (¥94.33 billion, about $600 million), both approved on 22 December, and a $250 million Boosting Employability in Strategic TVET Sectors (BEST) project approved on 18 December. The BEST project costs $275 million in total, including $25 million from the government, and will be run by TESDA until March 2032. The World Bank's Zafer Mustafaoğlu said the priority is making sure the economy creates enough good jobs and protects vulnerable families.",
+  "why": "The two DPLs are budget support with little procurement. The TESDA-run BEST project will need TVET curriculum, training-provider, equipment and M&E services.",
+  "country": "Philippines",
+  "region": "East Asia and Pacific",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 1850,
+    "currency": "USD",
+    "instrument": "Two development policy loans (one with CAT-DDO) plus an investment project",
+    "stage": "Approved",
+    "project": "Second Growth and Jobs DPL; Sixth DRM DPL with CAT-DDO; BEST Project",
+    "agency": "TESDA (BEST project)",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "Philippines secures $1.85 billion World Bank loans for jobs, economic reforms, disaster resilience days before Christmas - Manila Bulletin, 23 Dec 2026",
+      "https://mb.com.ph/2026/12/23/philippines-secures-185-billion-world-bank-loans-for-jobs-economic-reforms-disaster-resilience-days-before-christmas"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n105",
+  "date": "2026-12-24",
+  "dateText": "",
+  "kind": "Signing",
+  "title": "Philippines signs $650 million ADB climate policy loan; full package with AIIB, Japan and France reaches about $1.07 billion",
+  "summary": "The Philippines signed the third and final subprogramme of ADB's Climate Change Action Program, a $650 million policy-based loan denominated as ¥102.81 billion, Manila Bulletin reported on 24 December. ADB approved the loan on 7 December and the agreement is dated 18 December. It runs 15 years with a three-year grace period, priced at TONA plus 0.6 percentage points less a 0.1-point credit, and will be disbursed in one tranche as budget support. Cofinancing of $120 million from AIIB, $189.67 million from Japan and $112.37 million from France brings the package to about $1.07 billion, according to the report.",
+  "why": "",
+  "country": "Philippines",
+  "region": "East Asia and Pacific",
+  "lender": "ADB",
+  "deal": {
+    "amount": 650,
+    "currency": "USD",
+    "instrument": "Policy-based loan (OCR)",
+    "stage": "Signed",
+    "project": "Climate Change Action Program, Subprogram 3",
+    "agency": "Department of Finance",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "Philippines to repay new $650 million ADB climate loan until 2041 - Manila Bulletin, 24 Dec 2026",
+      "https://mb.com.ph/2026/12/24/philippines-to-repay-new-650-million-adb-climate-loan-until-2041"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n106",
+  "date": "2026-12-22",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "World Bank approves $683.5 million for Viet Nam's growth reforms and a 500kV renewable transmission line",
+  "summary": "The World Bank approved two loans for Viet Nam totalling $683.5 million, Nhan Dan reported on 22 December, citing VNA. A $500 million programme backs reforms to taxation, public investment management, debt transparency and access for private and foreign investors. According to the report, it targets $11 billion in private investment and 680,000 more quality jobs by 2030. The $183.5 million REACH1 project will build the 330-km double-circuit 500kV Krong Buk–Tay Ninh 1 line, adding 2,500 MW of transmission capacity in the south and letting nearly 2,000 MW of private wind and solar connect to the grid.",
+  "why": "REACH1 means sizeable transmission works, supervision and environmental and social contracts. Power-sector contractors and safeguards consultants should watch the borrower's procurement plan.",
+  "country": "Viet Nam",
+  "region": "East Asia and Pacific",
+  "lender": "World Bank",
+  "deal": {
+    "amount": 683.5,
+    "currency": "USD",
+    "instrument": "Policy programme loan ($500m) plus investment project loan ($183.5m)",
+    "stage": "Approved",
+    "project": "Sustainable growth policy programme; Renewable Energy Accelerating Change (REACH1)",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "World Bank approves two new loans to support Viet Nam's sustainable growth - Nhan Dan, 22 Dec 2026",
+      "https://en.nhandan.vn/world-bank-approves-two-new-loans-to-support-viet-nams-sustainable-growth-post170652.html"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n107",
+  "date": "2026-12-21",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "IMF approves a $2 billion credit facility for Senegal after waiving past misreporting",
+  "summary": "On 21 December the IMF Executive Board approved a 36-month Extended Credit Facility for Senegal of SDR 1,537.1 million (about $2.0 billion), or 475% of quota, according to Les Afriques, citing IMF Press Release 26/426. About $365.6 million is available immediately for budget financing. The Board first granted a waiver over past data misreporting, which is tied to the hidden public debt disclosed in 2024. Partners are expected to provide about $3 billion in budget support over the programme. Senegal has also asked for debt treatment under the G20 Common Framework.",
+  "why": "An IMF programme usually unlocks World Bank and AfDB budget support and steadies government payments, which matters for contractors and NGOs with arrears from the Senegalese state.",
+  "country": "Senegal",
+  "region": "Africa",
+  "lender": "IMF",
+  "deal": {
+    "amount": 2000,
+    "currency": "USD",
+    "instrument": "Extended Credit Facility",
+    "stage": "Approved",
+    "project": "36-month ECF arrangement",
+    "agency": "Government of Senegal",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "Senegal: IMF approves $2 billion Extended Credit Facility - Les Afriques, Dec 2026",
+      "https://lesafriques.com/en/2026/12/senegal-imf-approves-2-billion-extended-credit-facility/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n108",
+  "date": "2026-12-22",
+  "dateText": "",
+  "kind": "Disbursement data",
+  "title": "IMF completes Ukraine's second and third EFF reviews, releasing about $1.6 billion",
+  "summary": "The IMF Executive Board completed the combined second and third reviews of Ukraine's four-year Extended Fund Facility on 22 December, releasing SDR 1.207 billion (about $1.6 billion), Disruption Banking reported. That brings total disbursements under the arrangement to about $3.9 billion. Ukraine met all end-September quantitative criteria and four of six structural benchmarks, though some reforms are delayed. The IMF projects real GDP falling 0.8% in 2026 and 1.0% in 2027, and puts partner financing at $165.5 billion for 2026–29.",
+  "why": "",
+  "country": "Ukraine",
+  "region": "Europe and Central Asia",
+  "lender": "IMF",
+  "deal": {
+    "amount": 1600,
+    "currency": "USD",
+    "instrument": "EFF disbursement",
+    "stage": "Approved",
+    "project": "Extended Fund Facility – 2nd and 3rd reviews",
+    "agency": "Government of Ukraine",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "IMF Executive Board completes second and third reviews of Ukraine's Extended Fund Facility arrangement - Disruption Banking, 23 Dec 2026",
+      "https://www.disruptionbanking.com/2026/12/23/imf-executive-board-completes-second-and-third-reviews-of-ukraines-extended-fund-facility-arrangement/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n109",
+  "date": "2026-12-15",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "AfDB approves $400 million for the first phase of Desert to Power in Nigeria",
+  "summary": "The African Development Bank's board approved a $400 million loan on 15 December for the first phase of the Desert to Power programme in Nigeria, DevelopmentAid reported on 21 December. Nigeria's Rural Electrification Agency will implement it, using solar mini-grids and standalone systems, with selected hospitals and universities as power hubs. The AfDB expects to reach about 7.5 million people, including more than 1.5 million households and 250,000 small businesses, and to create 350,000 direct and indirect jobs. The programme uses performance-linked subsidies and aims to mobilise about $450 million in private and local-currency capital, contributing to Mission 300.",
+  "why": "Mini-grid developers, solar EPC firms and training providers can bid for REA subsidy windows and contracts. The plan to train 2,500 young people and women in renewable-energy skills also creates openings for NGOs.",
+  "country": "Nigeria",
+  "region": "Africa",
+  "lender": "AfDB",
+  "deal": {
+    "amount": 400,
+    "currency": "USD",
+    "instrument": "Loan",
+    "stage": "Approved",
+    "project": "Desert to Power Nigeria – Phase 1",
+    "agency": "Rural Electrification Agency (REA)",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "AfDB approves US$400 million to expand electricity access for 7.5 million Nigerians - DevelopmentAid, 21 Dec 2026",
+      "https://www.developmentaid.org/news-stream/post/216395/afdb-approves-us400-million-to-expand-electricity-access-for-7-5-million-nigerians"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n110",
+  "date": "2026-12-21",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "IDB approves $100 million for River Plate Basin integration projects via FONPLATA",
+  "summary": "On 21 December the Inter-American Development Bank approved a $100 million investment loan for regional integration in the River Plate Basin, covering Argentina, Bolivia, Brazil, Paraguay and Uruguay. It is the second operation under a $300 million conditional credit line approved in 2021, and the money is channelled through the FONPLATA development fund. Eligible projects include transport, logistics, border crossings, energy, water and sanitation, rural roads and digital connectivity, with an emphasis on those run by local governments. The loan has a 25-year term, a 5.5-year grace period and a SOFR-based rate. LatinFinance counted it among $613 million of new MDB financing for five South American countries that week.",
+  "why": "Subnational governments in five countries will tender works and studies through FONPLATA-financed projects, which opens work for regional engineering and logistics consultancies.",
+  "country": "Argentina; Bolivia; Brazil; Paraguay; Uruguay",
+  "region": "Latin America and the Caribbean",
+  "lender": "IDB",
+  "deal": {
+    "amount": 100,
+    "currency": "USD",
+    "instrument": "Investment loan (CCLIP second operation)",
+    "stage": "Approved",
+    "project": "Regional Integration of the River Plate Basin Countries II",
+    "agency": "FONPLATA",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "IDB approves $100 million to boost economic integration among La Plata Basin countries - DevelopmentAid, 23 Dec 2026",
+      "https://www.developmentaid.org/news-stream/post/216452/idb-approves-100-million-to-boost-economic-integration-among-la-plata-basin-countries"
+    ],
+    [
+      "Southern Cone nations tap MDB funds - LatinFinance, 22 Dec 2026",
+      "https://latinfinance.com/daily-brief/2026/12/22/southern-cone-nations-tap-mdb-funds/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n111",
+  "date": "2026-12-21",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "CAF approves $263 million for Paraguay's 500kV Emboscada–Horqueta line and up to $250 million for Argentina",
+  "summary": "CAF, the development bank of Latin America, approved a $263 million loan for Paraguay to build the 260-km, 500kV Emboscada–Horqueta transmission line, LatinFinance reported on 22 December. CAF also approved a liquidity loan of up to $250 million to support Argentina's public debt management, but did not disclose its terms. Both were announced on Monday, 21 December.",
+  "why": "The Paraguay line is a large EPC opportunity for transmission contractors and owner's-engineer consultants.",
+  "country": "Paraguay; Argentina",
+  "region": "Latin America and the Caribbean",
+  "lender": "CAF",
+  "deal": {
+    "amount": 263,
+    "currency": "USD",
+    "instrument": "Loan",
+    "stage": "Approved",
+    "project": "Emboscada–Horqueta 500kV transmission line",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "Southern Cone nations tap MDB funds - LatinFinance, 22 Dec 2026",
+      "https://latinfinance.com/daily-brief/2026/12/22/southern-cone-nations-tap-mdb-funds/"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n112",
+  "date": "2026-12-23",
+  "dateText": "",
+  "kind": "Approval",
+  "title": "IDB adds $60 million to modernise Argentina's foreign-trade single window",
+  "summary": "On 23 December the IDB Board approved $60 million in additional financing for a programme, first approved in 2016, that implements Argentina's National Single Window for Foreign Trade, DevelopmentAid reported. The top-up brings the programme's total loan to $118.6 million. It will gradually replace the Malvina Computer System (SIM) used by customs. The terms are a 25-year repayment period, a 5.5-year grace period and five years to disburse.",
+  "why": "Expect IT systems integration, customs software and change-management contracts.",
+  "country": "Argentina",
+  "region": "Latin America and the Caribbean",
+  "lender": "IDB",
+  "deal": {
+    "amount": 60,
+    "currency": "USD",
+    "instrument": "Additional financing (loan)",
+    "stage": "Approved",
+    "project": "National Single Window for Foreign Trade programme",
+    "agency": "",
+    "countedIn": ""
+  },
+  "sources": [
+    [
+      "IDB approves $60 million in additional financing to modernize Argentina's foreign trade - DevelopmentAid, 25 Dec 2026",
+      "https://www.developmentaid.org/news-stream/post/216622/idb-60-million-financing"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n113",
+  "date": "2026-12-22",
+  "dateText": "",
+  "kind": "Signing",
+  "title": "EBRD to buy all EGP 15 billion of QNB Egypt's debut sustainability bonds, its largest local-currency deal in Egypt",
+  "summary": "The EBRD will invest up to EGP 15 billion (about €264.8 million) in sustainability development bonds issued by QNB Egypt, in two equal tranches. Enterprise reported that the tenors are three and five years and that the EBRD is taking the whole issue. The proceeds will finance or refinance green and social projects such as renewable energy, energy efficiency, green buildings, affordable housing and financial inclusion. The EBRD calls this its largest local-currency investment in Egypt. It is the first issue under QNB Egypt's programme of up to EGP 50 billion, and the EBRD says it has invested almost €17.5 billion in 249 Egyptian projects so far.",
+  "why": "Egyptian small businesses and green-building and renewable-energy developers can expect more local-currency on-lending from QNB Egypt.",
+  "country": "Egypt",
+  "region": "Middle East and North Africa",
+  "lender": "EBRD",
+  "deal": null,
+  "sources": [
+    [
+      "EBRD invests EGP 15 billion in QNB Egypt sustainability bonds - EBRD, Dec 2026",
+      "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-egp-15-billion-in-qnb-egypt-sustainability-bonds.html"
+    ],
+    [
+      "The EBRD is set to buy all EGP 15 bn of QNB Egypt's sustainability bonds - Enterprise, 23 Dec 2026",
+      "https://enterpriseam.com/egypt/2026/12/23/the-ebrd-is-set-to-buy-all-egp-15-bn-of-qnb-egypts-sustainability-bonds/"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n114",
+  "date": "2026-12-22",
+  "dateText": "",
+  "kind": "Data",
+  "title": "AfDB reports record approvals of nearly $15 billion in 2026",
+  "summary": "In its year-end review, reported by DevelopmentAid on 22 December, the African Development Bank said 2026 approvals reached a record of nearly $15 billion. The bank puts Africa's annual development-financing gap at more than $400 billion. It is promoting a new architecture that would draw on an estimated $4 trillion held by African institutional investors. The review also cites about €2.4 billion mobilised in its co-financing partnership with AFD, and more than $3 billion pledged for a Blue Fund for the Congo Basin, including $1 billion from the World Bank Group.",
+  "why": "Record AfDB approvals mean a heavier 2027 implementation and procurement pipeline across African borrowers.",
+  "country": "",
+  "region": "Africa",
+  "lender": "AfDB",
+  "deal": null,
+  "sources": [
+    [
+      "AfDB reviews 2026 milestones and advances new financial architecture for Africa - DevelopmentAid, 22 Dec 2026",
+      "https://www.developmentaid.org/news-stream/post/216436/afdb-reviews-2026-milestones-and-advances-new-financial-architecture-for-africa"
+    ]
+  ],
+  "trust": "media"
+},
+{
+  "id": "n115",
+  "date": "2026-12-18",
+  "dateText": "",
+  "kind": "Data",
+  "title": "AIIB raises its 2027 borrowing programme to $15 billion as lending grows",
+  "summary": "The Asian Infrastructure Investment Bank set its 2027 funding programme at about $15 billion, up from the $11 billion it raised in 2026. About $7.7 billion will refinance maturing debt, leaving net new borrowing of up to $7.3 billion. AIIB said its 10-year US dollar benchmark was 14 times oversubscribed. The bank has 111 approved members and $100 billion in capital.",
+  "why": "AIIB's bigger balance sheet points to more cofinancing and standalone loans in Asia and beyond, and so more procurement under AIIB rules.",
+  "country": "",
+  "region": "Global",
+  "lender": "AIIB",
+  "deal": null,
+  "sources": [
+    [
+      "AIIB Expands 2027 Bond Funding Program Reflecting Growing Financing Activities - AIIB, 18 Dec 2026",
+      "https://aiib.org/en/news-events/news/2026/aiib-expands-2027-bond-funding-program-reflecting-growing-financing-activities.html"
+    ]
+  ],
+  "trust": "official"
+},
+{
+  "id": "n116",
+  "date": "2026-12-18",
+  "dateText": "",
+  "kind": "Data",
+  "title": "US global health appropriations total $9.42 billion for FY2026, a congressional research report shows",
+  "summary": "A Congressional Research Service guide dated 18 December puts US Global Health Programs appropriations for FY2026 at $9.42 billion. HIV/AIDS accounts for $5.88 billion, or 62.5%, including $1.25 billion for the Global Fund. Maternal and child health gets $915 million, including $300 million for Gavi and $85 million for polio. Malaria receives $795 million, global health security $615.6 million, family planning $523.95 million and tuberculosis $378.7 million.",
+  "why": "These lines set the ceiling for US-funded health grants that NGOs and implementing partners can compete for in 2027.",
+  "country": "United States",
+  "region": "Global",
+  "lender": "United States (Congress)",
+  "deal": null,
+  "sources": [
+    [
+      "Global Health Programs Appropriations: A Guide to Component Subaccounts (R49537) - Congressional Research Service via EveryCRSReport, 18 Dec 2026",
+      "https://www.everycrsreport.com/files/2026-12-18_R49537_0053be17cf8ccab27a1390968ac1e527b0df4624.pdf"
+    ]
+  ],
+  "trust": "official"
+},
+{
   "id": "n94",
   "date": "2026-12-17",
   "dateText": "",
@@ -2331,6 +2727,117 @@ NEWS: [
 ],
 
 ANALYSES: [
+{
+  "id": "a9",
+  "date": "2026-12-27",
+  "title": "Record lending, shrinking aid: development banks closed 2026 at full speed while grant budgets kept falling",
+  "standfirst": "In the last weeks of 2026, multilateral lenders approved billions in budget support and infrastructure loans, from Senegal and Ukraine to the Philippines, Viet Nam and South America. At the same time, official aid from rich-country donors is on course for a second year of decline. More development money now comes as loans, guarantees and bond purchases, and less as grants. That changes who gets hired, and for what.",
+  "keynums": [
+    [
+      "~$15bn",
+      "African Development Bank approvals in 2026, a record [1]"
+    ],
+    [
+      "$2bn",
+      "New IMF Extended Credit Facility for Senegal, approved 21 December [6]"
+    ],
+    [
+      "−23.1%",
+      "Real fall in aid from OECD DAC donors in 2025, the largest on record [10]"
+    ],
+    [
+      "46%",
+      "Share of the 2026 UN humanitarian appeal that was funded; the 2027 appeal seeks $37bn [13]"
+    ]
+  ],
+  "body": [
+    [
+      "The short version",
+      "Development banks and the IMF ended 2026 at high volume. The African Development Bank reported record approvals of nearly $15 billion for the year [1], the OPEC Fund a record of more than $1.85 billion in the fourth quarter alone [3], and the AIIB raised its 2027 bond programme to about $15 billion from $11 billion [2]. Grant aid moved the other way: OECD figures show aid from DAC donors fell 23.1% in real terms in 2025 [10], with a further 6.9% drop projected for 2026 [11]. The result is a development system that lends more and gives less."
+    ],
+    [
+      "What happened",
+      "In the week before Christmas, the World Bank approved about $1.85 billion for the Philippines, roughly $1.6 billion of it as fast-disbursing development policy loans in yen [4], and $683.5 million for Viet Nam, $500 million of it policy-based [5]. The IMF approved a $2.0 billion Extended Credit Facility for Senegal, with $365.6 million available up front, and other partners are expected to add about $3 billion of budget support, according to Les Afriques [6]. The IMF also completed two reviews of Ukraine's Extended Fund Facility, releasing about $1.6 billion and bringing the total under the arrangement to about $3.9 billion [7]. In South America, CAF and the IDB approved $613 million for five countries in one week, LatinFinance reported [8]. And the EBRD agreed to buy all EGP 15 billion (about €264.8 million) of QNB Egypt's first sustainability bonds, which the bank called its largest local-currency investment in Egypt [9]."
+    ],
+    [
+      "The aid side of the ledger",
+      "Bilateral grant budgets keep shrinking. The OECD projects bilateral aid to the least developed countries down 10.9% in 2026 and to sub-Saharan Africa down 11.6%, and warns that aid for health could end up 63% below its 2022 peak [11]. The Center for Global Development estimates UK programmed aid at £7.7 billion in 2026/27, 27% below 2024/25, falling to £7.0 billion in 2027/28, and US development-related spending at $29.18 billion in fiscal 2026, 23% below fiscal 2024 [12]. A Congressional Research Service report puts US global health programme funding for fiscal 2026 at $9.42 billion, including $1.25 billion for the Global Fund and $300 million for Gavi [14]. Humanitarian funding is the sharpest example: the 2026 UN appeal was only 46% funded, at $16.1 billion, and the 2027 appeal asks for $37 billion to reach about 148 million people [13]."
+    ],
+    [
+      "What it means for NGOs, firms and consultants",
+      "Policy loans and IMF programmes go straight to national budgets, so they create little direct contracting. The opportunities sit around them: public finance, energy-sector and social protection reforms that governments must deliver to unlock the next tranche, and the monitoring that goes with them. Investment loans such as Viet Nam's transmission line [5] or Africa's energy and infrastructure pipeline [1] bring engineering, safeguards and supervision contracts, usually tendered by government agencies rather than by the lender. For NGOs, the shift is harder. Grant windows for service delivery, health and humanitarian work are shrinking [11][13][14], and more civil society funding will come as sub-grants or service contracts inside government-run, loan-financed projects. Firms and consultants that understand borrower procurement rules, and NGOs that can work as implementing partners to ministries, are better placed than those that rely on direct donor grants."
+    ],
+    [
+      "DevFund's assessment",
+      "This is DevFund's view. The year-end figures point to a lasting change, not a temporary dip. Multilateral balance sheets are growing [1][2][3] while the grant budgets of several large donors are being cut for more than one year ahead [11][12]. Loans cannot replace grants for humanitarian response or for the poorest, most indebted countries, and the 46% funding rate of the 2026 appeal [13] shows where the gap hurts most. For the sector, the practical lesson is to follow the borrower: track government procurement portals, project implementation units and lender pipelines, not only donor calls for proposals. Readers should note that several figures here come from media reports of lender decisions, and that the OECD 2026 numbers are projections [11]."
+    ]
+  ],
+  "watch": [
+    "Preliminary OECD aid figures for 2026, usually published in April",
+    "Procurement plans for the World Bank's new Philippines and Viet Nam projects and the AfDB's 2027 pipeline",
+    "Whether Senegal's other partners confirm the expected budget support after the IMF approval",
+    "Funding levels for the 2027 UN humanitarian appeal in its first quarter",
+    "Final UK and US aid allocations for 2027 and their effect on NGO grant programmes"
+  ],
+  "sources": [
+    [
+      "AfDB reviews 2026 milestones and advances new financial architecture for Africa (DevelopmentAid, 22 Dec 2026)",
+      "https://www.developmentaid.org/news-stream/post/216436/afdb-reviews-2026-milestones-and-advances-new-financial-architecture-for-africa"
+    ],
+    [
+      "AIIB expands 2027 bond funding program (AIIB, 18 Dec 2026)",
+      "https://aiib.org/en/news-events/news/2026/aiib-expands-2027-bond-funding-program-reflecting-growing-financing-activities.html"
+    ],
+    [
+      "OPEC Fund approves record US$1.85 billion in fourth quarter financing (BeBeez, 10 Dec 2026)",
+      "https://bebeez.eu/2026/12/10/opec-fund-approves-record-us1-85-billion-in-fourth-quarter-financing/"
+    ],
+    [
+      "Philippines secures $1.85 billion World Bank loans (Manila Bulletin, 23 Dec 2026)",
+      "https://mb.com.ph/2026/12/23/philippines-secures-185-billion-world-bank-loans-for-jobs-economic-reforms-disaster-resilience-days-before-christmas"
+    ],
+    [
+      "World Bank approves two new loans to support Viet Nam's sustainable growth (Nhan Dan, 22 Dec 2026)",
+      "https://en.nhandan.vn/world-bank-approves-two-new-loans-to-support-viet-nams-sustainable-growth-post170652.html"
+    ],
+    [
+      "Senegal: IMF approves $2 billion Extended Credit Facility (Les Afriques, Dec 2026)",
+      "https://lesafriques.com/en/2026/12/senegal-imf-approves-2-billion-extended-credit-facility/"
+    ],
+    [
+      "IMF Executive Board completes second and third reviews of Ukraine's EFF (Disruption Banking, 23 Dec 2026)",
+      "https://www.disruptionbanking.com/2026/12/23/imf-executive-board-completes-second-and-third-reviews-of-ukraines-extended-fund-facility-arrangement/"
+    ],
+    [
+      "Southern Cone nations tap MDB funds (LatinFinance, 22 Dec 2026)",
+      "https://latinfinance.com/daily-brief/2026/12/22/southern-cone-nations-tap-mdb-funds/"
+    ],
+    [
+      "EBRD invests EGP 15 billion in QNB Egypt sustainability bonds (EBRD, Dec 2026)",
+      "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-egp-15-billion-in-qnb-egypt-sustainability-bonds.html"
+    ],
+    [
+      "International aid fell sharply in 2025, says OECD (OECD, April 2026)",
+      "https://www.oecd.org/en/about/news/press-releases/2026/04/international-aid-fell-sharply-in-2025-says-oecd"
+    ],
+    [
+      "ODA projections for 2026 and the near term (OECD, June 2026)",
+      "https://www.oecd.org/en/publications/oda-projections-for-2026-and-the-near-term_d7c74fa2-en/full-report.html"
+    ],
+    [
+      "UK aid cuts now deeper than US after Congress pushes back (Center for Global Development, Feb 2026)",
+      "https://www.cgdev.org/blog/uk-aid-cuts-now-deeper-us-after-congress-pushes-back"
+    ],
+    [
+      "December 2026 aid news (Devpolicy Blog, 15 Dec 2026)",
+      "https://devpolicy.org/december-2026-aid-news/"
+    ],
+    [
+      "Global Health Programs Appropriations, R49537 (Congressional Research Service, 18 Dec 2026)",
+      "https://www.everycrsreport.com/files/2026-12-18_R49537_0053be17cf8ccab27a1390968ac1e527b0df4624.pdf"
+    ]
+  ]
+},
 {
   "id": "a8",
   "date": "2026-12-20",
